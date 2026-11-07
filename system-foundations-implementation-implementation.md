@@ -3,7 +3,7 @@
 **Status:** ACTIVE  
 **Classification:** Constitutional — Governs All Components  
 **DAG Topology:** Seventh-Order Derivation (In-Degree: from PI, IP; Out-Degree: Terminal Closure)  
-**Fed by:** PI (Physical Implementation — 87 primary substrate constraints), IP (Implementation Physical — 64 operational execution processes)  
+**Fed by:** PI (Physical Implementation — the primary substrate constraints), IP (Implementation Physical — 64 operational execution processes)  
 **Derivation Formula:** II = IP × PI (Exhaustive qualitative derivation under Zero Pre-Filtering)  
 **Entry Count:** 64  
 **Candidate Pairs:** 5,568 (64 IP processes × 87 PI constraints evaluated under Zero Pre-Filtering)  
