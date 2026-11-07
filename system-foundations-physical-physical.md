@@ -3,7 +3,7 @@
 **Status:** ACTIVE  
 **Classification:** Constitutional — Governs All Components  
 **DAG Topology:** Fourth-Order Derivation (In-Degree: from LP, PL; Out-Degree: → PI, IP)  
-**Fed by:** LP (Logical-Physical — 706 physical behavior compositions), PL (Physical-Logical — 327 physical-logical properties)  
+**Fed by:** LP (Logical-Physical — physical behavior compositions), PL (Physical-Logical — physical-logical properties)  
 **Feeds:** PI (Physical Implementation), IP (Implementation Physical)  
 **Derivation Formula:** PP = LP × PL  
 **Method:** [DAG Crossing Method](../processes/dag-crossing-method.md)

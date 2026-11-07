@@ -2,8 +2,8 @@
 
 **Status:** ACTIVE
 **Classification:** Constitutional — Governs All Components
-**DAG Topology:** Second-Order Derivation (In-Degree: 52 from CL; Out-Degree: → CI, LP)
-**Fed by:** CL (Conceptual Logical — 52 derivations)
+**DAG Topology:** Second-Order Derivation (In-Degree: from CL; Out-Degree: → CI, LP)
+**Fed by:** CL (Conceptual Logical — derivations)
 **Feeds:** CI (Conceptual Implementation — constrains CP shapes), LP (Logical Physical — applies CP to logical depth)
 **Derivation Formula:** CP = CL × CC
 **Entry Count:** 86

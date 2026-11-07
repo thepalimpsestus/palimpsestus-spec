@@ -4,7 +4,7 @@
 **Classification:** Constitutional — Governs All Components
 **Entry Count:** 665
 **DAG Topology:** Fifth-Order Derivation (In-Degree: from LI, PP; Out-Degree: → II)
-**Fed by:** LI (Logical Implementation — 95 obligations), PP (Physical Physical — 724 topology dynamics)
+**Fed by:** LI (Logical Implementation — obligations), PP (Physical Physical — topology dynamics)
 **Feeds:** Implementation Implementation (II)
 **Derivation Formula:** PI = PP × LI (un-prefiltered physical collision)
 **Subsumption Accounting:** 68,780 total candidate pairs evaluated = 665 active primary PI constraints + 68115 subsumed pair unifications.

@@ -2,8 +2,8 @@
 
 **Status:** ACTIVE
 **Classification:** Constitutional — Governs All Components
-**DAG Topology:** Third-Order Derivation (In-Degree: 86 from CP; Out-Degree: → LI)
-**Fed by:** CP (Conceptual Physical — 86 shapes)
+**DAG Topology:** Third-Order Derivation (In-Degree: from CP; Out-Degree: → LI)
+**Fed by:** CP (Conceptual Physical — shapes)
 **Feeds:** LI (Logical Implementation — applies CI to logical depth)
 **Derivation Formula:** CI = CP × CL
 **Entry Count:** 66

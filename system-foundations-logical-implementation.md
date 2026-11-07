@@ -4,7 +4,7 @@
 **Classification:** Constitutional — Governs All Components
 **Entry Count:** 95
 **DAG Topology:** Fourth-Order Derivation (In-Degree: from LP, CI; Out-Degree: → downstream implementation cells)
-**Fed by:** LP (Logical Physical — 702 physical behavior compositions), CI (Conceptual Implementation — 66 engineering requirements)
+**Fed by:** LP (Logical Physical — physical behavior compositions), CI (Conceptual Implementation — engineering requirements)
 **Feeds:** Downstream implementation cells (pending)
 **Derivation Formula:** LI = LP × CI (filtered by shared CP lineage ancestry)
 

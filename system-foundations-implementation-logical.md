@@ -3,7 +3,7 @@
 **Status:** ACTIVE — Certified Architecture Reference  
 **Classification:** Constitutional — Governs All Component Process Definitions & Value Streams  
 **DAG Topology:** Fourth-Order Matrix Cell (In-Degree: from IC × PL; Out-Degree: → IP)  
-**Fed by:** IC (Implementation Conceptual — 32 atomic capability primitives), PL (Physical Logical — 327 physical flow dynamics)  
+**Fed by:** IC (Implementation Conceptual — atomic capability primitives), PL (Physical Logical — physical flow dynamics)  
 **Feeds:** IP (Implementation Physical — Physical Tasks & Execution Processes)  
 **Derivation Formula:** IL = IC × PL (10,464 candidate pairs unified into 32 canonical Logical Roles)  
 **Entry Count:** 32  

@@ -3,16 +3,16 @@
 **Status:** ACTIVE  
 **Classification:** Constitutional — Governs All Components  
 **DAG Topology:** Seventh-Order Derivation (In-Degree: from PI, IP; Out-Degree: Terminal Closure)  
-**Fed by:** PI (Physical Implementation — the primary substrate constraints), IP (Implementation Physical — 64 operational execution processes)  
+**Fed by:** PI (Physical Implementation — the primary substrate constraints), IP (Implementation Physical — operational execution processes)  
 **Derivation Formula:** II = IP × PI (Exhaustive qualitative derivation under Zero Pre-Filtering)  
 **Entry Count:** 64  
-**Candidate Pairs:** 5,568 (64 IP processes × 87 PI constraints evaluated under Zero Pre-Filtering)  
+**Candidate Pairs:** every IP process × every PI constraint, evaluated under Zero Pre-Filtering  
 
 Cell II is the **terminal closure cell** of the 4×4 Matrix DAG ($II = IP \times PI$). It models the platform's **Autonomic Nervous System (ANS) & Autonomous Substrate Physiology** (`entityType: "substrate-reaction-gate"`).
 
 While $IP$ processes represent executive/cognitive operational actions, Cell $II$ reaction gates are involuntary, sub-cognitive physical circuit reflexes that fire in-band without requiring executive planning or administrative overhead. Policy and enforcement occur in the exact same present-tense clock pulse ($PP-41$), keeping the operating system solvent and protected without legacy IT governance theater.
 
-Every candidate pair from $(IP_1 \times PI_1)$ through $(IP_{64} \times PI_{87})$ ($5,568$ candidate pairs total) underwent direct qualitative physical collision analysis without pre-filtering. Every derived entry defines a synchronous physical reaction gate, cites its parent $IP$ process and $PI$ substrate constraints (`**Applies to:**`), declares its **Physical Gate Category**, and emits a mandatory **Lock #0 Instantiation Verification Rule** that governs concrete hardware/software runtime engines (POSIX shared memory, Rust kernel, eBPF mesh).
+Every candidate pair of an IP process and a PI constraint underwent direct qualitative physical collision analysis without pre-filtering. Every derived entry defines a synchronous physical reaction gate, cites its parent $IP$ process and $PI$ substrate constraints (`**Applies to:**`), declares its **Physical Gate Category**, and emits a mandatory **Lock #0 Instantiation Verification Rule** that governs concrete hardware/software runtime engines (POSIX shared memory, Rust kernel, eBPF mesh).
 
 ---
 

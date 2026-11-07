@@ -2,8 +2,8 @@
 
 **Status:** ACTIVE
 **Classification:** Constitutional — Governs All Components
-**DAG Topology:** First-Order Derivation (In-Degree: 11 from CC; Out-Degree: → CP, LL)
-**Fed by:** CC (Conceptual Conceptual — the 11 irreducible foundations)
+**DAG Topology:** First-Order Derivation (In-Degree: from CC; Out-Degree: → CP, LL)
+**Fed by:** CC (Conceptual Conceptual — the irreducible foundations)
 **Feeds:** CP (Conceptual Physical — manifests CL as shapes), LL (Logical Logical — applies CL to logical depth)
 **Derivation Formula:** CL = CC × CC
 **Entry Count:** 52
