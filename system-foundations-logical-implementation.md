@@ -10,9 +10,9 @@
 
 What implementation constraints emerge when a specific physical behavior (LP) must be built subject to a specific engineering requirement (CI)? Each LI entry is the irreducible obligation that arises only at the intersection of a physical structure and an implementation constraint — what neither the behavior alone nor the requirement alone mandates.
 
-**Compression:** Multiple LP entries sharing the same CP ancestor may converge into a single LI when they impose the same implementation constraint under a given CI. This is the same convergence principle that produced 66 CI from 85 CP.
+**Compression:** Multiple LP entries sharing the same CP ancestor may converge into a single LI when they impose the same implementation constraint under a given CI. This is the same convergence principle that produced CI from CP.
 
-**Filter:** Only LP × CI pairs sharing ≥1 CP ancestor in their derivation lineage are eligible. 788 valid pairs from 46,332 raw.
+**Filter:** Only LP × CI pairs sharing ≥1 CP ancestor in their derivation lineage are eligible. 788 valid pairs.
 
 ---
 

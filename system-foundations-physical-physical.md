@@ -13,7 +13,7 @@ What physical-physical constraints emerge when LP's physical behaviors operate o
 
 **Entry Count:** 724 (Batch 1: LP-1–23, PP-1–40; Batch 2: LP-25–50, PP-41–74; Batch 3 pending)  
 **Eligible Pairs:** 1,049 total (LP × PL pairs sharing ≥1 common LL ancestor)  
-**Source:** LP (706) × PL (327) crossing
+**Source:** LP × PL crossing
 
 ---
 

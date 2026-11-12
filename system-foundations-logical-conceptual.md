@@ -2,8 +2,8 @@
 
 **Status:** ACTIVE
 **Classification:** Constitutional — Governs All Components
-**DAG Topology:** Second-Order Foundation (In-Degree: 11 from CC; Out-Degree: → LL, PC)
-**Fed by:** CC (Conceptual Conceptual — the 11 irreducible axioms)
+**DAG Topology:** Second-Order Foundation (In-Degree: from CC; Out-Degree: → LL, PC)
+**Fed by:** CC (Conceptual Conceptual — the irreducible axioms)
 **Feeds:** LL (Logical Logical — combines LC axioms with CL derivations), PC (Physical Conceptual — applies LC to the physical domain)
 **Derivation Formula:** LC = CC applied to Logic domain
 **Entry Count:** 11

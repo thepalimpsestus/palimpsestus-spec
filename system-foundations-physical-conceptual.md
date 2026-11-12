@@ -3,7 +3,7 @@
 **Status:** ACTIVE
 **Classification:** Constitutional — Governs All Components
 **DAG Topology:** Third-Order Foundation (In-Degree: from LC; Out-Degree: → PL, PP)
-**Fed by:** LC (Logical Conceptual — the 11 irreducible axioms of derivation)
+**Fed by:** LC (Logical Conceptual — the irreducible axioms of derivation)
 **Feeds:** PL (Physical Logical — combines PC axioms with LL derivations), PP (Physical Physical — applies PC axioms to the physical domain)
 **Derivation Formula:** PC = LC applied to Physical Structure
 
