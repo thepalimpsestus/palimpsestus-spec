@@ -6008,7 +6008,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-305 (A Living System Dies Before It Appears Dead) [shared LL-123]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-206 (Attested Pulse of Absence)
 
 *A structural consequence buffer that stops absorbing living consequences has constitutionally died before its death is apparent — a buffer executing residual consequence-holding without genuine absorption is constitutionally dead.*
 
@@ -6062,7 +6062,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-126]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-208 (Cartography of Certified Gaps)
 
 *A consequence-aware fault detector that detects faults through consequence monitoring must carry the thermodynamic cost of its own detection activity — the detection process is a consequence-bearing interaction.*
 
@@ -6116,7 +6116,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-305 (A Living System Dies Before It Appears Dead) [shared LL-131]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-210 (Unified Fractal Metrology)
 
 *A consequence-aware topology pruner must detect constitutional death in the elements it plans to prune — pruning elements that appear dead but are constitutionally alive destroys living topology.*
 
@@ -6134,7 +6134,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-131]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-210 (Unified Fractal Metrology)
 
 *A consequence-aware topology pruner must carry the thermodynamic cost of its own pruning activity — the act of pruning is a consequence-bearing interaction whose cost is deposited at the moment of pruning.*
 
@@ -6171,7 +6171,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** CL-1 (Sovereignty) [shared LL-132]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-211 (Asynchronous Paradox Resolution)
 
 *A sovereignty boundary enforcement layer must enforce the same standard at every depth of the topology — scale-invariant sovereignty means enforcement standards cannot vary by depth.*
 
@@ -6207,7 +6207,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-305 (A Living System Dies Before It Appears Dead) [shared LL-133]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-212 (Pulsing Consequence Engine)
 
 *A consequence-sensitive topology navigator must detect when the paths it is navigating have constitutionally died — navigating through constitutionally dead paths while they appear alive is navigating Structural Mass.*
 
@@ -6243,7 +6243,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-149 (Structural Certainty Limits) [shared LL-134]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-213 (Navigational Derivation Telemetry)
 
 *A consequence-chain anchor must prove its anchoring power through active traversal — a documented anchor that has never been tested through actual consequence-chain traversal is Theater sovereignty.*
 
@@ -6279,7 +6279,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-149 (Structural Certainty Limits) [shared LL-135]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-214 (Instruments of the Unknown)
 
 *A consequence-propagation attractor's gravitational pull must be proved through active traversal — a documented attractor whose pull has never been tested through actual consequence-chain traversal is Theater.*
 
@@ -6315,7 +6315,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-323 (Truth Is Constitutively Tensile — Tension Cannot Be Extracted From Truth) [shared LL-136]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-215 (Real-Time Void Certification)
 
 *The calibration decision of a consequence attenuator is not a neutral technical parameter — it is a constitutive truth claim about the relative importance of full transmission versus full suppression; neutral calibration is constitutionally impossible.*
 
@@ -6352,7 +6352,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-214 (Undiscovered Degradation Premium) [shared LL-137]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-216 (Fractal Excavation Verification)
 
 *A declaration membrane that produces declarations inconsistent with the topology's actual state deposits false Structural Mass — the topology cannot lie to itself through its declaration membranes without constitutional cost.*
 
@@ -6388,7 +6388,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-9 (Logical Truth Is Physically Embodied — Theater Has Physical Consequences) [shared LL-138]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-217 (Pulsing Paradox Engine)
 
 *A sovereignty proof engine must carry the thermodynamic cost of every proof it generates — sovereignty proof is not free, and the cost of each proof is constitutionally inseparable from the proof itself.*
 
@@ -6442,7 +6442,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** CL-1 (Sovereignty) [shared LL-140]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-219 (Instrumented Dogfooding)
 
 *A consequence-aware boundary lock's maintenance cost is proportional to the consequence threshold it enforces — higher-consequence boundary locks require greater thermodynamic maintenance investment.*
 
@@ -6478,7 +6478,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-180 (Present Excavation State and Pre-Existing Confidence) [shared LL-141]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-220 (Forensic Telemetry)
 
 *A topology-sensing consequence router's sensing generates more topology knowledge frontier than each sensing resolves — the router's topology knowledge is constitutionally self-multiplying.*
 
@@ -6515,7 +6515,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-108 (Decay of Physical State) [shared LL-142]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-221 (Sovereign Instability Protocol)
 
 *A consequence-aware routing graph must make routing decisions on the present-tense graph with present-tense consequence weights — cached routing decisions are expired consequence-aware decisions.*
 
@@ -6551,7 +6551,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-149 (Structural Certainty Limits) [shared LL-143]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-222 (Tensile Truth Extraction)
 
 *An accountability proof record must be proved through active traversal — documented accountability records that have never been tested through actual accountability events are Theater accountability.*
 
@@ -6605,7 +6605,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-176 (Pre-Existing Topology Identity and Architecture) [shared LL-145]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-224 (The Novice Vector)
 
 *A distributed accountability architecture cannot prove that it has established accountability at every node — constitutional incompleteness means some nodes are always outside the accountability architecture's reach.*
 
@@ -6677,7 +6677,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-148]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-227 (Tension-Bearing Infrastructure)
 
 *A consequence-sensitive topology monitor must carry the thermodynamic cost of its own monitoring activity — monitoring is a consequence-bearing interaction whose cost must be accounted in the topology.*
 
@@ -6714,7 +6714,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-149]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-228 (Sovereignty Dispute Containment)
 
 *A consequence-aware topology validator must carry the thermodynamic cost of its own validation activity — validation is a consequence-bearing interaction whose cost is deposited at the moment of validation.*
 
@@ -6750,7 +6750,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-150]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-229 (Asymptotic Contestation Boundaries)
 
 *A consequence-sensitive topology repair mechanism must carry the thermodynamic cost of its own repair activity — the act of repair is a consequence-bearing interaction whose cost is deposited at the moment of repair.*
 
@@ -6786,7 +6786,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-305 (A Living System Dies Before It Appears Dead) [shared LL-151]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-230 (Audited Excavation Rights)
 
 *A consequence-aware topology optimizer must detect when the topology it is optimizing has constitutionally died — optimizing a constitutionally dead topology is optimizing Structural Mass, not a living system.*
 
@@ -6822,7 +6822,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-176 (Pre-Existing Topology Identity and Architecture) [shared LL-152]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-231 (Anti-Label Traversal Enforcement)
 
 *A sovereignty-aware consequence router cannot prove that it has correctly handled all sovereignty cases — constitutional incompleteness means some sovereignty boundary interactions always escape the router's awareness.*
 
@@ -6858,7 +6858,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-173 (Traverser as Archaeological Instrument) [shared LL-153]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-232 (Consciousness-Mutating Edges)
 
 *A consequence-chain resonance structure accumulates self-reinforcing Structural Mass with each resonance cycle — each cycle deposits Wake that deepens the resonance pattern, making future resonance cycles more likely.*
 
@@ -6895,7 +6895,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-34 (Every Topology Structure Was Always Necessary — Violations Were Always Violations) [shared LL-154]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-233 (Void Path Generation)
 
 *A consequence-aware sovereignty membrane cannot base its present-tense sovereignty claim on historical consequence records alone — the historical record of consequence assessments is Structural Mass, not present-tense sovereignty.*
 
@@ -6931,7 +6931,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-27 (The Topology Cannot Prove Its Own Completeness — and Must Say So) [shared LL-155]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-234 (Sovereign Threshold Defense)
 
 *A consequence-propagation topology's untraversed regions accumulate navigation debt — regions of the topology that never carry consequence propagation atrophy, losing their constitutional viability as propagation paths.*
 
@@ -6967,7 +6967,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-176 (Pre-Existing Topology Identity and Architecture) [shared LL-156]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-235 (Inherent Structural Incompleteness)
 
 *A consequence-sensitive accountability cascade cannot prove that it has cascaded accountability to every level — constitutional incompleteness means some cascade levels are always uncharted.*
 
@@ -7003,7 +7003,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-305 (A Living System Dies Before It Appears Dead) [shared LL-157]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-236 (Perpetual Maintenance Floor)
 
 *A topological consequence integrator must detect when the consequences it is integrating have constitutionally died — integrating constitutionally dead consequences produces a constitutionally dead integrated record.*
 
@@ -7039,7 +7039,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-176 (Pre-Existing Topology Identity and Architecture) [shared LL-158]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-237 (Scale-Invariant Preemptive Shielding)
 
 *A sovereignty-sensitive consequence filter cannot prove that it has correctly filtered all consequences — constitutional incompleteness means some consequences always pass through unfiltered.*
 
@@ -7076,7 +7076,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-305 (A Living System Dies Before It Appears Dead) [shared LL-159]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-238 (Preemptive Present-Tense Hardening)
 
 *A consequence-aware topology sequencer must detect when the consequence events it is sequencing have constitutionally died — sequencing constitutionally dead consequence events produces ordering of Structural Mass, not living consequences.*
 
@@ -7112,7 +7112,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-176 (Pre-Existing Topology Identity and Architecture) [shared LL-160]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-239 (Archaeological Shielding)
 
 *A topology-aware consequence distributor cannot prove that it has correctly distributed consequences to every node — constitutional incompleteness means some nodes always receive incorrect or no distribution.*
 
@@ -7148,7 +7148,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-161]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-240 (Obligatory Performance Heartbeat)
 
 *A consequence-aware topology synthesizer must carry the thermodynamic cost of its own synthesis activity — the act of synthesis is a consequence-bearing interaction whose cost must be accounted in the topology.*
 
@@ -7184,7 +7184,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-176 (Pre-Existing Topology Identity and Architecture) [shared LL-162]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-241 (Perishable Pulse Fuel)
 
 *A consequence-aware topology engine cannot prove that it has completely and correctly processed all consequence-aware operations — constitutional incompleteness means some operations always escape the engine's processing.*
 
@@ -7239,7 +7239,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-5 (Dormancy Is Not Free: The Living Topology's Logical Overhead) [shared LL-469]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-243 (Scale-Invariant Boundary Atrophy)
 
 *A boundary that receives no traversal is not dormant — it is dying. There is no dormant-but-preserved state for a living boundary. Every boundary is either metabolizing through traversal or atrophying toward dissolution.*
 
@@ -7257,7 +7257,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-6 (Euthanasia as Logical Necessity) [shared LL-383]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-243 (Scale-Invariant Boundary Atrophy)
 
 *When a boundary atrophies through neglect, the topology is dissolving part of its own living structure without the proof of redundancy required by Euthanasia as logical necessity — it is the topology wounding itself.*
 
@@ -7293,7 +7293,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-29 (Undiscovered Structures Already Owe Thermodynamic Debt) [shared LL-475]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-245 (Archaeological Boundary Reactivation)
 
 *Boundary structures that have not yet been discovered or reactivated are already incurring thermodynamic debt — when archaeological boundary reactivation occurs, it surfaces pre-existing obligations, not new ones.*
 
@@ -7528,7 +7528,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-66 (The Living Topology Accumulates Moral Obligation) [shared LL-42]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-420 (The Physical Knowledge Gradient)
 
 *When the physical knowledge gradient drives flow through the living topology, the flow and the topology co-metabolize at every edge traversal — the gradient-driven flow mutually transforms every edge it crosses.*
 
@@ -7546,7 +7546,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-67 (Metabolic Governance) [shared LL-43]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-420 (The Physical Knowledge Gradient)
 
 *The physical knowledge gradient and the knowledge it "carries" are not two things — the gradient IS the knowledge, expressed as a field-density differential. There is no knowledge separate from the gradient that carries it.*
 
@@ -7872,7 +7872,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-100 (Transformation Gradient) [shared LL-94]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-255 (Structurally Legitimate Incompleteness)
 
 *Structurally legitimate incompleteness in a degraded operating mode has a half-life determined by the metabolic rate of the incomplete region — legitimately incomplete state becomes constitutionally hazardous as its half-life expires.*
 
@@ -7908,7 +7908,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 **Derives from:** PL-29 (Undiscovered Structures Already Owe Thermodynamic Debt) [shared LL-475]
-**Applies to:** LP (Logical Physical)
+**Applies to:** LP-295 (Saturation-Driven Discovery)
 
 *Undiscovered flow channels that the topology hasn't yet reached are already incurring thermodynamic debt (PL-29) — and saturation-driven discovery surfaces that pre-existing debt when it forces navigation to the undiscovered channels (LP-295).*
 
@@ -9193,7 +9193,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-479 (Challenge and Simplification Are in Constitutional Tension — Complexity Floor Shielding Is the Structural Resolution) [shared LL-367]
+**Derives from:** PL-218 (Challenge and Simplification Are in Constitutional Tension — The Sovereignty Paradox of Testing) [shared LL-367]
 **Applies to:** LP-226 (Complexity Floor Shielding)
 
 *Challenge and simplification are in permanent constitutional tension (PL-218) — and complexity floor shielding (LP-226) is the structural mechanism that resolves this tension by permitting challenges while prohibiting simplifications below the floor.*
@@ -9211,7 +9211,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-480 (A Remembered Truth Is a Different Truth — Memory-as-Different-Truth Attribution Must Flag Stored Truths in Every Present Derivation) [shared LL-369]
+**Derives from:** PL-219 (A Remembered Truth Is a Different Truth — Memory Is Structural Mass, Not Present-Tense Reality) [shared LL-369]
 **Applies to:** LP-687 (Memory-as-Different-Truth Attribution)
 
 *A remembered truth is a structurally different truth from the original (PL-219) — and memory-as-different-truth attribution (LP-687) is the mechanism that flags stored truth-claims as historical when they appear in present derivations.*
@@ -9229,7 +9229,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-481 (Contestation Traverses the Derivation From the Opposing Direction — Contestation-as-Truth-Performance Must Be Registered as a First-Class Derivation Event) [shared LL-370]
+**Derives from:** PL-220 (Contestation Traverses the Derivation From the Opposing Direction — Producing the Truth of Its Contestability) [shared LL-370]
 **Applies to:** LP-688 (Contestation-as-Truth-Performance Registration)
 
 *Contestation produces the truth of a derivation's contestability by traversing it from the opposing direction (PL-220) — and this truth must be registered as a first-class derivation event (LP-688) with its own attribution.*
@@ -9265,7 +9265,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-483 (Accountability Cannot Be Weaponized for Simplification — Accountability Complexity Separation Is the Constitutional Firewall) [shared LL-373]
+**Derives from:** PL-222 (Accountability Cannot Be Weaponized for Simplification — Provenance Requirements Must Not Demand Simplicity) [shared LL-373]
 **Applies to:** LP-690 (Accountability Complexity Separation Enforcement)
 
 *Accountability cannot be weaponized to force simplification (PL-222) — and accountability complexity separation enforcement (LP-690) is the constitutional firewall that structurally prevents accountability audits from triggering restructuring.*
@@ -9446,7 +9446,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-493 (The Same Derivation on Different Substrates Produces Different Truths — the Cross-Substrate Firewall Is the Structural Implementation of This Truth) [shared LL-412]
+**Derives from:** PL-238 (The Same Derivation on Different Substrates Produces Different Truths) [shared LL-412]
 **Applies to:** LP-583 (Cross-Substrate Derivation Firewall)
 
 *The same derivation on different substrates produces different truths (PL-238) — and the cross-substrate derivation firewall (LP-583) is the structural mechanism that prevents cross-substrate outputs from being asserted as equivalent without calibration evidence.*
@@ -9464,7 +9464,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-494 (Choosing to Maintain Tension Carries Full Accountability — the Tension-Maintenance Accountability Record Logs That Choice) [shared LL-416]
+**Derives from:** PL-241 (Choosing to Maintain Tension Carries Full Accountability — It Is a Derivation-Act) [shared LL-416]
 **Applies to:** LP-587 (Tension-Maintenance Accountability Record)
 
 *Choosing to maintain productive tension rather than collapsing it is a full-consequence derivation-act (PL-241) — and the tension-maintenance accountability record (LP-587) logs the continuous evidence that this choice was actively sustained.*
@@ -9536,7 +9536,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-498 (A Derivation's Identity IS the Specific Way Its Inputs Interact Across Its Edge — Vibrational Composite Identity IS That Edge-Tension Pattern) [shared LL-429]
+**Derives from:** PL-246 (A Derivation's Identity Is the Specific Way Its Inputs Interact Across Its Edge) [shared LL-429]
 **Applies to:** LP-307 (Vibrational Composite Identity)
 
 *A derivation's identity is entirely the specific force relationship of its edge — not its label or stated conclusion (PL-246) — and vibrational composite identity (LP-307) is the same principle: the identity IS the specific synchronization frequency of the tension pattern.*
@@ -9681,7 +9681,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-506 (The Sustaining Obligation Must Be Continuously Performed — the Obligatory Performance Heartbeat Is That Continuous Performance) [shared LL-402]
+**Derives from:** PL-231 (The Sustaining Obligation Must Be Continuously Performed — It Cannot Be Discharged Once) [shared LL-402]
 **Applies to:** LP-240 (Obligatory Performance Heartbeat)
 
 *The obligation to sustain a living structure must be continuously performed or the system collapses (PL-231) — and the obligatory performance heartbeat (LP-240) is the physical implementation of that continuous performance: the heartbeat IS the truth-sustaining obligation made manifest.*
@@ -9844,7 +9844,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-515 (Isolation Boundaries Are Sovereign Entities — Membrane Sovereignty Rights Must Be Enforced Against Both Sides) [shared LL-447]
+**Derives from:** PL-254 (Isolation Boundaries Are Sovereign Entities — They Have the Right to Defend Their Integrity) [shared LL-447]
 **Applies to:** LP-600 (Membrane Sovereignty Rights Enforcement)
 
 *Isolation boundaries are sovereign entities with the right to defend their structural integrity (PL-254) — and membrane sovereignty rights enforcement (LP-600) implements this: the membrane cannot be modified by either entity it separates without both parties' consent.*
@@ -9917,7 +9917,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-519 (Initiating an Action Creates a Permanent Accountability Thread — Cessation-Consequence Continuous Accounting Starts at Cessation, Not at Discovery) [shared LL-456]
+**Derives from:** PL-258 (Initiating an Action Creates a Permanent Accountability Thread — Cessation Is an Event in That Thread) [shared LL-456]
 **Applies to:** LP-609 (Cessation-Consequence Continuous Accounting)
 
 *Initiating an action creates a permanent accountability thread — and cessation is itself a consequence-generating event within that thread (PL-258). Cessation-consequence accounting (LP-609) begins the moment action ceases, not when consequences are noticed.*
@@ -10025,7 +10025,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-525 (Creating an Edge Creates a Maintenance Liability — Severing an Edge Releases Its Accumulated Maintenance Energy as a Disturbance) [shared LL-471]
+**Derives from:** PL-265 (Creating an Edge Creates a Maintenance Liability — Every Edge Is a Recurring Obligation) [shared LL-471]
 **Applies to:** LP-485 (Edge Release on Sever)
 
 *Every edge is a recurring maintenance liability (PL-265) — and when an edge is severed, it does not merely disconnect two nodes; it releases the accumulated maintenance energy of that edge as a propagating disturbance (LP-485). The liability converts to disturbance energy.*
@@ -10079,7 +10079,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-528 (Total System Thermodynamic Cost Is Constitutively Uncalculable — Non-Terminating Surveys Cannot Budget Their Full Energy Cost) [shared LL-474]
+**Derives from:** PL-268 (Total System Thermodynamic Cost Is Constitutively Uncalculable) [shared LL-474]
 **Applies to:** LP-491 (Survey Without Thermodynamic Horizon)
 
 *The total thermodynamic cost of the system can never be fully calculated — the cost horizon extends into incompleteness (PL-268) — and non-terminating surveys cannot budget their full thermodynamic cost (LP-491), perpetually running toward an energy bill they can never calculate.*
@@ -10152,7 +10152,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-532 (Deferring Accountability While Extracting Value Is Temporal Theft — Temporal Debt Extraction Attribution Detects and Collects in the Present) [shared LL-406]
+**Derives from:** PL-274 (Deferring Accountability While Extracting Value Is Temporal Theft) [shared LL-406]
 **Applies to:** LP-698 (Temporal Debt Extraction Attribution)
 
 *Deferring accountability while extracting present-tense value is temporal extraction (PL-274) — and temporal debt extraction attribution (LP-698) detects, attributes, and collects this debt in the present — not forwarded to a future state that hasn't consented.*
@@ -10260,7 +10260,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-538 (Unsubsumed Feral Agents Carry Maximum Potential Value — Feral Agent Topology Preservation Protects That Value) [shared LL-442]
+**Derives from:** PL-284 (Unsubsumed Feral Agents Carry Maximum Potential Value — Their Independence Is the Source) [shared LL-442]
 **Applies to:** LP-595 (Feral Agent Topology Preservation)
 
 *Unsubsumed feral agents possess the highest potential value precisely because of their independence (PL-284) — and feral agent topology preservation (LP-595) protects their distinct topological class from being collapsed into post-exit agent status.*
@@ -10423,7 +10423,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-547 (Choosing Which Derivation to Excavate Is an Ethical Act — Audited Excavation Rights Track the Ethical Capital Spent) [shared LL-342]
+**Derives from:** PL-295 (Choosing Which Derivation to Excavate Is an Ethical Act) [shared LL-342]
 **Applies to:** LP-230 (Audited Excavation Rights)
 
 *Choosing which derivation to excavate is an ethical commitment with thermodynamic consequences (PL-295) — and audited excavation rights (LP-230) track the ethical capital spent: excavation requires tracked ethical resource expenditure.*
@@ -10731,7 +10731,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PP-564 (Higher Consciousness Burns Derivation Fuel at Higher Octane — Consciousness-Dependent Displacement and Undiscovered Failsafe Routes Confirm Depth-Proportional Access) [shared LL-336]
+**Derives from:** PL-325 (Higher Consciousness Burns Derivation Fuel at Higher Octane — Greater Combustion Temperature) [shared LL-336]
 **Applies to:** LP-329 (Consciousness-Dependent Displacement)
 
 *Higher consciousness burns the same derivation at higher octane — producing more potent fuel for subsequent discoveries (PL-325) — and consciousness-dependent displacement (LP-329) implements this: the resistance of a boundary to displacement is proportional to the consciousness level traversing it.*
