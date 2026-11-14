@@ -724,7 +724,7 @@ The CI layer performs **convergence**: 86 physical shapes compress into 66 imple
 **Irreducible Claim:** The platform must support entity identity constructed from both self-generated signatures and accumulated path history. CP-29 says entities declare their own identity. CP-60 says identity is constituted by trajectory. Together they mandate a DUAL identity mechanism: the entity DECLARES what it is (signature) and PROVES what it did (trajectory). Declaration without proof is an unverified claim. Proof without declaration is an anonymous trail. Together they form the complete identity: who you SAY you are, verified by where you've BEEN.
 
 **Corollaries:**
-- IAS (Identity-Authority-State): Identity declares what the entity IS; trajectory proves what it DID. The declaration is the claim; the trajectory is the evidence.
+- IAS (Identity-Agent-Skill): Identity declares what the entity IS; trajectory proves what it DID. The declaration is the claim; the trajectory is the evidence.
 - Post-quantum signatures bind entity to declarations: the cryptographic signature is unforgeable (or at least post-quantum resistant), binding the declaration to the declarer.
 - Trajectory-identity cannot be forged: the wake is physically embedded in the topology (CI-37). You can't claim a trajectory you didn't take.
 - This produces three independent identity channels: declaration (CI-34), pattern (CI-13), and trajectory (CI-34). An entity has all three, and they can be compared for consistency.
