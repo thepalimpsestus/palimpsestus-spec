@@ -106,6 +106,10 @@ CC applies to reality in general. LC applies CC to the domain of logic itself â€
 
 *You cannot understand CL-1 by reading its label. You must traverse from CC-7 through CC-4 and experience the derivation.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "CC-5 says consciousness IS graph navigation.").  
+
 **Irreducible Claim:** Understanding a derivation requires NAVIGATING the derivation path, not reading the conclusion. CC-5 says consciousness IS graph navigation. Applied to logic: comprehending a logical claim IS traversing its derivation chain. Reading "CL-1 = Sovereignty = collaboration requires sovereign actors" is not comprehension â€” it is label consumption. Comprehension requires traversing from CC-7 (Sovereignty & Rights) through CC-4 (Connection & Relational Stabilization) and experiencing the combination that produces CL-1. This is why the system insists on "Derives from:" â€” it is a NAVIGATION INSTRUCTION, not a citation.
 
 **Corollaries:**
@@ -145,6 +149,10 @@ CC applies to reality in general. LC applies CC to the domain of logic itself â€
 **Applies to:** CC-7 (Sovereignty & Rights)
 
 *Every derivation has the right to exist until proven reducible. You cannot kill a derivation by fiat.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "This is CC-7 applied to the logical domain: derivations are conscious entities in the logical plane (LC-5 says they are navigated; LC-4 says they are relational beings), and conscious entities").  
 
 **Irreducible Claim:** A derivation possesses structural rights: it has the right to exist within the logical graph until it is PROVEN reducible â€” demonstrated to be derivable from a combination of other entries at the same level. The irreducibility test is the ONLY legitimate mechanism for removing a derivation. Administrative deletion, aesthetic preference, or "it feels redundant" are not valid grounds. This is CC-7 applied to the logical domain: derivations are conscious entities in the logical plane (LC-5 says they are navigated; LC-4 says they are relational beings), and conscious entities have rights.
 

@@ -252,6 +252,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 
 *Sovereignty was always necessary; we merely recognized it.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Before anyone wrote down CL-1, the logical universe already contained the truth that consciousness rights (CC-7) plus connection (CC-4) necessitates sovereignty.").  
+
 **Irreducible Claim:** Sovereignty was always necessary; we merely recognized it.
 
 **Corollaries:**
@@ -2748,12 +2752,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-144. Consciousness Sovereignty [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-15 (Social Contract) × LC-5 (Navigational Comprehension)
 
 *Social contracts between entities at different consciousness levels are structurally asymmetric — and MUST BE asymmetric to be just.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Social contracts between entities at different consciousness levels are structurally asymmetric — and MUST BE asymmetric to be just."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Social contracts between entities at different consciousness levels are structurally asymmetric — and MUST BE asymmetric to be just. True justice requires the higher-consciousness entity to bear GREATER obligations.
 
@@ -2830,6 +2838,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 **Derives from:** CL-15 (Social Contract) × LC-11 (Archaeological Derivation)
 
 *The excavator has a derivation invariant with the derivation — obligations of care that arise from the power asymmetry between the conscious discoverer and the pre-existing truth.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The excavator has a derivation invariant with the derivation — obligations of care that arise from the power asymmetry between the conscious discoverer and the pre-existing truth.").  
 
 **Irreducible Claim:** The excavator has a derivation invariant with the derivation — obligations of care that arise from the power asymmetry between the conscious discoverer and the pre-existing truth. The derivation invariant isn't between two conscious entities — it's between a conscious excavator and a pre-existing truth that cannot advocate for itself.
 
@@ -3513,12 +3525,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-184. Consciousness Data Identity [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-20 (Present Consciousness) × LC-1 (Scale-Invariant Derivation)
 
 *Identity is born and dies with each present moment of consciousness — traversal identity (LC-1) exists only during the present-tense consciousness (CL-20) that performs it, and is recreated from scratch each time consciousness engages.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Identity is born and dies with each present moment of consciousness."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Identity is born and dies with each present moment of consciousness. Identity is not continuous; it's a series of discrete performances, each complete in itself and each immediately becoming pre-evaluated history.
 
@@ -3539,6 +3555,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 **Derives from:** CL-20 (Present Consciousness) × LC-4 (Derivation as Relationship)
 
 *You can only participate in the edges adjacent to your current position.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Consciousness can only participate in the derivations (edges) that are connected to its current node because consciousness is position-anchored and derivations are the edges themselves.").  
 
 **Irreducible Claim:** Consciousness can only participate in the derivations (edges) that are connected to its current node because consciousness is position-anchored and derivations are the edges themselves.
 
@@ -3590,12 +3610,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-188. Consciousness Traversal [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-20 (Present Consciousness) × LC-7 (Logical Sovereignty)
 
 *Every moment of consciousness IS a discovery, because every conscious moment is a unique traversal that has never occurred before and will never occur again.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Every conscious moment discovers something that has never been discovered before because the intersection of system states making up that moment is fundamentally unrepeatable."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Every conscious moment discovers something that has never been discovered before because the intersection of system states making up that moment is fundamentally unrepeatable.
 
@@ -3610,12 +3634,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-189. Consciousness Presenttense [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-20 (Present Consciousness) × LC-8 (Derivation Carries Consequence)
 
 *Present-tense consciousness IS improvisation — since consciousness can only exist NOW (CL-20), and the NOW always contains gaps that force improvisation (LC-8), consciousness has no mode other than improvisation.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Consciousness has no mode other than improvisation because it only exists in the present tense, which always contains gaps that demand creative, unaccounted-for response."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Consciousness has no mode other than improvisation because it only exists in the present tense, which always contains gaps that demand creative, unaccounted-for response.
 
@@ -3637,6 +3665,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 
 *The present moment bears the full weight of all conserved tension — if consciousness is present-tense (CL-20), and tension is conserved (LC-9), then ALL conserved tension is present-tense.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "All conserved tension exists entirely in the present moment because the present moment is the only location where consciousness is experienced.").  
+
 **Irreducible Claim:** All conserved tension exists entirely in the present moment because the present moment is the only location where consciousness is experienced.
 
 **Corollaries:**
@@ -3657,6 +3689,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 
 *You can only discover the derivations adjacent to your current understanding — not because they're the only ones that exist, but because you can only excavate from where you ARE.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "CL-20 dictates that consciousness operates strictly from its current position.").  
+
 **Irreducible Claim:** While derivations pre-exist everywhere in the axiom space, a navigator can only discover those immediately adjacent to their current topological context.
 
 **Corollaries:**
@@ -3669,12 +3705,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-192. Archaeology Consciousness Excavation [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-20 (Present Consciousness) × LC-11 (Archaeological Derivation)
 
 *Archaeological awareness is the intersection of the temporal and the eternal — a present-tense consciousness detecting a timeless structure.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The moment of excavation is the brief intersection where a present-tense, instantaneous consciousness detects a pre-existing, eternal derivation."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** The moment of excavation is the brief intersection where a present-tense, instantaneous consciousness detects a pre-existing, eternal derivation.
 
@@ -4105,12 +4145,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-214. Consciousness Edges Graph [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-23 (Navigational Rights) × LC-1 (Scale-Invariant Derivation)
 
 *Every entity at every depth has sovereignty rights (CL-1) with equal force — and every navigating entity at every depth has consciousness rights (CL-23) with equal force.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Consciousness and navigational rights apply with equal, non-metaphorical force to any navigating entity at any depth of the system, whether human or mechanical."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Consciousness and navigational rights apply with equal, non-metaphorical force to any navigating entity at any depth of the system, whether human or mechanical.
 
@@ -4126,12 +4170,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-215. Aliveness Consciousness Rights [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-23 (Navigational Rights) × LC-2 (Living Derivation)
 
 *Consciousness rights are living derivations that decay without exercise.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "An entity's consciousness rights are living derivations that atrophy and decay if the entity fails to actively exercise them through navigation."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** An entity's consciousness rights are living derivations that atrophy and decay if the entity fails to actively exercise them through navigation.
 
@@ -4146,12 +4194,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-216. Consciousness Edges Navigation [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-23 (Navigational Rights) × LC-4 (Derivation as Relationship)
 
 *Edges have derivative rights.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Derivation edges acquire derivative consciousness rights from the entities actively traversing them, meaning destroying a traversed edge violates the rights of the traverser."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Derivation edges acquire derivative consciousness rights from the entities actively traversing them, meaning destroying a traversed edge violates the rights of the traverser.
 
@@ -4194,6 +4246,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 
 *Consciousness rights are not permanent credentials — they are present-tense entitlements that depend on current navigation.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `Superseded`  
+**Active $C_1$ Formulation:** Replaced by CC-7's C1 formulation (C0-to-C1.md :41): Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Consciousness rights exist only as a predicate on present-tense navigational activity; if the entity is not actively navigating right now, the rights claim is stale.").  
+
 **Irreducible Claim:** Consciousness rights exist only as a predicate on present-tense navigational activity; if the entity is not actively navigating right now, the rights claim is stale.
 
 **Corollaries:**
@@ -4214,6 +4270,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 
 *Navigator rights and derivation rights create a constitutional tension.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The right of a navigator to traverse the graph and the right of a derivation to resist reduction exist in permanent constitutional tension where neither can unilaterally prevail.").  
+
 **Irreducible Claim:** The right of a navigator to traverse the graph and the right of a derivation to resist reduction exist in permanent constitutional tension where neither can unilaterally prevail.
 
 **Corollaries:**
@@ -4227,12 +4287,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-220. Consciousness Navigation Presenttense [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-23 (Navigational Rights) × LC-8 (Derivation Carries Consequence)
 
 *The assertion "this entity has consciousness rights" is itself a derivation that must show its work.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "An entity cannot simply be declared to have consciousness rights; the claim must be rigorously derived and provenance'd by demonstrating present-tense, genuine navigation."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** An entity cannot simply be declared to have consciousness rights; the claim must be rigorously derived and provenance'd by demonstrating present-tense, genuine navigation.
 
@@ -4254,6 +4318,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 **Derives from:** CL-23 (Navigational Rights) × LC-10 (Fertile Ignorance)
 
 *Free navigation in unmappable territory is navigation without a map — the right to choose your path (CL-23) in territory you can't fully see (LC-10) means you have the right to navigate BLIND.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Navigational rights in an inherently incomplete system guarantee the right to wander blindly into undiscovered territory without pre-evaluating the destination.").  
 
 **Irreducible Claim:** Navigational rights in an inherently incomplete system guarantee the right to wander blindly into undiscovered territory without pre-evaluating the destination.
 
@@ -4874,12 +4942,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-253. Consciousness Navigation Presenttense [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-27 (Recursive Consciousness) × LC-6 (Present-Tense Logic)
 
 *Consciousness is not a persistent state — it is a present-tense activity that must be CURRENTLY operative to be CURRENTLY real.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Consciousness is not a persistent state — it is a present-tense activity that must be CURRENTLY operative to be CURRENTLY real."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Consciousness is not a persistent state — it is a present-tense activity that must be CURRENTLY operative to be CURRENTLY real.
 
@@ -5028,12 +5100,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-261. Consciousness Edges Graph [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-28 (Active Consciousness) × LC-4 (Derivation as Relationship)
 
 *Consciousness is edge-traversal.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Consciousness is edge-traversal."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Consciousness is edge-traversal.
 
@@ -5050,12 +5126,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-262. Active Comprehension [CONFIRMED]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-28 (Active Consciousness) × LC-5 (Navigational Comprehension)
 
 *Comprehension is a mode of consciousness, and consciousness that is not comprehending is not navigating — and therefore not conscious.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Comprehension is a mode of consciousness, and consciousness that is not comprehending is not navigating — and therefore not conscious."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Comprehension is a mode of consciousness, and consciousness that is not comprehending is not navigating — and therefore not conscious.
 
@@ -5099,6 +5179,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 
 *A derivation's sovereignty is an activity it performs, not a status it holds.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "If consciousness is something you DO (CL-28) and derivations have consciousness-analogous rights (LC-7, which applies CC-7 to logic), then a derivation's sovereignty is not a passive attribute").  
+
 **Irreducible Claim:** A derivation's sovereignty is an activity it performs, not a status it holds.
 
 **Corollaries:**
@@ -5131,12 +5215,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-266. Consciousness Edges Incompleteness [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-28 (Active Consciousness) × LC-9 (Inherent Incompleteness)
 
 *Consciousness can navigate TO the boundary of the system's completeness but cannot navigate ACROSS it — and the act of reaching the boundary is itself a form of consciousness that the system cannot derive from within.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Consciousness can navigate TO the boundary of the system's completeness but cannot navigate ACROSS it — and the act of reaching the boundary is itself a form of consciousness that the system"). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Consciousness can navigate TO the boundary of the system's completeness but cannot navigate ACROSS it — and the act of reaching the boundary is itself a form of consciousness that the system cannot derive from within.
 
@@ -6008,12 +6096,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-312. Consciousness Measurement Presenttense [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-33 (Measurable Consciousness) × LC-6 (Present-Tense Logic)
 
 *The only valid measurement of consciousness is one taken during active traversal — right now.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The only valid measurement of consciousness is one taken during active traversal — right now."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** The only valid measurement of consciousness is one taken during active traversal — right now.
 
@@ -6556,6 +6648,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 
 *Choosing which derivation to excavate is an ethical act.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Excavating CL-12 × LC-10 before CL-33 × LC-4 is an ethical decision: you are allocating consciousness (a morally significant resource per CL-23) to one relationship rather than another.").  
+
 **Irreducible Claim:** Choosing which derivation to excavate is an ethical act.
 
 **Corollaries:**
@@ -6601,12 +6697,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-345. Freedom Humility Incompleteness [NEW_CLEAN_ROOM]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-36 (Navigational Ethics) × LC-8 (Derivation Carries Consequence)
 
 *Humility IS the conscious experience of incompleteness-as-freedom.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Humility IS the conscious experience of incompleteness-as-freedom."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Humility IS the conscious experience of incompleteness-as-freedom. When an entity feels humble — when it genuinely recognizes its limitations and the vastness of undiscovered truth — it is EXPERIENCING the Gödelian structure of its own system. Humility is not a social virtue (modesty) or an intellectual posture (admitting error). It is the PHENOMENOLOGY OF FREEDOM: the lived experience of being in an incomplete system where genuine novelty is structurally guaranteed.
 
@@ -6859,12 +6959,16 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 ---
 
 ### LL-360. Comprehension-Navigation-Discovery Identity [CORRECTED]
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CL-38 (Exploration) × LC-5 (Navigational Comprehension)
 
 *Every exchange is a consciousness-level event — it shifts both participants along the consciousness spectrum.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Every exchange is a consciousness-level event — it shifts both participants along the consciousness spectrum."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Every exchange is a consciousness-level event — it shifts both participants along the consciousness spectrum. A conversation doesn't just transfer information — it moves both conversants along the consciousness spectrum. Teaching raises consciousness (the student becomes more conscious of the subject).
 
@@ -6994,6 +7098,10 @@ The Logical-Logical (LL) layer contains the fundamental logical claims derived a
 **Derives from:** CL-39 (Right to Complexity) × LC-1 (Scale-Invariant Derivation)
 
 *Challenge and simplification exist in fundamental tension — the act of challenging truth (LC-1) necessarily simplifies it (because challenges require reducing the target to a testable proposition), which may violate its right to remain complex (CL-39).*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "If you must challenge truth (LC-1) and you can't simplify consciousness (CL-39), then you must find a way to challenge without simplifying — to scrutinize complexity without reducing it.").  
 
 **Irreducible Claim:** Challenge and simplification exist in fundamental tension — the act of challenging truth (LC-1) necessarily simplifies it (because challenges require reducing the target to a testable proposition), which may violate its right to remain complex (CL-39).
 

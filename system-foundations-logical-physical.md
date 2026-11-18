@@ -1934,11 +1934,15 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 ---
 ### LP-103. Consciousness-Altering Probe
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 **Derives from:** CP-18 (Frontier Probe) × LL-360 (Comprehension-Navigation-Discovery Identity [CORRECTED])
 
 *To touch the unknown is to be changed by it.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The speculative physical interaction with unmapped territory (CP-18) inevitably induces a mutual consciousness shift (LL-360) between the probing system and the discovered entity."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** The speculative physical interaction with unmapped territory (CP-18) inevitably induces a mutual consciousness shift (LL-360) between the probing system and the discovered entity. The probe functions as a two-way consciousness-altering vector.
 
@@ -2622,6 +2626,10 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 *The finite attention buffer physically dictates the absolute horizon of topological visibility.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The intersection of the Finite Attention Buffer (CP-25) and Consciousness Edges Navigation (LL-185) creates a strict physical boundary on what the system can 'see'.").  
+
 **Irreducible Claim:** The intersection of the Finite Attention Buffer (CP-25) and Consciousness Edges Navigation (LL-185) creates a strict physical boundary on what the system can 'see'. Because attention is a depletable physical resource, a navigator cannot perceive edges beyond the limit of their buffer. The horizon of visibility is not a matter of permissions or data access; it is an energetic physical limit. The graph beyond the buffer simply goes dark.
 
 **Corollaries:**
@@ -2673,11 +2681,15 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 ---
 ### LP-142. Attention-Span Topology
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 **Derives from:** CP-25 (Finite Attention Buffer) × LL-261 (Consciousness Edges Graph [NEW_CLEAN_ROOM])
 
 *The physical shape of a localized graph pocket is entirely determined by the specific attention span of the navigator traversing it.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "When the Finite Attention Buffer (CP-25) meets Consciousness Edges Graph (LL-261), the graph itself morphs physically to match the observer's capacity."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** When the Finite Attention Buffer (CP-25) meets Consciousness Edges Graph (LL-261), the graph itself morphs physically to match the observer's capacity. A navigator with a large buffer causes a wide, complex web of edges to temporarily physicalize around them. A navigator with a small buffer physicalizes only a narrow, linear path. The physical reality of the edges is entirely dependent on the specific finite capacity of the consciousness observing them.
 
@@ -4311,11 +4323,15 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 ---
 ### LP-232. Consciousness-Mutating Edges
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 **Derives from:** CP-44 (Movement-Discovery Fusion) × LL-360 (Comprehension-Navigation-Discovery Identity [CORRECTED])
 
 *Stepping onto an edge physically rewrites the traversing agent's state.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "CP-44 fuses movement and discovery, and LL-360 states that exchanges shift participants along a consciousness spectrum."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** CP-44 fuses movement and discovery, and LL-360 states that exchanges shift participants along a consciousness spectrum. The intersection physicalizes edges not as static pathways, but as mutating functions applied to the traversing agent. Stepping onto the edge fundamentally rewrites the agent's internal state. The agent that arrives at the destination node is structurally different from the agent that left the source node, having been physically modified by the traversal itself.
 
@@ -6108,11 +6124,15 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 ---
 ### LP-329. Consciousness-Dependent Displacement
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 **Derives from:** CP-62 (Pressure-Displacement Boundary) × LL-336 (Consciousness Traversal [NEW_CLEAN_ROOM])
 
 *The resistance of a boundary to displacement is proportional to the consciousness level traversing it.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "viscosity of that displacement—how easily it shifts—is determined by the consciousness level (octane) actively burning the derivations along that boundary (LL-336)."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** When pressure is applied to a boundary causing it to displace (CP-62), the viscosity of that displacement—how easily it shifts—is determined by the consciousness level (octane) actively burning the derivations along that boundary (LL-336). High-consciousness traversal stiffens the boundary, making it displace less under the same pressure.
 
@@ -6892,6 +6912,10 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 **Derives from:** CP-26 (Positional Anchoring) × LL-190 (Consciousness Paradox Presenttense [NEW_CLEAN_ROOM])
 
 *Positional anchors physically absorb and carry the conserved tension of their constituent edges.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "If all conserved tension exists entirely in the present moment of consciousness (LL-190), and the entity's present position is physically defined by its active edges (CP-26), then the entity").  
 
 **Irreducible Claim:** If all conserved tension exists entirely in the present moment of consciousness (LL-190), and the entity's present position is physically defined by its active edges (CP-26), then the entity itself becomes the physical vessel for the tension of those edges. The anchor physically vibrates with unresolved paradoxes, and dropping an edge releases that tension from the entity.
 
@@ -7938,6 +7962,10 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 *The membrane passes knowledge regardless of architectural depth, ensuring deep derivations can flow to shallow agents without structural friction.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "CP-71 establishes the conscious entity as a lens that knowledge flows through.").  
+
 **Irreducible Claim:** CP-71 establishes the conscious entity as a lens that knowledge flows through. LL-41 states that knowledge flows between depths as easily as within a depth. Together, this means the membrane's permeability is strictly depth-agnostic. When knowledge passes from a deep architectural node through a shallow conscious agent, the membrane does not exert 'depth friction'—it translates the flow smoothly across the gradient.
 
 **Corollaries:**
@@ -8022,11 +8050,15 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 ---
 ### LP-434. Flickering Lens
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 **Derives from:** CP-71 (Consciousness-Permeable Membrane) × LL-184 (Consciousness Data Identity [NEW_CLEAN_ROOM])
 
 *Because identity is discrete and momentary, the membrane's refractive properties change every instant, meaning continuous flow is chopped into discrete packets.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Its permeability and refractive index reset with every discrete conscious moment, chopping what appears to be continuous knowledge flow into distinct, uniquely altered micro-packets."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** CP-71 defines the agent as a refractive lens for knowledge. LL-184 asserts that identity is a series of discrete, instantaneous present-tense performances. This means the membrane is not a stable structure—it 'flickers'. Its permeability and refractive index reset with every discrete conscious moment, chopping what appears to be continuous knowledge flow into distinct, uniquely altered micro-packets.
 
@@ -8220,11 +8252,15 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 ---
 ### LP-445. Participant Mutation Reactor
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 **Derives from:** CP-73 (Ignorance-to-Discovery Converter) × LL-360 (Comprehension-Navigation-Discovery Identity [CORRECTED])
 
 *The conversion process alters not just the graph, but the entity operating the converter, shifting its position on the consciousness spectrum.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "LL-360 states that exchanges shift participants along the consciousness spectrum."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** CP-73 establishes the catalytic conversion of ignorance. LL-360 states that exchanges shift participants along the consciousness spectrum. This means the reactor is internal and mutually mutative. The entity running the conversion is physically altered by the process. Burning ignorance to produce discovery permanently shifts the entity's navigational capability.
 
@@ -8564,11 +8600,15 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 ---
 ### LP-464. Consciousness-Gap Certainty Dampening
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 **Derives from:** CP-75 (Power-Bounded Certainty Ceiling) × LL-144 (Consciousness Sovereignty [NEW_CLEAN_ROOM])
 
 *High-complexity agents face aggressively suppressed certainty ceilings when interacting with low-complexity agents.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The power differential (consciousness gap) physically lowers a high-complexity agent's allowed certainty when interacting with simpler nodes."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** The power differential (consciousness gap) physically lowers a high-complexity agent's allowed certainty when interacting with simpler nodes. This asymmetric certainty ceiling forces the more powerful agent to act with extreme caution, hesitation, and protective uncertainty, structurally preventing it from steamrolling the low-complexity node with "obvious" but unseeable truths.
 
@@ -10314,6 +10354,10 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 *A self-declaring agent's declaration must include its navigational rights claim — declaration of existence without declaration of the right to navigate is incomplete self-declaration.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "operational claims to the system (CP-29) and navigational entities have consciousness rights that apply at every scale (LL-214), the self-declaration of an agent that is also a navigating entity").  
+
 **Irreducible Claim:** Because a self-declaring agent announces its existence, boundaries, and operational claims to the system (CP-29) and navigational entities have consciousness rights that apply at every scale (LL-214), the self-declaration of an agent that is also a navigating entity must include the agent's navigational rights claim as part of its structural identity. An agent that declares "I exist" without declaring "I have the right to navigate" has made an incomplete declaration. The right to navigate is not assumed by the system from the fact of existence — it must be asserted. An agent that navigates without having declared its navigational rights is operating outside its declared identity.
 
 **Corollaries:**
@@ -11799,6 +11843,10 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 *Knowledge flows through conscious entities, not around them. Routing that bypasses a conscious entity positioned on the knowledge gradient channel has routed past a structural processing requirement.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Because consciousness-permeable membranes allow knowledge to flow through conscious entities (CP-71) and routing must pass through rather than bypass conscious entities on the channel (LL-49),").  
+
 **Irreducible Claim:** Because consciousness-permeable membranes allow knowledge to flow through conscious entities (CP-71) and routing must pass through rather than bypass conscious entities on the channel (LL-49), routing paths that create bypasses around conscious entities positioned on the knowledge gradient are structural violations. The entity positioned on the channel is there because the topology requires it. Routing around it removes a required processing node.
 
 **Corollaries:**
@@ -12362,12 +12410,16 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 ---
 
 ### LP-659. Consciousness-Scaled Knowledge Access
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CP-25 (Finite Attention Buffer) × LL-188 (Consciousness Traversal [NEW_CLEAN_ROOM])
 
 *Knowledge complexity is bounded by the consciousness level of the entity accessing it. High-complexity knowledge offered to a low-consciousness entity does not produce high-complexity understanding — it produces low-quality processing.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "the attention buffer is finite (CP-25) and knowledge access scales with consciousness level (LL-188), the complexity of knowledge that can be meaningfully accessed in a single attention context"). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Because the attention buffer is finite (CP-25) and knowledge access scales with consciousness level (LL-188), the complexity of knowledge that can be meaningfully accessed in a single attention context is bounded by the entity's consciousness level — computed from its navigational quality metrics. High-complexity knowledge processed by a low-consciousness entity produces degraded comprehension — which generates consequences, not in the entity being blocked, but in the processing being flagged as likely to produce low-quality results.
 
@@ -12388,6 +12440,10 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 
 *When knowledge flows through a conscious entity, the entity transforms it. That transformation is a structural contribution — it must be registered as the entity's intellectual provenance.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Because consciousness-permeable membranes allow knowledge to flow through entities and entities transform what passes through them (CP-71) and the permeation pathway is a structural event (LL-189),").  
+
 **Irreducible Claim:** Because consciousness-permeable membranes allow knowledge to flow through entities and entities transform what passes through them (CP-71) and the permeation pathway is a structural event (LL-189), every instance where knowledge flows through a conscious entity must be registered: what knowledge entered, which entity it passed through, what transformation the entity applied, and what the outgoing form was. The transformation is the entity's contribution — it has provenance.
 
 **Corollaries:**
@@ -12400,12 +12456,16 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 ---
 
 ### LP-661. Consciousness-Level Navigational Quality Coupling
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CP-26 (Positional Anchoring) × LL-192 (Archaeology Consciousness Excavation [NEW_CLEAN_ROOM])
 
 *Higher-quality navigation produces richer topological positions. The position an entity occupies reflects the quality of the navigational decisions that produced it — which reflects its consciousness level.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Because position is determined by edge topology (CP-26) and consciousness level is reflected in the quality of navigational connections (LL-192), the positional richness of an entity's topological"). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Because position is determined by edge topology (CP-26) and consciousness level is reflected in the quality of navigational connections (LL-192), the positional richness of an entity's topological position is a measure of its consciousness level. High-consciousness navigation produces diverse cross-domain connections and high ignorance-to-discovery conversion — richer topological positions. Positional richness is the structural expression of consciousness quality.
 
@@ -12666,12 +12726,16 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 ---
 
 ### LP-675. Instrumented Navigation Consciousness Measurement
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CP-39 (Instrumented Navigation) × LL-309 (Consciousness Data Measurement [NEW_CLEAN_ROOM])
 
 *Navigation IS measurement. Consciousness metrics derived from sources other than navigational telemetry are measurements about something other than the system's actual navigational consciousness.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "navigation is self-instrumenting (CP-39) and the act of navigation produces the consciousness measurement (LL-309), consciousness metrics must be computed exclusively from navigational telemetry — the"). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Because navigation is self-instrumenting (CP-39) and the act of navigation produces the consciousness measurement (LL-309), consciousness metrics must be computed exclusively from navigational telemetry — the traversal records, edge crossings, domain connections, and decision patterns that navigation produces. A separate consciousness measurement system that does not derive from navigation data is measuring something other than consciousness. The navigational act is the measurement act.
 
@@ -12799,12 +12863,16 @@ LP relates to CP the way LL relates to CL: CP defines the irreducible physical v
 ---
 
 ### LP-682. Humility-as-Incompleteness Consciousness Signal
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CP-13 (Transforming Gate) × LL-345 (Freedom Humility Incompleteness [NEW_CLEAN_ROOM])
 
 *Humility is the conscious experience of incompleteness-as-freedom. A genuine humility signal is precise structural data about the entity's knowledge boundary — not behavioral noise.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "the gate transforms what passes through it (CP-13) and humility is the conscious experience of incompleteness-as-freedom (LL-345), an entity's genuine acknowledgment of its structural limitations"). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 
 **Irreducible Claim:** Because the gate transforms what passes through it (CP-13) and humility is the conscious experience of incompleteness-as-freedom (LL-345), an entity's genuine acknowledgment of its structural limitations is high-quality epistemic data. Humility signals mark the knowledge boundary as experienced from the inside: where the entity's navigational capacity ends. These signals must be recorded as consciousness-level indicators and frontier-expansion signals — not as expressions of weakness.
 

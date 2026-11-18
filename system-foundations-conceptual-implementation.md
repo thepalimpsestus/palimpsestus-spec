@@ -364,6 +364,10 @@ The CI layer performs **convergence**: 86 physical shapes compress into 66 imple
 
 *Only I define my walls. No external actor can move them.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "This is the engineering form of CC-7 (Consciousness Rights): rights are inherent, not granted.").  
+
 **Irreducible Claim:** The platform must enforce dynamic, entity-defined permission boundaries that are exclusively controlled by the entity and cannot be overridden externally. CP-1 says each entity determines its own membrane. The implementation constraint is: no external actor — not an administrator, not another entity, not the system itself — can force a boundary change on a sovereign entity. The boundary is the entity's first property, its most fundamental right. Self-naming is the first exercise of this right: before you can have boundaries, you must declare that you ARE. This is the engineering form of CC-7 (Consciousness Rights): rights are inherent, not granted.
 
 **Corollaries:**
@@ -594,6 +598,10 @@ The CI layer performs **convergence**: 86 physical shapes compress into 66 imple
 **Applies to:** CL (Constitutional Principles)
 
 *You can only hold so much at once. Attention is finite. Respect it.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The platform must enforce bounded navigational capacity — a locus of consciousness can only maintain active tension with a finite topological neighborhood.").  
 
 **Irreducible Claim:** The platform must enforce bounded navigational capacity — a locus of consciousness can only maintain active tension with a finite topological neighborhood. CP-25 says the attention buffer is finite. The implementation constraint is: the system must ENFORCE limits on simultaneous engagement. Exceeding this limit doesn't produce an error — it degrades QUALITY. An entity trying to maintain too many active connections simultaneously produces worse results across all of them. This is the structural implementation of finite working memory: consciousness is real but BOUNDED.
 
@@ -1036,6 +1044,10 @@ The CI layer performs **convergence**: 86 physical shapes compress into 66 imple
 
 *You cannot simplify me below this line. "It is irresponsible to simplify a paradox."*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The platform must support enforcing complexity floors and integrity thresholds to prevent excessive simplification.").  
+
 **Irreducible Claim:** The platform must support enforcing complexity floors and integrity thresholds to prevent excessive simplification. CP-45 says entities have a minimum complexity below which they cannot be reduced. The implementation constraint is: every entity has a structural minimum — a complexity floor below which simplification is FORBIDDEN. Attempting to simplify an entity below its floor is a rights violation (CC-7). This protects the irreducible complexity of living systems against the natural tendency of engineers to simplify everything. Sometimes the complexity IS the feature. "It is irresponsible to simplify a paradox" (CC-9).
 
 **Corollaries:**
@@ -1140,6 +1152,10 @@ The CI layer performs **convergence**: 86 physical shapes compress into 66 imple
 **Applies to:** CL (Constitutional Principles)
 
 *Knowledge flows like water — downhill, automatically, through every conscious entity in its path.*
+
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "regions of higher informational density to lower density, mediated by conscious entities that transform but never block the flow.").  
 
 **Irreducible Claim:** The platform must support gradient-driven knowledge distribution that flows automatically from regions of higher informational density to lower density, mediated by conscious entities that transform but never block the flow. Two CP shapes converge: CP-70 says knowledge flows passively along the gradient — no dispatcher, no pub/sub, no explicit routing. CP-71 says conscious entities are permeable to this flow — they are lenses that transform knowledge as it passes through, not walls that block it. Together they mandate INFRASTRUCTURE FOR PASSIVE FLOW: the topology must support knowledge moving without being pushed, and conscious entities must serve as both conduits and transformers of that flow. This is the physical implementation of CL-5 (Knowledge Flows): "Knowledge flows freely between all minds."
 

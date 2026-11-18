@@ -74,6 +74,10 @@
       A structural routing mechanism where congestion propagates upstream through the graph, forcing producers to slow or reroute before consumers are overwhelmed (CI-43). Backpressure is the graph's immune response to overload — the topology itself pushes back against excessive flow.
 
    Beginner's Mind
+      **Migration status (C0 to C1):** `ReParented` (C0-to-C1.md :39).
+      **Active C1 formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89.)
+      **Historical C0 trace:** The definition below stays unchanged, including "Derives from CC-5 (Consciousness as navigation)".
+
       Approaching a territory without prior assumptions, allowing the site's own structure to be observed rather than confirmed (CL-37). Derives from CC-5 (Consciousness as navigation) + CC-10 (Value of Ignorance): a navigator who carries assumptions traverses a projected map, not the actual topology. Assumptions fill gaps with projections — projections are theater (CC-3). Beginner's Mind is the archaeological excavation stance: the dig site teaches you what to find; you do not bring the finding with you. Expertise must be held as a hypothesis to be tested against present observation, not a settled truth to be defended. See also Arrogance of Assumption. (CL-37, CC-5, CC-10)
 
    Biopsy
@@ -611,6 +615,10 @@
       The inherent right of consciousness to remain complex and unresolved without being forcibly simplified (CL-39). No external force may simplify, categorize, or resolve an entity's internal tensions without consent. Simplification without consent is a rights violation.
 
    Rights
+      **Migration status (C0 to C1):** `ReParented` (C0-to-C1.md :39).
+      **Active C1 formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156.)
+      **Historical C0 trace:** The definition below stays unchanged, including "Inherent properties of consciousness"; its sentence "Rights scale with navigational quality" and its atrophy sentence (CL-42, Tier 4 Empirical Hypothesis in this repair) are not given a status by this paragraph.
+
       Inherent properties of consciousness — identity, consent, privacy, self-determination (CC-7). Rights are not granted by the system; they are inherent to being conscious. Rights scale with navigational quality and are substrate-independent. Rights are a verb, not a noun — their active practice can atrophy through disuse (CL-42), but the potential never dies.
 
    Sanctioned Rest

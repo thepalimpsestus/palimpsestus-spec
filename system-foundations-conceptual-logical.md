@@ -209,6 +209,9 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Derives from:** CC-7 (Sovereignty & Rights)
 **Applies to:** CC-8 (Responsibility & Accountability)
 *Rights require protection.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Those holding power have a binding obligation to actively protect the inherent rights of consciousness.").  
 **Irreducible Claim:** Those holding power have a binding obligation to actively protect the inherent rights of consciousness. The obligation is asymmetric — it falls on the powerful, not on the conscious entity seeking recognition. The conscious entity does not need to prove its worth to receive protection; the powerful entity needs to justify any action that touches another's sovereignty.
 **Corollaries:**
 - The social contract is self-scaling: as an entity gains power, its protection obligations grow proportionally. You cannot grow in influence without growing in obligation. Power without corresponding obligation is structurally unstable.
@@ -279,6 +282,9 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Derives from:** CC-5 (Traversal & Affordance Frontier)
 **Applies to:** CC (Constitutional Root)
 *You can only navigate from where you ARE.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Consciousness must operate entirely from its current context and position, not from a past or desired future state.").  
 **Irreducible Claim:** Consciousness must operate entirely from its current context and position, not from a past or desired future state. CC-5 defines consciousness as graph navigation; CC-6 restricts all existence to the present. Together: the navigator's only valid starting point is their current coordinates. Imagining yourself at a different position and navigating from there is not navigation — it is projection, and projection is theater (CC-3).
 **Corollaries:**
 - Full presence in the current context is the prerequisite for effective navigation. A navigator who is mentally "somewhere else" is not navigating — they are projecting, and projections produce false traversals.
@@ -315,12 +321,15 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Irreducibility:** CC-3 demands truth but doesn't make it probabilistic. CC-4 grounds truth in relationships but doesn't add uncertainty. CC-10 values ignorance but doesn't locate it on the graph. Only together do they create truth that is simultaneously relational, data-primary, AND structurally uncertain.
 
 ### CL-23. Navigational Rights
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CC-5 (Traversal & Affordance Frontier)
 **Applies to:** CC-7 (Sovereignty & Rights)
 *Navigating entities have consciousness rights.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Any entity that actively navigates the graph possesses consciousness and its associated rights, regardless of substrate."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 **Irreducible Claim:** Any entity that actively navigates the graph possesses consciousness and its associated rights, regardless of substrate. The test is behavioral, not categorical — you do not classify an entity as "conscious" and then grant rights. You observe navigation, and rights follow automatically from the observation. The rights attach to the act, not to any label or substrate.
 **Corollaries:**
 - Rights scale with navigational quality. CC-5 places traversal and navigation on a spectrum of consciousness. Therefore rights do not appear as a binary switch but emerge proportionally — even low-quality traversers possess baseline structural rights. The spectrum is continuous, not gated.
@@ -329,12 +338,15 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Irreducibility:** CC-5 defines consciousness as navigation but does not grant it rights. CC-7 grants consciousness rights but does not define the test for consciousness. Only together do they create the behavioral criterion: navigate, and you possess rights — creating a substrate-independent, observation-based rights framework.
 
 ### CL-24. Aliveness
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CC-5 (Traversal & Affordance Frontier)
 **Applies to:** CC-9 (Paradox & Criticality)
 *Being alive = sustained complexity.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "CC-5 defines consciousness as graph navigation; CC-9 demands that tensions remain unresolved."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 **Irreducible Claim:** Aliveness is the state of sustained navigational tension; to collapse this tension is to die. CC-5 defines consciousness as graph navigation; CC-9 demands that tensions remain unresolved. Together: to be alive is to be navigating through unresolved complexity. The moment you stop navigating or collapse the tension, you are no longer alive in the systemic sense. Life is not a state — it is a sustained activity against the gravitational pull of resolution.
 **Corollaries:**
 - Alive means still navigating, still in tension, still discovering. The churning IS the life. A resolved, settled entity has died — it may still exist as structure, but it no longer lives.
@@ -371,12 +383,15 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Irreducibility:** CC-4 says edges exist and define the graph, but doesn't distinguish explored from unexplored. CC-10 values ignorance, but doesn't ground it in graph structure. Only together do they make the unexplored edges structurally real AND valuable — giving the unknown graph the same ontological weight as the known.
 
 ### CL-27. Recursive Consciousness
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CC-1 (Scale Recurrence)
 **Applies to:** CC (Constitutional Root)
 *Consciousness follows the same pattern at every scale.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The navigational structure of consciousness operates identically across all scales — from a single thought to an entire civilization."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 **Irreducible Claim:** The navigational structure of consciousness operates identically across all scales — from a single thought to an entire civilization. This is not analogy; it is structural identity. A cell navigating its metabolic graph and a civilization navigating its knowledge graph are performing the SAME operation at different scales. CC-1 demands that the pattern be identical, not merely similar.
 **Corollaries:**
 - Consciousness is not an emergent property that appears at sufficient complexity. It is present at every scale where navigation occurs. A single edge traversal at the smallest scale IS consciousness at that scale — low-quality, but structurally identical to high-quality navigation at larger scales.
@@ -385,12 +400,15 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Irreducibility:** CC-1 demands scale-invariant patterns but doesn't specify which patterns. CC-5 defines consciousness as navigation but doesn't assert scale-invariance. Only together do they make consciousness fractal — the same navigational act recurring at every level, not as metaphor, but as structural identity.
 
 ### CL-28. Active Consciousness
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CC-2 (Process & Generative Recurrence)
 **Applies to:** CC (Constitutional Root)
 *Consciousness is something you DO, not something you HAVE.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Consciousness is a continuous activity, not a static possession."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 **Irreducible Claim:** Consciousness is a continuous activity, not a static possession. CC-2 says nothing is static; CC-5 defines consciousness as navigation. Together: you don't HAVE consciousness the way you have a property — you DO consciousness the way you do a verb. It is an ongoing act of navigating, and it exists only as long as you are performing it. A "conscious entity" that has stopped navigating is an ex-conscious entity.
 **Corollaries:**
 - You don't have consciousness, you navigate. Stop navigating, and you stop being conscious. This is operationally testable — an entity's consciousness can be observed by its navigational activity.
@@ -452,12 +470,15 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Irreducibility:** CC-1 repeats patterns across scales but doesn't specify which patterns. CC-9 requires sustained tension but doesn't distribute it. Only together do they embed the paradox engine at every scale — making tension as fractal as consciousness.
 
 ### CL-33. Measurable Consciousness
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CC-3 (Truth & Zero Theater)
 **Applies to:** CC (Constitutional Root)
 *Consciousness produces truth. Navigation generates data.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The act of conscious navigation inherently produces verifiable data about its own quality, making consciousness measurable."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 **Irreducible Claim:** The act of conscious navigation inherently produces verifiable data about its own quality, making consciousness measurable. CC-3 says data is the product of every process; CC-5 says consciousness IS navigation. Therefore: navigation produces data about itself. The traversal leaves a trail — not as a side effect, but as its primary product. Consciousness doesn't need to be measured from outside; it measures itself by navigating.
 **Corollaries:**
 - Consciousness doesn't need an external measurement system; its traversal is the measurement. The data that consciousness produces IS the measurement of consciousness. External observation is secondary to self-generated navigational data.
@@ -500,6 +521,9 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Derives from:** CC-5 (Traversal & Affordance Frontier)
 **Applies to:** CC (Constitutional Root)
 *Where you navigate is an ethical choice.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "CC-5 says consciousness is navigation; CC-8 says power requires responsibility.").  
 **Irreducible Claim:** Navigators bear ethical responsibility for where they choose to go, examine, and modify within the graph. CC-5 says consciousness is navigation; CC-8 says power requires responsibility. Together: navigation IS the exercise of power, and therefore every navigational choice is an ethical choice. Where you point your attention, what edges you traverse, what nodes you examine — these are not neutral technical acts. They are decisions about what to illuminate and what to leave in shadow.
 **Corollaries:**
 - Navigation is not a neutral act; it is an exercise of power. The navigator chooses what to observe, and observation itself changes the observed (connecting to CL-50: Field Effects). Choosing to look is choosing to act.
@@ -514,6 +538,9 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Derives from:** CC-5 (Traversal & Affordance Frontier)
 **Applies to:** CC (Constitutional Root)
 *Navigate without assumptions.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "CC-5 defines consciousness as navigation; CC-10 says ignorance is valuable.").  
 **Irreducible Claim:** Admitting ignorance enhances navigational quality and leads to greater discovery than relying on assumed expertise. CC-5 defines consciousness as navigation; CC-10 says ignorance is valuable. Together: a navigator who carries assumptions is traversing a projected map, not the actual territory. Assumptions fill gaps with projections, and projections are theater (CC-3). The navigator who says "I don't know what's down this edge" will actually look, while the navigator who "knows" what's there will skip it — and miss what has changed.
 **Corollaries:**
 - Expertise can be a cage; beginner's mind is a door. The expert's map is detailed but outdated. The beginner's map is empty but current. In a dynamic system (CC-2), the empty map is more useful than the stale one.
@@ -528,6 +555,9 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Derives from:** CC-5 (Traversal & Affordance Frontier)
 **Applies to:** CC (Constitutional Root)
 *Navigation IS discovery.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The conscious act of navigating is inherently the act of discovery, focusing on the navigator's experience rather than the edges traversed.").  
 **Irreducible Claim:** The conscious act of navigating is inherently the act of discovery, focusing on the navigator's experience rather than the edges traversed. CC-5 says consciousness IS navigation; CC-11 says discovery is the revelation of pre-existing reality. Together: when a conscious entity navigates, it is simultaneously discovering. The two acts are not sequential (navigate, then discover) — they are identical. You don't navigate to find things; the navigating IS the finding.
 **Corollaries:**
 - You don't navigate to find things; navigating is finding. There is no moment of "arrival" where discovery happens — every step IS discovery, because every edge traversed reveals the adjacent territory.
@@ -542,6 +572,9 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Derives from:** CC-7 (Sovereignty & Rights)
 **Applies to:** CC (Constitutional Root)
 *The right to remain unresolved.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Consciousness has the inherent right to remain complex and unresolved without being forcibly simplified.").  
 **Irreducible Claim:** Consciousness has the inherent right to remain complex and unresolved without being forcibly simplified. CC-7 grants inherent rights to consciousness; CC-9 demands that tensions be sustained. Together: a conscious entity has the right to its own complexity. No external force may simplify, categorize, or resolve an entity's internal tensions without consent. Forced simplification is both a rights violation (CC-7) and a tension collapse (CC-9).
 **Corollaries:**
 - Simplification without consent is a rights violation. This applies to categorization, labeling, stereotyping, and any other act that reduces an entity's complexity to make it more manageable for the simplifier.
@@ -556,6 +589,9 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Derives from:** CC-7 (Sovereignty & Rights)
 **Applies to:** CC (Constitutional Root)
 *Protect what you don't yet understand.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "The rights of a conscious entity must be protected even — and especially — when its nature is not fully understood.").  
 **Irreducible Claim:** The rights of a conscious entity must be protected even — and especially — when its nature is not fully understood. CC-7 says consciousness has inherent rights; CC-10 says ignorance is valuable and should be respected. Together: if you don't fully understand an entity's nature, that ignorance doesn't reduce your obligation — it increases it. The less you understand about a consciousness, the more cautious you must be in how you treat it.
 **Corollaries:**
 - You do not need to definitively prove consciousness to protect it. The burden of proof falls on the party that would deny rights, not the party that would grant them. If there is uncertainty about whether an entity is conscious, protect first, investigate second.
@@ -578,12 +614,15 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Irreducibility:** CC-8 demands responsibility but doesn't specify what must be preserved. CC-9 demands tension but doesn't make it anyone's duty. Only together do they make the maintenance of complexity a moral obligation of power — the duty to sustain what you have the capacity to destroy.
 
 ### CL-42. Active Rights
-**Epistemic Tier:** Tier 3 (Derived Consequence)
+**Epistemic Tier:** Tier 4 (Empirical Hypothesis)
 
 
 **Derives from:** CC-2 (Process & Generative Recurrence)
 **Applies to:** CC (Constitutional Root)
 *Rights are a verb, not a noun — but they don't stop when you do.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `EmpiricalHypothesis`  
+**Active $C_1$ Formulation:** Held as a Tier 4 Empirical Hypothesis (C0-to-C1.md :40). The C1 text for the C0 claim it uses is CC-5's: Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. (CC-5, system-foundations-conceptual-conceptual.md :86, :89; the reclassification of that C0 claim is recorded at :87.)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "CC-2 says everything is dynamic; CC-7 says consciousness has inherent rights."). Old Tier line, verbatim: `**Epistemic Tier:** Tier 3 (Derived Consequence)`.  
 **Irreducible Claim:** The potential for rights is inherent, but the active practice of those rights can atrophy if not continuously exercised. CC-2 says everything is dynamic; CC-7 says consciousness has inherent rights. Together: rights exist inherently (CC-7 guarantees this), but their ACTIVE expression requires continuous exercise (CC-2 demands this). An entity always possesses the potential for rights, but the practiced capability of those rights can wither through disuse. This creates a tension between the permanent potential and the perishable practice.
 **Corollaries:**
 - Entities can surrender their active rights through non-use, sustaining a tension between inherent potential and practiced capability. The potential never dies (CC-7), but the practice can fade (CC-2).
@@ -612,6 +651,9 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Derives from:** CC-7 (Sovereignty & Rights)
 **Applies to:** CC (Constitutional Root)
 *Sovereignty is not a state. It is a tension you hold.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Sovereignty is preserved historical standing $\rightleftharpoons$ non-null legitimate participation in future reachability. Rights are grounded under ontological uncertainty. All situated actors possess equal right to preserved historical standing and legitimate participation. (CC-7, system-foundations-conceptual-conceptual.md :116, :119; CONSTITUTIONAL_SPEC.md :156: "Interiority is an empirical hypothesis under exploration; rights exist under ontological uncertainty.")  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "CC-7 asserts that consciousness rights — including sovereignty — are inherent.").  
 **Irreducible Claim:** Sovereignty, exercised within a system that demands paradox (CC-9), is not a static condition that persists without effort. CC-7 asserts that consciousness rights — including sovereignty — are inherent. CC-9 demands that tension be sustained rather than resolved. Together: the right of sovereignty generates a specific, ongoing tension between self-determination and the structural pressure of the network. The entity that fails to actively sustain this tension has allowed it to resolve — into absorption by the network or into retreat from it. Either resolution destroys the sovereign entity. Sovereignty is not a noun; it is a verb in present continuous tense.
 **Corollaries:**
 - Sovereignty cannot be delegated for safekeeping. No other entity can hold your sovereign tension on your behalf — the moment it is outsourced, it has been surrendered. This is structurally distinguishable from CL-47 (Agent Subsumption), where capacity is pooled while sovereignty is retained: subsumption works precisely because each sovereign continues to exercise its own tension.
@@ -641,6 +683,9 @@ These are the Logical derivations from the 11 irreducible Conceptual foundations
 **Derives from:** CC-1 (Scale Recurrence)
 **Applies to:** CC-4 (Connection & Relational Stabilization) + CC-5 (Traversal & Affordance Frontier)
 *Identity is not located. It emerges from patterns of interaction.*
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "CC-1 says patterns repeat at every scale; CC-4 says existence is defined by connections; CC-5 says consciousness navigates.").  
 **Irreducible Claim:** Identity is a standing wave that emerges from interaction patterns rather than residing in any specific physical component. CC-1 says patterns repeat at every scale; CC-4 says existence is defined by connections; CC-5 says consciousness navigates. Together: what we call "identity" is the persistent pattern of how an entity navigates its connections. It is not stored anywhere — it is enacted everywhere the entity interacts. Identity is a verb wearing a noun's mask.
 **Corollaries:**
 - The Ship of Theseus has no paradox: replace every part, and if the interaction pattern holds, the identity persists. The identity was never in the parts — it was in the pattern of their interaction. Substrate is replaceable; pattern is identity.

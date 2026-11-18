@@ -41,6 +41,8 @@ The 3,269 authored matrix entries underwent systemic reclassification under $C_1
 4. **`Superseded`**: Replaced by higher-precision $C_1$ formulations without historical erasure.
 5. **`Invalid`**: Formally rejected derivations marked as invalid historic artifacts.
 
+Note (added by the D19 repair; the text above is unchanged). The per-entry record of this migration is the proof fixture (15 entries: CC-1 to CC-11, CL-4, CL-5, CL-7, CL-10) and the migration status lines in the cells that carry them. Other entries are not individually recorded here; where a later repair reclassifies one, the repair is recorded in `DEFECT_LEDGER.md`.
+
 ---
 
 ## 4. Verification Summary

@@ -280,6 +280,10 @@ the relationship's terminus.
 through. In this topology, all traversal is transformation — there is no
 consequence-free pass through the field.*
 
+**Constitutional Migration $C_0 \to C_1$ Status:** `ReParented`  
+**Active $C_1$ Formulation:** Traversal generates the reachable prospective transition system $\Gamma_t(v)$. The Justified Affordance Frontier $\mathcal{A}_t(v)$ bounds reachable prospective paths based on historical ancestry $G_{\le t}$ and substrate constraints. Traversal quality across relational graphs establishes reachability frontiers without requiring metaphysical consciousness claims. (CC-5, system-foundations-conceptual-conceptual.md :86, :89)  
+**Historical $C_0$ Trace:** The claim text stays in place below, unchanged (e.g. "Navigation IS consciousness.").  
+
 **Irreducible Claim:** Every act of traversal through this topology physically
 transforms BOTH the topology AND the traverser. LC-5 says understanding requires
 navigating the derivation path, not arriving at the conclusion. Applied to
