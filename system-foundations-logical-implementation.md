@@ -1137,6 +1137,8 @@ What implementation constraints emerge when a specific physical behavior (LP) mu
 
 *No agent can declare unlimited navigational capacity. The implementation must enforce capacity as a budgeted structural resource.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** Because self-declaration of identity is scale-invariant (LP-143) and an agent can never fully declare everything it is (LP-151 — incomplete self-declaration is structurally guaranteed), the implementation must enforce navigational capacity as an explicit, bounded resource budget — not an unlimited claim. An agent that declares unlimited navigational capacity is making a structurally false declaration. The implementation must reject unlimited capacity declarations and provision navigational capacity as a metered resource with hard limits derived from the agent's verifiable structural state.
 
 **Corollaries:**

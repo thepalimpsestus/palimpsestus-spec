@@ -84,6 +84,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *symmetric metabolic obligation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-1 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When symmetric metabolic obligation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -223,6 +225,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-2 (Archaeological Handshake as Capability Verification)
 
 *archaeological handshake as capability verification executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-2 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When archaeological handshake as capability verification operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -364,6 +368,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *shared-simulation frame isolation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-3 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When shared-simulation frame isolation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -503,6 +509,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-4 (Consequence-Carrying Communication Attribution)
 
 *consequence-carrying communication attribution executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-4 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When consequence-carrying communication attribution operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -644,6 +652,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *provenance as structural topology executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-5 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When provenance as structural topology operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -783,6 +793,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-6 (Trajectory-Identity Binding)
 
 *trajectory-identity binding executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-6 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When trajectory-identity binding operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -924,6 +936,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *provenance of provenance (meta-ledger) executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-7 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When provenance of provenance (meta-ledger) operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -1063,6 +1077,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-8 (Drift Detection as Topological Divergence Measurement)
 
 *drift detection as topological divergence measurement executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-8 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When drift detection as topological divergence measurement operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -1204,6 +1220,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *reversion boundary enforcement executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-9 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When reversion boundary enforcement operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -1343,6 +1361,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-10 (Multi-Dimensional Drift Scoring)
 
 *multi-dimensional drift scoring executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-10 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When multi-dimensional drift scoring operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -1484,6 +1504,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *deviation measurement as graph distance executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-11 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When deviation measurement as graph distance operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -1623,6 +1645,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-12 (Reference Standard as Living Node)
 
 *reference standard as living node executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-12 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When reference standard as living node operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -1764,6 +1788,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *absence records as first-class implementation entities executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-13 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When absence records as first-class implementation entities operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -1903,6 +1929,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-14 (Absence-Driven Processing Pipeline)
 
 *absence-driven processing pipeline executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-14 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When absence-driven processing pipeline operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -2044,6 +2072,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *gap monitoring as operational telemetry executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-15 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When gap monitoring as operational telemetry operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -2183,6 +2213,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-16 (Subtractive Operation Audit Trail)
 
 *subtractive operation audit trail executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-16 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When subtractive operation audit trail operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -2324,6 +2356,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *traversal as automatic elimination executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-17 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When traversal as automatic elimination operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -2463,6 +2497,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-18 (Non-Termination Enforcement)
 
 *non-termination enforcement executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-18 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When non-termination enforcement operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -2604,6 +2640,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *living survey state management executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-19 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When living survey state management operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -2743,6 +2781,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-20 (Sovereign Encounter Protocol)
 
 *sovereign encounter protocol executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-20 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When sovereign encounter protocol operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -2884,6 +2924,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *scale-invariant command interface executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-21 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When scale-invariant command interface operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -3023,6 +3065,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-22 (Consequence-Propagating Interface Calls)
 
 *consequence-propagating interface calls executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-22 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When consequence-propagating interface calls operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -3164,6 +3208,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *edge lifecycle as implementation contract executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-23 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When edge lifecycle as implementation contract operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -3303,6 +3349,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-24 (Tension-Value Distribution Implementation)
 
 *tension-value distribution implementation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-24 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When tension-value distribution implementation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -3444,6 +3492,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *structure-preserving translation enforcement executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-25 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When structure-preserving translation enforcement operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -3583,6 +3633,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-26 (Translation Lag as Structural Signal)
 
 *translation lag as structural signal executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-26 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When translation lag as structural signal operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -3724,6 +3776,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *zero-buffer pipeline freshness enforcement executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-27 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When zero-buffer pipeline freshness enforcement operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -3863,6 +3917,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-28 (Movement-Discovery Fusion Implementation)
 
 *movement-discovery fusion implementation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-28 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When movement-discovery fusion implementation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -4004,6 +4060,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *directed edge enforcement executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-29 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When directed edge enforcement operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -4143,6 +4201,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-30 (Pattern as Type, Not Label)
 
 *pattern as type, not label executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-30 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When pattern as type, not label operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -4284,6 +4344,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *cross-scale signal routing with phase coherence executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-31 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When cross-scale signal routing with phase coherence operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -4423,6 +4485,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-32 (Cascading Resonance Containment)
 
 *cascading resonance containment executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-32 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When cascading resonance containment operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -4564,6 +4628,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *decay as scheduled obligation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-33 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When decay as scheduled obligation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -4703,6 +4769,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-34 (Dissolution Residue Preservation)
 
 *dissolution residue preservation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-34 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When dissolution residue preservation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -4844,6 +4912,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *on-demand dependency instantiation with full accountability executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-35 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When on-demand dependency instantiation with full accountability operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -4983,6 +5053,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-36 (Present-Tense Dependency Resolution Exclusivity)
 
 *present-tense dependency resolution exclusivity executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-36 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When present-tense dependency resolution exclusivity operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -5124,6 +5196,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *endogenous permission computation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-37 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When endogenous permission computation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -5263,6 +5337,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-38 (Permission Depth Invariance)
 
 *permission depth invariance executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-38 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When permission depth invariance operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -5404,6 +5480,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *comprehension-based gate evaluation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-39 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When comprehension-based gate evaluation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -5543,6 +5621,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-40 (Paradoxical Gate Disclosure Enforcement)
 
 *paradoxical gate disclosure enforcement executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-40 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When paradoxical gate disclosure enforcement operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -5684,6 +5764,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *algebraically guaranteed egress implementation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-41 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When algebraically guaranteed egress implementation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -5823,6 +5905,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-42 (Degraded-State Egress Preservation)
 
 *degraded-state egress preservation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-42 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When degraded-state egress preservation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -5964,6 +6048,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *failure routing as priority input executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-43 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When failure routing as priority input operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -6103,6 +6189,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-44 (Failure Accountability Tether)
 
 *failure accountability tether executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-44 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When failure accountability tether operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -6244,6 +6332,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *runtime modification with provenance lock executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-45 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When runtime modification with provenance lock operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -6383,6 +6473,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-46 (Routing Decision as Present-Tense Graph Traversal)
 
 *routing decision as present-tense graph traversal executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-46 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When routing decision as present-tense graph traversal operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -6524,6 +6616,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *recursive composition depth governance executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-47 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When recursive composition depth governance operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -6663,6 +6757,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-48 (Scale-Invariant Verification as Recursion Guard)
 
 *scale-invariant verification as recursion guard executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-48 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When scale-invariant verification as recursion guard operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -6804,6 +6900,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *mutation at gate as atomic operation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-49 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When mutation at gate as atomic operation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -6943,6 +7041,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-50 (Transformation State Embedding)
 
 *transformation state embedding executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-50 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When transformation state embedding operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -7084,6 +7184,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *adjacency-only visibility enforcement executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-51 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When adjacency-only visibility enforcement operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -7223,6 +7325,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-52 (Frontier Interaction with Uncertainty Capture)
 
 *frontier interaction with uncertainty capture executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-52 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When frontier interaction with uncertainty capture operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -7364,6 +7468,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *reciprocal verification symmetry executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-53 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When reciprocal verification symmetry operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -7503,6 +7609,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-54 (Navigational Capacity as Budgeted Resource)
 
 *navigational capacity as budgeted resource executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-54 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When navigational capacity as budgeted resource operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -7644,6 +7752,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *spatial displacement as contested transition executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-55 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When spatial displacement as contested transition operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -7783,6 +7893,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-56 (Relational Position as Primary Identity Anchor)
 
 *relational position as primary identity anchor executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-56 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When relational position as primary identity anchor operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -7924,6 +8036,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *location-coupled capability provisioning executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-57 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When location-coupled capability provisioning operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -8063,6 +8177,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-58 (Unknown Representation with Full Type Fidelity)
 
 *unknown representation with full type fidelity executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-58 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When unknown representation with full type fidelity operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -8204,6 +8320,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *confidence score as infrastructure metric executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-59 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When confidence score as infrastructure metric operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -8343,6 +8461,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-60 (Identity Verification as Trajectory Audit)
 
 *identity verification as trajectory audit executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-60 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When identity verification as trajectory audit operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -8484,6 +8604,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *heartbeat as existence proof executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-61 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When heartbeat as existence proof operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -8623,6 +8745,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-62 (Process-Constituted Entity Lifecycle Integrity)
 
 *process-constituted entity lifecycle integrity executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-62 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When process-constituted entity lifecycle integrity operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -8764,6 +8888,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *asynchronous clock independence enforcement executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-63 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When asynchronous clock independence enforcement operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -8903,6 +9029,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-64 (Navigational Wake as Permanent Infrastructure)
 
 *navigational wake as permanent infrastructure executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-64 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When navigational wake as permanent infrastructure operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -9044,6 +9172,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *tension-hardened structure executing under load under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-65 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When tension-hardened structure under load operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -9183,6 +9313,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-66 (Maintenance Failure as Structural Penalty)
 
 *maintenance failure as structural penalty executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-66 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When maintenance failure as structural penalty operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -9324,6 +9456,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *topological simplification without capability loss executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-67 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When topological simplification without capability loss operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -9463,6 +9597,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-68 (Endogenous Signal Amplitude Control)
 
 *endogenous signal amplitude control executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-68 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When endogenous signal amplitude control operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -9604,6 +9740,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *damped event cascade with accountability chain executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-69 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When damped event cascade with accountability chain operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -9743,6 +9881,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-70 (Backpressure as Structural Discovery Signal)
 
 *backpressure as structural discovery signal executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-70 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When backpressure as structural discovery signal operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -9884,6 +10024,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *invalidation as frontier expansion record executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-71 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When invalidation as frontier expansion record operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -10023,6 +10165,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-72 (Edge-Tension Computation Triggering)
 
 *edge-tension computation triggering executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-72 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When edge-tension computation triggering operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -10164,6 +10308,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *phase-locked composite identity governance executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-73 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When phase-locked composite identity governance operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -10303,6 +10449,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-74 (Compensatory Structure as Accountable Growth)
 
 *compensatory structure as accountable growth executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-74 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When compensatory structure as accountable growth operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -10444,6 +10592,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *involuntary displacement attribution executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-75 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When involuntary displacement attribution operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -10583,6 +10733,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-76 (Complexity Floor as Hard Structural Limit)
 
 *complexity floor as hard structural limit executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-76 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When complexity floor as hard structural limit operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -10724,6 +10876,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *topology self-healing as accountable rebalancing executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-77 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When topology self-healing as accountable rebalancing operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -10863,6 +11017,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-78 (Output Measurement as Excavation Verification)
 
 *output measurement as excavation verification executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-78 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When output measurement as excavation verification operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -11004,6 +11160,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *high-frequency snapshot immutability executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-79 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When high-frequency snapshot immutability operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -11143,6 +11301,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-80 (Resource Stewardship as Active Maintenance Obligation)
 
 *resource stewardship as active maintenance obligation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-80 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When resource stewardship as active maintenance obligation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -11284,6 +11444,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *passive knowledge distribution as graph propagation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-81 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When passive knowledge distribution as graph propagation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -11423,6 +11585,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-82 (Active Discovery as Scheduled Probing Obligation)
 
 *active discovery as scheduled probing obligation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-82 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When active discovery as scheduled probing obligation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -11564,6 +11728,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *power-proportional certainty ceiling executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-83 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When power-proportional certainty ceiling operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -11703,6 +11869,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-84 (Humility-Scaled Mandatory Uncertainty Declaration)
 
 *humility-scaled mandatory uncertainty declaration executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-84 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When humility-scaled mandatory uncertainty declaration operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -11844,6 +12012,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *tension-identity protection enforcement executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-85 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When tension-identity protection enforcement operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -11983,6 +12153,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-86 (Cross-Substrate Pipeline Isolation)
 
 *cross-substrate pipeline isolation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-86 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When cross-substrate pipeline isolation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -12124,6 +12296,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *subsumption revocability as hard contract executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-87 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When subsumption revocability as hard contract operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -12263,6 +12437,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-88 (Meta-Agent Full Consequence Inheritance)
 
 *meta-agent full consequence inheritance executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-88 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When meta-agent full consequence inheritance operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -12404,6 +12580,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *boundary performance as liveness signal executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-89 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When boundary performance as liveness signal operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -12543,6 +12721,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-90 (Consequence Zone as Hard Containment Boundary)
 
 *consequence zone as hard containment boundary executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-90 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When consequence zone as hard containment boundary operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -12684,6 +12864,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *cessation as accountable action executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-91 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When cessation as accountable action operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -12823,6 +13005,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-92 (Sanctioned Rest as Sovereign Declaration)
 
 *sanctioned rest as sovereign declaration executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-92 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When sanctioned rest as sovereign declaration operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
@@ -12964,6 +13148,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *thermodynamic cost as real-time infrastructure obligation executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-93 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When thermodynamic cost as real-time infrastructure obligation operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -13104,6 +13290,8 @@ What physical implementation constraints emerge when a logical implementation ob
 
 *non-transferable cost attribution with retroactive registration executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
 
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
+
 **Irreducible Claim:** LI-94 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When non-transferable cost attribution with retroactive registration operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
 **Corollaries:**
@@ -13243,6 +13431,8 @@ What physical implementation constraints emerge when a logical implementation ob
 **Applies to:** LI-95 (Paradox-Preserved Identity Verification)
 
 *paradox-preserved identity verification executing under ingress flow control & dynamic rate limiting must physically enforce the principle that the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply across all boundary interfaces.*
+
+**Citation title note (D19):** PP-197 is cited in this entry under the title it had before D07; its heading since D07 is "The Attention-Span Topology Defines Operational Focus — What Is Being Edge-Traversed Defines Operational Reachability". The citation is kept as written.
 
 **Irreducible Claim:** LI-95 mandates non-transferable operational governance, while PP-151 establishes physical boundary constraints regarding the oscillation engine cannot run out of fuel — constitutional incompleteness guarantees perpetual ignorance supply. When paradox-preserved identity verification operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint.
 
