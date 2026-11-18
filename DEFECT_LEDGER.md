@@ -2,9 +2,11 @@
 
 This ledger tracks structural defects, citation mismatches, verifier category errors, verifier code enforcement gaps, and verification claim calibrations identified during clean-room reviews of `v1.1.0`, `v1.1.1`, `v1.1.2`, and `v1.1.3`. All 18 defects are explicitly closed and verified under the `v1.1.3` release gate.
 
+Note (added with D19; the paragraph above is unchanged and stands for D01 – D18): D19 is recorded in the register below with status OPEN. It is not under the `v1.1.3` release gate statement above.
+
 ---
 
-## Master Defect Register (`D01` – `D18`)
+## Master Defect Register (`D01` – `D19`)
 
 | Defect ID | Description | Source | Affected Artifact | Repair Mechanism | Status |
 | :--- | :--- | :--- | :--- | :--- | :---: |
@@ -26,6 +28,7 @@ This ledger tracks structural defects, citation mismatches, verifier category er
 | **D16** | Receipt JSON Schema validation (`jsonschema.validate()`) was not executed on JSON fixtures | Reviewer Pass | `validators/verify_dag_conformance.py` | Execute strict `jsonschema.validate()` on all receipt JSON objects against `schemas/*.schema.json` | **CLOSED** |
 | **D17** | `parent_witnesses` object not checked against target node computed digest in receipt validator | Reviewer Pass | `validators/verify_dag_conformance.py` | Require `witness.canonical_text_digest == recomputed_target_digest` & title witness for 100% of receipt parents | **CLOSED** |
 | **D18** | Lack of negative mutation test vector proving corrupted witness digest triggers failure | Reviewer Pass | `test-vectors/dag/invalid_witness_digest_sample.json` | Added Step `[1b/6]` executing negative mutation test vector; verifies non-zero exit on corrupted digest | **CLOSED** |
+| **D19** | $C_0$ "consciousness = navigation" wording stays active, with no migration status, in the entries and glossary terms that carry it (CC-5 and CC-7 have `ReParented`; their dependants do not); 96 `Derives from` lines cite $PP_{197}$ by its pre-D07 title | Spec Negotiator scope return; Program Negotiator decision | `system-foundations-conceptual-implementation.md`, `-conceptual-logical.md`, `-conceptual-physical.md`, `-logical-conceptual.md`, `-logical-logical.md`, `-logical-physical.md`, `-physical-conceptual.md`, `glossary.md`, `docs/history/constitutional-migrations/C0-to-C1.md`; item (c): `system-foundations-physical-implementation.md`, `system-foundations-logical-implementation.md` | Item (a)/(d), landed: migration status lines on the entries the wording reaches (35 `EmpiricalHypothesis` at Tier 4 with the old Tier line kept in the Trace; 39 `ReParented` in the cells and 2 in the glossary, Tier kept), each with the C1 text of CC-5 or CC-7 and the C0 trace; old text kept; a forward-only note in `C0-to-C1.md`; five glossary entries left without a status (`cannot settle`) and three entries `Valid`. Criterion (Program Negotiator): an entry whose own claim asserts the C0 consciousness claim as speculative or dynamical is `EmpiricalHypothesis`; one that only uses the word or takes it as a premise and stands once CC-5's C1 term replaces it is `ReParented`; a status is not taken from a parent. Item (c), not yet done: a note paragraph added after the italic line of the 96 entries, old title kept. Open points: A states no criterion for choosing among the five statuses, no rule on a child's status relative to its parent (three `ReParented` entries derive from Tier 4 parents: CP-25, LL-264, LP-553), and does not say whether C0-to-C1 :40 reaches dynamical claims that are not the consciousness claim (CP-25, LP-139, CI-28); the authored form "Tier 4 (Empirical Hypothesis)" is the words of :40; PC-5 Tier 2 question; 16 more glossary terms and the other children of CL-28 carry the wording and were not given a status; `glossary.json` and `glossary.yaml` not updated; full `verify-conformance.sh` and the migration proof not run on the patch | **OPEN** (item (c) pending) |
 
 ---
 
