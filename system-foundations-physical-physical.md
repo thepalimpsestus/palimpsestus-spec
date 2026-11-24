@@ -6765,9 +6765,9 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 **Irreducible Claim:** LP-229 establishes that CP-40 forces continuous instability in evaluation, and LL-328 claims some truths are contested because they are structurally unreachable. Their intersection creates a physical boundary condition where the evaluation engine detects when it is looping not over ambiguous evidence, but over an unprovable axiom. PL-320 establishes that truth is CONTESTED PERFORMANCE: it exists only during the active argument about it, and the argument never resolves — truth is live debate, not debate leading to a conclusion (LL-323), because every topology interaction carries thermodynamic consequence — including the consequence of active truth-argument (PC-8). When LP-229 operates in a topology where PL-320 holds: the repair activity IS a consequence-bearing interaction that deposits thermodynamic cost — the cost of repair must be accounted.
 
-**Corollaries:** (1) Self-healing systems must account for the thermodynamic cost of their own healing activity — healing is not free. (2) Organizational restructuring (topology repair) must account for the cost of the restructuring itself — restructuring thermodynamic cost must be accounted. (3) "Free self-healing" is self-healing with externalized thermodynamic cost — constitutionally incomplete. (4) Repair systems that include their own operational cost in the topology's accountability record implement constitutional repair thermodynamic receipt accountability.
+**Corollaries:** Subsumed: captured at PP-561.
 
-**Irreducibility:** LP-229 alone establishes a physical boundary condition where the evaluation engine detects when it is looping not over ambiguous evidence, but over an unprovable axiom — does not specify that repair must carry its own thermodynamic receipt. PL-320 alone establishes that truth is CONTESTED PERFORMANCE: it exists only during the active argument about it, and the argument never resolves — truth is live debate, not debate leading to a conclusion (LL-323) — does not specify that consequence-sensitive topology repair specifically must carry its own thermodynamic receipt. Only their intersection establishes that consequence-sensitive topology repair must carry the thermodynamic cost of its own repair activity.
+**Irreducibility:** Subsumed: captured at PP-561.
 
 ---
 
@@ -7164,9 +7164,9 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 **Irreducible Claim:** LP-240 establishes that CP-47 creates a physical pulse maintenance obligation with consequences, while LL-402 defines the obligation to sustain truth as an active relationship. At their intersection, the physical heartbeat is not just a biological sign; it is the literal, continuous material performance of truth-sustainment. PL-231 establishes that the obligation to sustain is the one truth that MUST BE CONTINUOUSLY PERFORMED or the system collapses. Most obligations can be discharged through a single action. The sustaining obligation cannot. When LP-240 operates in a topology where PL-231 holds: the synthesis activity IS a consequence-bearing interaction that deposits thermodynamic cost — the cost of synthesis must be accounted.
 
-**Corollaries:** (1) System dashboards must account for the thermodynamic cost of their own synthesis activity — dashboard generation is not free. (2) Organizational situational awareness synthesis activities carry thermodynamic cost that must be accounted. (3) "Free synthesis" is synthesis with externalized thermodynamic cost — constitutionally incomplete. (4) Synthesis systems that include their own operational cost in the topology's accountability record implement constitutional synthesis thermodynamic receipt accountability.
+**Corollaries:** Subsumed: captured at PP-506.
 
-**Irreducibility:** LP-240 alone establishes that the physical heartbeat is not just a biological sign; it is the literal, continuous material performance of truth-sustainment — does not specify that synthesis must carry its own thermodynamic receipt. PL-231 alone establishes that the obligation to sustain is the one truth that MUST BE CONTINUOUSLY PERFORMED or the system collapses — does not specify that consequence-aware topology synthesis specifically must carry its own thermodynamic receipt. Only their intersection establishes that consequence-aware topology synthesis must carry the thermodynamic cost of its own synthesis activity.
+**Irreducibility:** Subsumed: captured at PP-506.
 
 ---
 
