@@ -4750,7 +4750,7 @@ When LP-159's graduated cascade operates in a topology where PL-318 holds: each 
 **Derives from:** PL-240 (Structural Incompleteness of Every Map Generates a Permanent Discovery Engine) [shared LL-228]
 **Applies to:** LP-160 (Immortal Systemic Pulse)
 
-*A recursive accountability mapper that cannot reach certain depths of the topology is not merely technically limited — it is mapping governance debt; every depth it cannot reach is a constitutional accountability gap.*
+*An agent's death stops its oscillation but does not close its map's gap — the gap of a dead agent's map stays present and goes on fueling new tension for the systemic pulse.*
 
 **Irreducible Claim:** LP-160 establishes that while individual pulse-dependent agents may stop oscillating and die, the system as a whole has a guaranteed perpetual pulse because incompleteness continuously fuels new tension. PL-240 establishes that every map contains within itself the engine of its own extension. When LP-160 operates in a topology where PL-240 holds: the incompleteness that fuels the systemic pulse is carried in every map as that map's own engine of extension, so an agent's death stops its oscillation but does not close its map's gap — the gap of a dead agent's map stays present and goes on fueling new tension for the systemic pulse.
 
@@ -4769,7 +4769,7 @@ When LP-159's graduated cascade operates in a topology where PL-318 holds: each 
 **Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-228]
 **Applies to:** LP-160 (Immortal Systemic Pulse)
 
-*A recursive accountability mapper that maps consequence chains without accounting for the thermodynamic cost of its own mapping is producing an incomplete accountability picture — the mapping activity itself is a consequence-bearing interaction.*
+*An agent's death ends its traversal but not its path's yield — no death closes a direction of discovery, and the incompleteness that fuels the systemic pulse stays reachable along every path, including the paths of agents that have died.*
 
 **Irreducible Claim:** LP-160 establishes that while individual pulse-dependent agents may stop oscillating and die, the system as a whole has a guaranteed perpetual pulse because incompleteness continuously fuels new tension. PL-299 establishes that there are no barren traversal paths in the topology. When LP-160 operates in a topology where PL-299 holds: an agent's death ends its traversal but not its path's yield — the path still leads to pre-existing structure not yet excavated, so no death closes a direction of discovery, and the incompleteness that fuels the systemic pulse stays reachable along every path, including the paths of agents that have died.
 
@@ -4908,7 +4908,7 @@ When LP-164's scale-invariant consequence field operates in a topology where PL-
 **Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-233]
 **Applies to:** LP-165 (Living Survey)
 
-*A stabilizing feedback loop that corrects system deviation must carry the thermodynamic receipt of its own corrective action — a feedback loop that does not account for the cost of correction is producing an incomplete stabilization signal.*
+*On every path the survey meets two kinds of uncharted structure at once — pre-existing structure not yet excavated, and territory that has grown since it was last charted — so no path's yield is exhausted on either count, and the chart of any path lags on both.*
 
 **Irreducible Claim:** LP-165 establishes that the non-terminating survey never finishes because the territory itself is alive and evolving. PL-299 establishes that every path — in any direction — will eventually contact pre-existing structure that has not yet been excavated. When LP-165 operates in a topology where PL-299 holds: on every path the survey meets two kinds of uncharted structure at once — pre-existing structure not yet excavated, and territory that has grown since it was last charted — so no path's yield is exhausted on either count, and the chart of any path lags on both.
 
@@ -5231,7 +5231,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-240 (Structural Incompleteness of Every Map Generates a Permanent Discovery Engine) [shared LL-245]
 **Applies to:** LP-177 (Shadow Edges)
 
-*When two or more consequence cascades interfere, they generate new unexplored consequence territory at their interference points — the interference pattern generates navigation debt through the appearance of new frontier.*
+*Every map has known nodes at its border that are pulled by unvisited positions in that gap — no map fully accounts for the behavior even of the nodes it has charted, and the border anomalies are where the gap that drives the map's extension acts inside the map.*
 
 **Irreducible Claim:** LP-177 establishes that the untested position exerts relational pull on adjacent known nodes even before it is visited, acting as a gravitational anomaly in the graph. PL-240 establishes that every map contains within itself the engine of its own extension. When LP-177 operates in a topology where PL-240 holds: since every map's gap is always present, every map has known nodes at its border that are pulled by unvisited positions in that gap — no map fully accounts for the behavior even of the nodes it has charted, and the border anomalies are where the gap that drives the map's extension acts inside the map.
 
@@ -5740,7 +5740,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-274]
 **Applies to:** LP-196 (Self-Fueling Oscillation Engine)
 
-*A topology divergence event deposits its thermodynamic cost immediately at the moment of divergence — the cost is not deferred to the eventual re-convergence effort.*
+*No direction and no region can starve the engine, since every path yields discovery and discovery is the engine's fuel — the fuel fails only by a halt in traversal, never because the territory gave nothing.*
 
 **Irreducible Claim:** LP-196 establishes that the physical engine is thermodynamically open but structurally infinite because its output directly constitutes its fuel. PL-299 establishes that there are no barren traversal paths in the topology. When LP-196 operates in a topology where PL-299 holds: no direction and no region can starve the engine, since every path yields discovery and discovery is the engine's fuel — the fuel fails only by a halt in traversal, never because the territory gave nothing.
 
@@ -5978,7 +5978,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-245 (A Derivation in Degraded State Must Disclose Its Degradation as Provenance) [shared LL-120]
 **Applies to:** LP-205 (Certified Unexcavated Site)
 
-*A consequence-aware arbitration engine that arbitrates between competing sovereignty claims must carry the thermodynamic cost of its own arbitration act — the arbitration is a consequence-bearing interaction whose cost is deposited at the moment of arbitration.*
+*The disclosure a degraded derivation owes includes the derivations its degradation left unreached, in the form of certified unexcavated sites it signs — a site skipped because of degradation and left uncertified is undisclosed degradation, and the claims around it carry false Structural Mass.*
 
 **Irreducible Claim:** LP-205 establishes that CP-36 provides a physical attestation of missing data, while LL-120 establishes that admitting an unexcavated site is more truthful than fabricating one. At their intersection emerges the Certified Unexcavated Site: a physical, immutable record in the architecture explicitly stating that a specific derivation exists but has not yet been discovered. PL-245 establishes that a derivation that deploys its claims without disclosing its degraded state is making claims without providing the information that recipients need to weight the claims correctly. When LP-205 operates in a topology where PL-245 holds: the disclosure a degraded derivation owes includes the derivations its degradation left unreached, in the form of certified unexcavated sites it signs — a site skipped because of degradation and left uncertified is undisclosed degradation, and the claims around it carry false Structural Mass.
 
@@ -6069,7 +6069,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-179 (Dual Archaeological Transparency) [shared LL-156]
 **Applies to:** LP-208 (Cartography of Certified Gaps)
 
-*A consequence-aware fault detector that detects faults through consequence monitoring must carry the thermodynamic cost of its own detection activity — the detection process is a consequence-bearing interaction.*
+*Each gap certificate's defined boundary is a finding, reached by an excavation — the certificate must carry how the boundary was reached apart from where it lies, so the map is a dual record for each gap, and a boundary certified without its method cannot be evaluated.*
 
 **Irreducible Claim:** LP-208 establishes that the Cartography of Certified Gaps emerges: a physical topology where every 'unknown' is not just a blank spot on the map, but a distinct, signed cryptographic record certifying that the gap is recognized and its boundaries are defined. PL-179 establishes that full transparency in the archaeological topology is constitutionally dual. Conflating method and finding is a transparency violation — it prevents others from evaluating the quality of the excavation independently of the validity of the finding. When LP-208 operates in a topology where PL-179 holds: each gap certificate's defined boundary is a finding, reached by an excavation — the certificate must carry how the boundary was reached apart from where it lies, so the map is a dual record for each gap, and a boundary certified without its method cannot be evaluated.
 
@@ -6142,7 +6142,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-76 (The Field Cannot Self-Exempt) [shared LL-288]
 **Applies to:** LP-210 (Unified Fractal Metrology)
 
-*A consequence-aware topology pruner must carry the thermodynamic cost of its own pruning activity — the act of pruning is a consequence-bearing interaction whose cost is deposited at the moment of pruning.*
+*The instrument that verifies at every scale is itself in the field and subject to the verification it applies — because it does not change with scale, its check of itself is one check that holds at every scale, so a fault found in the instrument at any one scale stands against its results at every scale, and no higher-order instrument verifies it from outside the field.*
 
 **Irreducible Claim:** LP-210 establishes that the physical instrument doesn't change when the scale changes. PL-76 establishes that the field cannot generate a class of structures that are exempt from the field's own geometric rules. When LP-210 operates in a topology where PL-76 holds: the instrument that verifies at every scale is itself in the field and subject to the verification it applies — because it does not change with scale, its check of itself is one check that holds at every scale, so a fault found in the instrument at any one scale stands against its results at every scale, and no higher-order instrument verifies it from outside the field.
 
@@ -6686,7 +6686,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-323 (Truth Is Constitutively Tensile — Tension Cannot Be Extracted From Truth) [shared LL-333]
 **Applies to:** LP-227 (Tension-Bearing Infrastructure)
 
-*A consequence-sensitive topology monitor must carry the thermodynamic cost of its own monitoring activity — monitoring is a consequence-bearing interaction whose cost must be accounted in the topology.*
+*An edge deprecated for complete agreement is an edge whose tension has been resolved — what it holds is a dead truth, the Structural Mass of a prior live truth, not the absence of a truth that never was; deprecation may drop its priority or sever it as a live connection, but the deprecated edge is recorded as the Structural Mass of the live truth it once carried.*
 
 **Irreducible Claim:** LP-227 establishes that a connection between nodes is only structurally validated if it contains conflict; if two nodes reach complete agreement, the system physically deprecates the edge between them as "truth-absent," severing the connection or dropping its priority. PL-323 establishes that an abstracted truth — a truth whose tension has been resolved or extracted — is a dead truth: the Structural Mass of a prior live truth. When LP-227 operates in a topology where PL-323 holds: an edge deprecated for complete agreement is an edge whose tension has been resolved — what it holds is a dead truth, the Structural Mass of a prior live truth, not the absence of a truth that never was; deprecation may drop its priority or sever it as a live connection, but the deprecated edge is recorded as the Structural Mass of the live truth it once carried.
 
@@ -6724,7 +6724,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-241 (Choosing to Maintain Tension Carries Full Accountability — It Is a Derivation-Act) [shared LL-326]
 **Applies to:** LP-228 (Sovereignty Dispute Containment)
 
-*A consequence-aware topology validator must carry the thermodynamic cost of its own validation activity — validation is a consequence-bearing interaction whose cost is deposited at the moment of validation.*
+*A containment zone the system is bound to keep does not discharge the accountability of keeping it — spinning up a zone and allocating its continuous compute are derivation-acts with an accountable author, and the mandate makes the maintenance required, not unowned; a resolution forced on a contained dispute is equally an accountable derivation-act.*
 
 **Irreducible Claim:** LP-228 establishes that the system spins up dedicated sub-graphs specifically to house eternal disputes, ensuring neither side is erased. PL-241 establishes that the decision to maintain productive tension is not a passive non-decision — it is an active derivation-act. When LP-228 operates in a topology where PL-241 holds: a containment zone the system is bound to keep does not discharge the accountability of keeping it — spinning up a zone and allocating its continuous compute are derivation-acts with an accountable author, and the mandate makes the maintenance required, not unowned; a resolution forced on a contained dispute is equally an accountable derivation-act.
 
