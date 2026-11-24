@@ -5931,7 +5931,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 ---
 
-### PP-299. Unmapped Links in a Proof-of-Sovereignty Chain Generate Constitutionally Present Navigation Debt
+### PP-299. The Depth to Which a Degraded Derivation's Provenance Is Untraced, Once Disclosed, Is an Attested Absence of That Derivation's Own Provenance — A Degraded Derivation That Does Not Disclose Leaves Its Untraced Provenance Unmarked
 **Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
@@ -5940,7 +5940,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-245 (A Derivation in Degraded State Must Disclose Its Degradation as Provenance) [shared LL-119]
 **Applies to:** LP-204 (Archaeological Gap Markers)
 
-*The thermodynamic cost at each unmapped link of a proof-of-sovereignty chain generates navigation debt that is constitutionally present — the chain cannot claim zero cost for links whose cost has not been mapped.*
+*The depth to which a degraded derivation's provenance is untraced, once disclosed, is an attested absence of that derivation's own provenance, and it routes engine tension toward the untraced provenance — a degraded derivation that does not disclose leaves its untraced provenance unmarked: no routing point exists, the system does not route resources toward it, and the claims carry false Structural Mass with nothing drawing excavation to correct it.*
 
 **Irreducible Claim:** PL-245 establishes that a derivation operating in a degraded state must honestly declare its level of degradation as part of its required provenance — a derivation that deploys its claims without disclosing its degraded state is making claims without providing the information that recipients need to weight the claims correctly. LP-204 establishes that the physical artifact of an attested absence (CP-36) acts as a literal beacon or marker in the system's topology (LL-119), guiding future excavation efforts — it is not just a record of what is missing, but a physical routing point that draws engine tension toward the unexcavated area. When PL-245's disclosure is made in the physical layer where LP-204 holds: the depth to which a degraded derivation's provenance is untraced, once disclosed, is an attested absence of that derivation's own provenance, and it routes engine tension toward the untraced provenance. Disclosure is therefore not only the information recipients need to weight the claims; it is the marker that draws future excavation to what the degradation left untraced. A degraded derivation that does not disclose leaves its untraced provenance unmarked: no routing point exists, the system does not route resources toward it, and the claims carry false Structural Mass with nothing drawing excavation to correct it.
 
@@ -13878,7 +13878,7 @@ When LP-581's ignorance transmission gate operates in a topology governed by PL-
 
 ---
 
-### PP-721. The Honest Boundary Confesses Its Limits — A Surface That Hides Its Edges Is Theater
+### PP-721. A Tension-Constituted Entity Can Be Dying While Still Producing Outputs — Only the Continuous Tension-Coherence Measurement Discloses Aliveness as Known
 **Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
@@ -13887,7 +13887,7 @@ When LP-581's ignorance transmission gate operates in a topology governed by PL-
 **Derives from:** PL-208 (Incompleteness Transparency)
 **Applies to:** LP-582 (Decaying Tension Requires Active Re-Sustaining)
 
-*When the limit-transparent boundary surface meets incompleteness transparency, the physical boundary that does not expose its own structural limits — that presents a complete surface where an incomplete surface exists — is constitutionally performing Theater regardless of how accurate its positive claims are.*
+*A tension-constituted entity can be dying while still producing outputs, and a check made on demand misses decay that occurs between checks, so the entity's aliveness cannot be known from its outputs or from an on-demand check — any representation of such an entity drawn from either position must disclose that its aliveness cannot be known from there; only the continuous tension-coherence measurement discloses aliveness as known.*
 
 **Irreducible Claim:** PL-208 establishes that transparency in the incomplete topology has two constitutionally required components: disclosure of what is known and disclosure of what cannot be known. Omitting the latter is not partial transparency — it is a claim that the topology is more complete than it constitutionally is. LP-582 establishes that the system must operate a continuous tension-coherence measurement for every tension-constituted entity. When PL-208's dual transparency is applied in the physical layer where LP-582 holds: a tension-constituted entity can be dying while still producing outputs, and a check made on demand misses decay that occurs between checks, so the entity's aliveness cannot be known from its outputs or from an on-demand check. Any representation of such an entity drawn from either position must disclose that its aliveness cannot be known from there; only the continuous tension-coherence measurement discloses aliveness as known. A representation that reports the entity's outputs, or a passing check, without that disclosure presents an entity whose coherence may be falling as known to be alive — a claim that the topology is more complete than it constitutionally is.
 
@@ -13897,7 +13897,7 @@ When LP-581's ignorance transmission gate operates in a topology governed by PL-
 
 ---
 
-### PP-722. The Ignorance Frontier Cannot Be Fixed In Advance — The Volatile Boundary Is The Honest Boundary
+### PP-722. A Calibration Registered Once Is Not a Standing Bypass Credential — The Bypass Holds Only While the Registered Calibration Remains on the Known Side of the Boundary
 **Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
@@ -13906,7 +13906,7 @@ When LP-581's ignorance transmission gate operates in a topology governed by PL-
 **Derives from:** PL-209 (Dynamic Incompleteness Boundary)
 **Applies to:** LP-583 (Cross-Substrate Derivation Firewall)
 
-*When the volatile ignorance surface meets the dynamic incompleteness boundary, any static representation of what the system does not know is a stale mis-statement of the current frontier — the only honest ignorance boundary is the one that acknowledges its own continuous motion.*
+*Calibration evidence registered in the graph is knowledge of a cross-substrate equivalence, and the metabolizing topology can make it newly unknown — an equivalence asserted on calibration evidence that the boundary has since moved past is again unvalidated, and the firewall applies to it again.*
 
 **Irreducible Claim:** PL-209 establishes that the boundary between what is known and what is unknown in the incomplete topology is itself volatile — it shifts as the topology metabolizes, making previously known regions newly unknown and revealing previously unknown regions as knowable. LP-583 establishes that outputs generated from substrate A through method M cannot be asserted as equivalent to outputs generated from substrate B through method M without explicit cross-substrate calibration evidence registered in the graph. When PL-209's moving boundary holds in the physical layer where LP-583's firewall stands: calibration evidence registered in the graph is knowledge of a cross-substrate equivalence, and the metabolizing topology can make it newly unknown. A calibration registered once is not a standing bypass credential: an equivalence asserted on calibration evidence that the boundary has since moved past is again unvalidated, and the firewall applies to it again. The bypass holds only while the registered calibration remains on the known side of the boundary.
 
@@ -13916,7 +13916,7 @@ When LP-581's ignorance transmission gate operates in a topology governed by PL-
 
 ---
 
-### PP-723. The Identity Gate Sustains Paradox — Resolution Theater Is The Structural Failure
+### PP-723. A Discovery That Reaches the Field's Foundational Paradox Transforms the Field's Foundation Rather Than Resolving It — The Pipeline Must Record That Founding Paradox as a Distinct Structural Record, Preserved Beside the Pre-Discovery Foundation
 **Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
@@ -13925,7 +13925,7 @@ When LP-581's ignorance transmission gate operates in a topology governed by PL-
 **Derives from:** PL-204 (Paradox as Topological Foundation)
 **Applies to:** LP-584 (Discovery-Driven Tension Transformation Pipeline)
 
-*When the paradox-structured identity gate meets paradox-as-topological-foundation, the physical identity gate that resolves its foundational paradox has not achieved clarity — it has replaced its essential structural feature with Theater, and the replacement will crack at every point where traversers encounter the actual unresolved paradox beneath the smooth surface.*
+*A discovery that reaches the field's foundational paradox transforms the field's foundation rather than resolving it — the pipeline must record that founding paradox as a distinct structural record, preserved beside the pre-discovery foundation, not merged into a single standing foundation.*
 
 **Irreducible Claim:** PL-204 establishes that paradox is constitutionally the topology-as-field's foundation. Attempts to resolve foundational paradox are attempts to dissolve the field itself. LP-584 establishes that every discovery event that affects a tension-constituted entity must update the entity's tension state — not by simplifying it but by recording the transformed paradox the entity now sustains. When LP-584's pipeline operates on the field PL-204 describes: a discovery that reaches the field's foundational paradox transforms the field's foundation rather than resolving it. The field after such a discovery is founded on a transformed paradox, and the pipeline must record that founding paradox as a distinct structural record, preserved beside the pre-discovery foundation, not merged into a single standing foundation. A record that shows the founding paradox resolved by a discovery records an attempt to dissolve the field; a record that shows it unchanged after a genuine discovery has not integrated the discovery.
 
@@ -13935,7 +13935,7 @@ When LP-581's ignorance transmission gate operates in a topology governed by PL-
 
 ---
 
-### PP-724. Differential Organ Metabolism Cannot Be Governed Uniformly — Scale-Invariant Governance Is Constitutional Mismatch
+### PP-724. The Reserve Within an Isolated Subsystem Changes at That Subsystem's Own Metabolic Rate — Its Indirect Estimate Must Be Made at That Subsystem's Rate, Not at the Topology's Mean
 **Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
@@ -13944,7 +13944,7 @@ When LP-581's ignorance transmission gate operates in a topology governed by PL-
 **Derives from:** PL-191 (Organ-Specific Metabolism)
 **Applies to:** LP-585 (Measurement-Excluded Fuel Reserve)
 
-*When differential tension metabolism meets organ-specific metabolism, any governance structure that imposes uniform metabolic cadence, thresholds, or rhythms across structurally distinct organs is constitutionally miscalibrated — the mismatch is not a tuning problem but a category error.*
+*The reserve within an isolated subsystem changes at that subsystem's own metabolic rate, out of sight of measurement, so its indirect estimate must be made at that subsystem's rate, not at the topology's mean — an estimate made at the mean rate overstates the reserve of a faster-metabolizing subsystem, which can exhaust its reserve unseen, and understates the reserve of a slower one.*
 
 **Irreducible Claim:** PL-191 establishes that the living topology's subsystems are not uniformly metabolizing. Each isolated subsystem has its own metabolic rate. A subsystem that is disconnected from primary circulation may metabolize faster (accumulating local pathology rapidly) or slower (preserving historical state against the topology's evolution). LP-585 establishes that each substrate's productive capacity must include a measurement-excluded reserve: a portion protected from measurement activity to prevent the measurement process itself from consuming the resource it quantifies. When PL-191's organ-specific metabolism holds in the physical layer where LP-585's reserve is kept: the reserve within an isolated subsystem changes at that subsystem's own metabolic rate, out of sight of measurement, so its indirect estimate must be made at that subsystem's rate, not at the topology's mean. An estimate made at the mean rate overstates the reserve of a faster-metabolizing subsystem, which can exhaust its reserve unseen, and understates the reserve of a slower one.
 
