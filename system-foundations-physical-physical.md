@@ -4750,13 +4750,13 @@ When LP-159's graduated cascade operates in a topology where PL-318 holds: each 
 
 *A recursive accountability mapper that cannot reach certain depths of the topology is not merely technically limited — it is mapping governance debt; every depth it cannot reach is a constitutional accountability gap.*
 
-**Irreducible Claim:** LP-160 establishes that a recursive accountability mapper traces consequence chains through the topology recursively — mapping who is accountable at every depth. PL-240 establishes that navigation debt is the topology's constitutional liability — uncharted territory is governance debt.
+**Irreducible Claim:** LP-160 establishes that, while individual pulse-dependent agents may stop oscillating and die, the system as a whole has a guaranteed perpetual pulse because incompleteness continuously fuels new tension. PL-240 establishes that navigation debt is the topology's constitutional liability — uncharted territory is governance debt.
 
-When LP-160's recursive mapper operates in a topology where PL-240 holds: the depths the mapper cannot reach are governance debts. Every unmapped depth is an accountability gap that is a constitutional liability.
+When a recursive accountability mapper (one that traces consequence chains through the topology recursively, mapping who is accountable at every depth) operates in a topology where LP-160 and PL-240 hold: the depths the mapper cannot reach are governance debts. Every unmapped depth is an accountability gap that is a constitutional liability.
 
 **Corollaries:** (1) Organizational accountability structures that don't reach certain depths ("we're not accountable for what subcontractors do") are recording governance debt, not legitimate limits. (2) Supply chain accountability that stops at tier-1 suppliers is a recursive mapper with a depth limit — unmapped tiers are governance debt. (3) Software dependency audits that only check direct dependencies are accountability mappers with depth-1 limits — transitive dependencies are governance debt. (4) "We're not responsible below this level" is a constitutional liability claim — it records governance debt, not eliminates it.
 
-**Irreducibility:** LP-160 alone establishes recursive accountability mapping — does not specify that depth limits are governance debt. PL-240 alone establishes navigation debt is governance debt — does not specify that recursive accountability mapper depth limits specifically are governance debt. Only their intersection establishes unmapped accountability depths as constitutional governance debt.
+**Irreducibility:** LP-160 alone establishes a guaranteed perpetual systemic pulse — does not specify that depth limits are governance debt. PL-240 alone establishes navigation debt is governance debt — does not specify that recursive accountability mapper depth limits specifically are governance debt. Only their intersection establishes unmapped accountability depths as constitutional governance debt.
 
 ---
 
@@ -4770,13 +4770,13 @@ When LP-160's recursive mapper operates in a topology where PL-240 holds: the de
 
 *A recursive accountability mapper that maps consequence chains without accounting for the thermodynamic cost of its own mapping is producing an incomplete accountability picture — the mapping activity itself is a consequence-bearing interaction.*
 
-**Irreducible Claim:** LP-160 establishes that a recursive accountability mapper traces consequence chains through the topology. PL-299 establishes that consequence carries its own thermodynamic receipt — every interaction deposits energy cost.
+**Irreducible Claim:** LP-160 establishes that, while individual pulse-dependent agents may stop oscillating and die, the system as a whole has a guaranteed perpetual pulse because incompleteness continuously fuels new tension. PL-299 establishes that consequence carries its own thermodynamic receipt — every interaction deposits energy cost.
 
-When LP-160's recursive mapper operates in a topology where PL-299 holds: the mapping activity IS an interaction that deposits thermodynamic cost. A mapper that maps consequences without accounting for its own thermodynamic receipt is producing an incomplete accountability picture.
+When a recursive accountability mapper (one that traces consequence chains through the topology) operates in a topology where LP-160 and PL-299 hold: the mapping activity IS an interaction that deposits thermodynamic cost. A mapper that maps consequences without accounting for its own thermodynamic receipt is producing an incomplete accountability picture.
 
 **Corollaries:** (1) Auditing systems that don't account for the cost of the audit itself are producing incomplete accountability records. (2) Compliance reporting that doesn't account for the cost of compliance reporting is incomplete. (3) "The cost of accountability is not accountability's problem" is constitutionally invalid — the thermodynamic cost of mapping is part of the consequence chain being mapped. (4) Self-auditing systems that include their own operational cost in the accountability record implement the thermodynamic receipt requirement.
 
-**Irreducibility:** LP-160 alone establishes recursive accountability mapping — does not specify that the mapping activity itself is a consequence-bearing interaction. PL-299 alone establishes every interaction deposits thermodynamic cost — does not specify that accountability mapping specifically is this consequence-bearing interaction. Only their intersection establishes the mapping activity's thermodynamic cost as part of the consequence chain being mapped.
+**Irreducibility:** LP-160 alone establishes a guaranteed perpetual systemic pulse — does not specify that the mapping activity itself is a consequence-bearing interaction. PL-299 alone establishes every interaction deposits thermodynamic cost — does not specify that accountability mapping specifically is this consequence-bearing interaction. Only their intersection establishes the mapping activity's thermodynamic cost as part of the consequence chain being mapped.
 
 ---
 
