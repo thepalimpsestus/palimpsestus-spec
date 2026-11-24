@@ -1438,11 +1438,11 @@ This document produces the Execution Processes (`entityType: "execution-process"
 *The Remodeler executes `remodel-lineage` to refactor, re-index, or re-structure provenance derivation links while strictly preserving historical integrity and self-incriminating error mass.*
 
 **Substrate Invariant Rules:**
-- **PP-8 Invariant (Immutable Lineage Remodeling Appending):** `remodel-lineage` appends the lineage refactoring delta onto the entity's provenance spine; modifying historical derivation records is blocked.
-- **PP-14 Invariant (Pre-Existing Necessity Root Preservation):** `remodel-lineage` preserves the entity's deep anchor connecting it to pre-existing structural necessity.
-- **PP-36 Invariant (Due Process Lineage Restructuring):** Refactoring derivation links during `remodel-lineage` requires formal due process validation.
-- **PP-178 Invariant (Self-Incriminating Error Mass Preservation):** `remodel-lineage` prohibits scrubbing or omitting historical error mass during lineage refactoring.
-- **PP-208 Invariant (Historical Mass Preservation Audit):** `remodel-lineage` audits historical mass payload integrity before and after lineage refactoring.
+- **PP-8 Invariant (Simulation Drift Deposits Comprehension Asymmetry About Stale State as Living Topology Fact):** `remodel-lineage` appends the lineage refactoring delta onto the entity's provenance spine; modifying historical derivation records is blocked.
+- **PP-14 Invariant (Protocol Accountability Provenance Predates Protocol Establishment — T=0 Is Fiction):** `remodel-lineage` preserves the entity's deep anchor connecting it to pre-existing structural necessity.
+- **PP-36 Invariant (Dissolution as Restorative Action Requires Due Process at Least as Demanding as Creation):** Refactoring derivation links during `remodel-lineage` requires formal due process validation.
+- **PP-178 Invariant (Self-Incriminating Data Must Be Carried as Structural Mass — Accountability Is Embedded in the Data, Not Attributed to an External System):** `remodel-lineage` prohibits scrubbing or omitting historical error mass during lineage refactoring.
+- **PP-208 Invariant (Accountable Self-Declaration Cannot Omit Historical Accountability Mass — Prior Derivations Carry Permanent Accountability That Cannot Be Declared Away):** `remodel-lineage` audits historical mass payload integrity before and after lineage refactoring.
 
 **Corollaries:** 
 (1) `remodel-lineage` creates a refactored derivation view while maintaining 100% cryptographic linkage to historical root anchors (PP-8).
