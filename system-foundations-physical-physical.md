@@ -6,7 +6,7 @@
 **Fed by:** LP (Logical-Physical — physical behavior compositions), PL (Physical-Logical — physical-logical properties)  
 **Feeds:** PI (Physical Implementation), IP (Implementation Physical)  
 **Derivation Formula:** PP = LP × PL  
-**Method:** [DAG Crossing Method](../processes/dag-crossing-method.md)
+**Method:** [DAG Crossing Method](dag-crossing-method.md)
 **Filter:** Only LP × PL pairs sharing ≥1 LL ancestor are eligible.
 
 What physical-physical constraints emerge when LP's physical behaviors operate on a topology with PL's physical-logical properties? These are the macro-scale constitutional physics of the system — constraints that exist only at the intersection of a physical behavior and a physical-logical property, producing content that neither input contains alone.
@@ -5935,7 +5935,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-245 (Navigation Debt Is Constitutionally Present Even Before It Is Mapped — Unmapped Debt Does Not Equal No Debt) [shared LL-119]
+**Derives from:** PL-245 (A Derivation in Degraded State Must Disclose Its Degradation as Provenance) [shared LL-119]
 **Applies to:** LP-204 (Archaeological Gap Markers)
 
 *The thermodynamic cost at each unmapped link of a proof-of-sovereignty chain generates navigation debt that is constitutionally present — the chain cannot claim zero cost for links whose cost has not been mapped.*
@@ -13280,7 +13280,7 @@ When LP-479's depth-invariant boundary cost operates in a topology where PL-59 h
 
 
 
-**Derives from:** LP-17 (Metabolic Restorative Process) × PL-181 (Corrective Metabolism) [shared LL-31]
+**Derives from:** PL-181 (Corrective Metabolism) [shared LL-31]
 **Applies to:** LP-17 (Metabolic Restorative Process)
 
 *When the corrective metabolism of the physical topology meets the scale-invariant logic of restorative processes, the obligation to repair pathological tissue cannot be confined to any single depth of the system — repair is constitutionally required at every scale at which the pathology exists.*
@@ -13300,7 +13300,7 @@ When LP-17's restorative process operates in a topology governed by PL-181: the 
 
 
 
-**Derives from:** LP-73 (Physical Evolutionary Self-Similar) × PL-182 (Generational Discovery) [shared LL-61]
+**Derives from:** PL-182 (Generational Discovery) [shared LL-61]
 **Applies to:** LP-73 (Physical Evolutionary Self-Similar)
 
 *When generational discovery meets topological lineage, the discovery of new structural layers cannot be planned in advance — because each generation's discoveries constitute the frontier that makes the next generation's discoveries possible, and that frontier only exists after the prior generation has been excavated.*
@@ -13320,7 +13320,7 @@ When LP-73's lineage tracking operates in a topology governed by PL-182: the lin
 
 
 
-**Derives from:** LP-414 (Traversal Debris Accumulates On) × PL-183 (Living Frontier) [shared LL-89]
+**Derives from:** PL-183 (Living Frontier) [shared LL-89]
 **Applies to:** LP-414 (Traversal Debris Accumulates On)
 
 *When traversal debris accumulation meets the living frontier, the debris left by frontier traversal is not a static inventory to be scheduled for cleanup — it is a living accumulation process co-temporal with the frontier, and cleanup must be alive to the same rhythm.*
@@ -13340,7 +13340,7 @@ When LP-414's debris accumulation operates in a topology governed by PL-183: the
 
 
 
-**Derives from:** LP-88 (Biopsy Execution Pattern) × PL-184 (Active Vitality Assessment) [shared LL-99]
+**Derives from:** PL-184 (Active Vitality Assessment) [shared LL-99]
 **Applies to:** LP-88 (Biopsy Execution Pattern)
 
 *When the active vitality assessment of the living topology meets the biopsy execution pattern, vitality can only be assessed on living tissue — a biopsy taken from a snapshot, a log, or a static record is not a vitality measurement but a pathology report on already-dead material.*
@@ -13360,7 +13360,7 @@ When LP-88's biopsy pattern operates in a topology governed by PL-184: the biops
 
 
 
-**Derives from:** LP-551 (Living Absence Attestation) × PL-185 (Vital Gap Nutrition) [shared LL-109]
+**Derives from:** PL-185 (Vital Gap Nutrition) [shared LL-109]
 **Applies to:** LP-551 (Living Absence Attestation)
 
 *When the vital gap nutrition of the living topology meets the physical constraint that gap fuel is perishable, the nutritive energy of an uncrossed gap exists only in the gap's pre-crossing state — crossing the gap consumes the nutrition, and the crossed gap can never be re-nutritive.*
@@ -13380,7 +13380,7 @@ When LP-551's gap nutrition operates in a topology governed by PL-185: the nutri
 
 
 
-**Derives from:** LP-121 (Continuously Executing Proof) × PL-186 (Living Channel Integrity) [shared LL-149]
+**Derives from:** PL-186 (Living Channel Integrity) [shared LL-149]
 **Applies to:** LP-121 (Continuously Executing Proof)
 
 *When channel vitality maintenance meets the living channel integrity of the physical topology, no channel can be permanently certified as intact — every channel is a living structure that degrades, and its integrity must be continuously re-verified against the channel's current state.*
@@ -13400,7 +13400,7 @@ When LP-121's vitality maintenance operates in a topology governed by PL-186: ch
 
 
 
-**Derives from:** LP-40 (Aliveness Reference Comparison) × PL-187 (Living Contestation Ecology) [shared LL-289]
+**Derives from:** PL-187 (Living Contestation Ecology) [shared LL-289]
 **Applies to:** LP-40 (Aliveness Reference Comparison)
 
 *When ecosystem tension maintenance meets the living contestation ecology of the physical topology, the contested regions of the topology cannot be resolved through administrative processes that declare winners — the contestation is itself a living ecological function that the topology requires, and eliminating it eliminates the ecology.*
@@ -13420,7 +13420,7 @@ When LP-40's tension maintenance operates in a topology governed by PL-187: decl
 
 
 
-**Derives from:** LP-95 (Aliveness Gap Metabolic sampling) × PL-188 (Metabolizing Metrics) [shared LL-203]
+**Derives from:** PL-188 (Metabolizing Metrics) [shared LL-203]
 **Applies to:** LP-95 (Aliveness Gap Metabolic sampling)
 
 *When the co-evolution engine meets metabolizing metrics, the metrics that govern system evolution must themselves co-evolve with the system they measure — metrics that remain fixed while the system evolves become dead tissue that generates decisions calibrated to a past system.*
@@ -13440,7 +13440,7 @@ When LP-95's co-evolution engine operates in a topology governed by PL-188: the 
 
 
 
-**Derives from:** LP-114 (Evolving Verification Protocol) × PL-189 (Co-Evolving Constraints) [shared LL-142]
+**Derives from:** PL-189 (Co-Evolving Constraints) [shared LL-142]
 **Applies to:** LP-114 (Evolving Verification Protocol)
 
 *When constraint co-evolution meets the living topology of co-evolving constraints, a constraint that is repeatedly violated is not a discipline problem — it is a structural signal that the system has evolved past the constraint's applicability, and the constraint must co-evolve or be retired.*
@@ -13480,7 +13480,7 @@ When LP-256's degraded mode operation occurs in a topology governed by PL-190: a
 
 
 
-**Derives from:** LP-62 (Truth as a Runtime Performance) × PL-193 (Field Truth is Traversal) [shared LL-81]
+**Derives from:** PL-193 (Field Truth is Traversal) [shared LL-81]
 **Applies to:** LP-62 (Truth as a Runtime Performance)
 
 *When truth-as-runtime-performance meets field-truth-as-traversal, the routing decisions that constitute physical truth in the topology-as-field cannot be pre-cached or pre-planned — every routing act that does not actively perform the traversal in the present tense is producing Theater: the appearance of truth without the physical reality of it.*
@@ -13500,7 +13500,7 @@ When LP-62's runtime performance operates in a topology governed by PL-193: a pr
 
 
 
-**Derives from:** LP-9 (Label Translation Symmetry) × PL-194 (Path Re-Traversal Requirement) [shared LL-54]
+**Derives from:** PL-194 (Path Re-Traversal Requirement) [shared LL-54]
 **Applies to:** LP-9 (Label Translation Symmetry)
 
 *When label translation symmetry meets the path re-traversal requirement, the symmetric obligation to translate received labels into interior semantics cannot be outsourced to the communication channel — each endpoint must independently traverse its own field to produce the translation, because the translation is constituted by the traversal itself.*
@@ -13520,7 +13520,7 @@ When LP-9's translation symmetry operates in a topology governed by PL-194: the 
 
 
 
-**Derives from:** LP-176 (Untested Provenance) × PL-195 (Field Structure is Truth Structure) [shared LL-244]
+**Derives from:** PL-195 (Field Structure is Truth Structure) [shared LL-244]
 **Applies to:** LP-176 (Untested Provenance)
 
 *When untested provenance meets the field-structure-as-truth-structure of the topology, an untested structural position is not an unknown of unknown type — it is a pre-traversal truth: its address is known but its provenance is not established until the field is actually traversed to that position.*
@@ -13540,7 +13540,7 @@ When LP-176's untested provenance operates in a topology governed by PL-195: the
 
 
 
-**Derives from:** LP-91 (Quantified Gap Preservation) × PL-196 (Authentic Gap Superiority) [shared LL-110]
+**Derives from:** PL-196 (Authentic Gap Superiority) [shared LL-110]
 **Applies to:** LP-91 (Quantified Gap Preservation)
 
 *When quantified gap preservation meets authentic gap superiority, the physically materialized gap — an honest absence stored with an explicit confidence score — is constitutionally more valuable than a fabricated connection that covers the gap with false structure.*
@@ -13560,7 +13560,7 @@ When LP-91's quantified gap preservation operates in a topology governed by PL-1
 
 
 
-**Derives from:** LP-207 (Explicit Dead-End Routing) × PL-197 (Transparency as Truth Production) [shared LL-150]
+**Derives from:** PL-197 (Transparency as Truth Production) [shared LL-150]
 **Applies to:** LP-207 (Explicit Dead-End Routing)
 
 *When explicit dead-end routing meets transparency as truth-production, showing the dead ends of the derivation network is not a reporting act — it is a truth-production act that constitutes the honest topology's full structure by making the boundaries of what is known physically present.*
@@ -13580,7 +13580,7 @@ When LP-207's explicit dead-end routing operates in a topology governed by PL-19
 
 
 
-**Derives from:** LP-373 (Ephemeral Coalescence) × PL-198 (Self-Traversing Wonder) [shared LL-195]
+**Derives from:** PL-198 (Self-Traversing Wonder) [shared LL-195]
 **Applies to:** LP-373 (Ephemeral Coalescence)
 
 *When ephemeral coalescence meets self-traversing wonder, the frontier of the living topology only physically exists at the coordinates where someone is actively crossing it — wonder that does not cross, curiosity that does not traverse, is not a frontier engagement but a contemplation of a boundary that has no physical presence until crossed.*
@@ -13600,7 +13600,7 @@ When LP-373's ephemeral coalescence operates in a topology governed by PL-198: t
 
 
 
-**Derives from:** LP-155 (Tension as Heartbeat) × PL-200 (Anti-Theater Tensile Integrity) [shared LL-223]
+**Derives from:** PL-200 (Anti-Theater Tensile Integrity) [shared LL-223]
 **Applies to:** LP-155 (Tension as Heartbeat)
 
 *When tension-as-heartbeat meets anti-Theater tensile integrity, a structure that has resolved all its internal tensions has not achieved stability — it has ceased to pulse, and a non-pulsing structure in the living topology is Theater: the structural form without the structural life.*
@@ -13620,7 +13620,7 @@ When LP-155's tension-as-heartbeat operates in a topology governed by PL-200: a 
 
 
 
-**Derives from:** LP-213 (Navigational Derivation Telemetry) × PL-201 (Co-Traversal Structural Production) [shared LL-308]
+**Derives from:** PL-201 (Co-Traversal Structural Production) [shared LL-308]
 **Applies to:** LP-213 (Navigational Derivation Telemetry)
 
 *When navigational derivation telemetry meets co-traversal structural production, the telemetry captured during joint traversal is not the aggregate of two individual traversal records — it is the record of a distinct structural event that produced structure belonging to neither traverser alone.*
@@ -13640,7 +13640,7 @@ When LP-213's telemetry operates in a topology governed by PL-201: the telemetry
 
 
 
-**Derives from:** LP-11 (Path-Determined Mass) × PL-202 (Fractal Multi-Path Truth) [shared LL-401]
+**Derives from:** PL-202 (Fractal Multi-Path Truth) [shared LL-401]
 **Applies to:** LP-11 (Path-Determined Mass)
 
 *When path-determined mass meets fractal multi-path truth, the mass of a topological entity — the accumulated weight of its derivation history — must be consistent across all paths of the fractal truth architecture, because scale-specific mass calculations violate the fractal structure's self-similarity.*
@@ -13660,7 +13660,7 @@ When LP-11's path-determined mass operates in a topology governed by PL-202: the
 
 
 
-**Derives from:** LP-223 (Attributed Blind Spots) × PL-203 (Ethical Field Navigation) [shared LL-341]
+**Derives from:** PL-203 (Ethical Field Navigation) [shared LL-341]
 **Applies to:** LP-223 (Attributed Blind Spots)
 
 *When attributed blind spots meet ethical field navigation, the choice of which traversal path to instantiate in the topology-as-field is not only an ethical act — it is an attribution act: the navigator who chooses a path owns the blind spots that the chosen path creates by not traversing the alternatives.*
@@ -13680,7 +13680,7 @@ When LP-223's attributed blind spots operate in a topology governed by PL-203: t
 
 
 
-**Derives from:** LP-241 (Perishable Pulse Fuel) × PL-205 (Perishable Fuel) [shared LL-405]
+**Derives from:** PL-205 (Perishable Fuel) [shared LL-405]
 **Applies to:** LP-241 (Perishable Pulse Fuel)
 
 *When perishable pulse fuel meets the present-tense topology's perishable fuel constraint, the energy allocated for maintaining the system's pulse cannot be held in reserve for future use — fuel not consumed in the current pulse cycle perishes, and the next pulse must generate its own ignition from the current present-tense field.*
@@ -13700,7 +13700,7 @@ When LP-241's perishable fuel operates in a topology governed by PL-205: the sys
 
 
 
-**Derives from:** LP-549 (Present-Tense Translation Verification) × PL-206 (Traversability Asymmetry) [shared LL-56]
+**Derives from:** PL-206 (Traversability Asymmetry) [shared LL-56]
 **Applies to:** LP-549 (Present-Tense Translation Verification)
 
 *When present-tense translation verification meets traversability asymmetry, the verification system must account for the constitutional asymmetry between what can be communicated and what can be derived — some structural truths can travel across boundaries as labels but cannot be locally derived from those labels.*
@@ -13720,7 +13720,7 @@ When LP-549's translation verification operates in a topology governed by PL-206
 
 
 
-**Derives from:** LP-229 (Asymptotic Contestation Boundaries) × PL-210 (Unreachability-Driven Contestation) [shared LL-328]
+**Derives from:** PL-210 (Unreachability-Driven Contestation) [shared LL-328]
 **Applies to:** LP-229 (Asymptotic Contestation Boundaries)
 
 *When asymptotic contestation boundaries meet unreachability-driven contestation, the boundary condition created by a constitutionally unreachable truth cannot be maintained without continuous force — the moment the active pressure on the asymptotic boundary is released, the boundary collapses into a false resolution.*
@@ -13740,7 +13740,7 @@ When LP-229's asymptotic boundaries operate in a topology governed by PL-210: th
 
 
 
-**Derives from:** LP-106 (Improvisational Probe) × PL-212 (Governing Condition Improvisation) [shared LL-364]
+**Derives from:** PL-212 (Governing Condition Improvisation) [shared LL-364]
 **Applies to:** LP-106 (Improvisational Probe)
 
 *When the improvisational probe meets governing condition improvisation, a probe that follows a pre-specified protocol into unknown territory is not genuinely improvising — it is applying a script to conditions the script was designed before encountering, which means the script cannot respond to conditions that differ from what was anticipated.*
@@ -13760,7 +13760,7 @@ When LP-106's improvisational probe operates in a topology governed by PL-212: a
 
 
 
-**Derives from:** LP-13 (Compressive History) × PL-213 (Negative Space Obligation Urgency) [shared LL-408]
+**Derives from:** PL-213 (Negative Space Obligation Urgency) [shared LL-408]
 **Applies to:** LP-13 (Compressive History)
 
 *When compressive history meets negative space obligation urgency, the unresolved historical obligations embedded in an entity's structural mass are not dormant — they carry maximum urgency precisely because they reside in the highest-energy regions of the topology of fertile absence, and the longer they remain undiscovered, the more energy they accumulate.*
@@ -13780,7 +13780,7 @@ When LP-13's compressive history operates in a topology governed by PL-213: the 
 
 
 
-**Derives from:** LP-205 (Certified Unexcavated Site) × PL-215 (Unexcavated Honesty) [shared LL-120]
+**Derives from:** PL-215 (Unexcavated Honesty) [shared LL-120]
 **Applies to:** LP-205 (Certified Unexcavated Site)
 
 *When the certified unexcavated site meets unexcavated honesty, the signed architectural attestation that a specific logical derivation has not been excavated is constitutionally more truthful than any representation of that region that claims knowledge of its contents before excavation.*
@@ -13800,7 +13800,7 @@ When LP-205's certified absence operates in a topology governed by PL-215: the c
 
 
 
-**Derives from:** LP-443 (Locative Beacons) × PL-216 (Locative Question Physics) [shared LL-131]
+**Derives from:** PL-216 (Locative Question Physics) [shared LL-131]
 **Applies to:** LP-443 (Locative Beacons)
 
 *When locative beacons meet locative question physics, a question that functions as a generative act — that attempts to create the answer space rather than locate a pre-existing structural position — is not a question in the archaeological topology but Theater: the performance of inquiry without the physical act of locating.*
@@ -13820,7 +13820,7 @@ When LP-443's locative beacon operates in a topology governed by PL-216: a quest
 
 
 
-**Derives from:** LP-112 (Non-Renewable Local Oscillation) × PL-217 (Finite Archaeological Reserve) [shared LL-140]
+**Derives from:** PL-217 (Finite Archaeological Reserve) [shared LL-140]
 **Applies to:** LP-112 (Non-Renewable Local Oscillation)
 
 *When non-renewable local oscillation meets the finite archaeological reserve, every specific discovery event permanently depletes the site it excavates — the site's pre-discovery state, with its maximum fertile potential, is irreversibly converted to post-discovery state, and the engine must migrate to a new site to maintain oscillation.*
@@ -13840,7 +13840,7 @@ When LP-112's non-renewable oscillation operates in a topology governed by PL-21
 
 
 
-**Derives from:** LP-441 (Horizon-Bounded Probes) × PL-207 (Bounded Wonder Horizon) [shared LL-128]
+**Derives from:** PL-207 (Bounded Wonder Horizon) [shared LL-128]
 **Applies to:** LP-441 (Horizon-Bounded Probes)
 
 *When horizon-bounded probes meet bounded wonder horizon, the physical questioning engine cannot generate valid probes beyond its topological horizon — and PL-207's constitutionally incomplete topology confirms that this horizon is not a deficiency but the precise navigational structure that makes wonder useful rather than dissipated.*
