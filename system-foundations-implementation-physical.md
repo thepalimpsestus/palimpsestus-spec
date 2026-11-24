@@ -318,7 +318,7 @@ This document produces the Execution Processes (`entityType: "execution-process"
 **Substrate Invariant Rules:**
 - **PP-36 Invariant (Interface Dissolution Due Process):** `purge-interface` evaluates structural dissolution criteria before dismantling an active interface; removing exposed capabilities without due process violates sovereign standing.
 - **PP-1 Invariant (Sovereignty Contestation Audit):** Dismantling an interface via `purge-interface` triggers a final metabolic evaluation loop, auditing whether the entity still maintains valid standing to host the boundary.
-- **PP-48 Invariant (Use-Dependent Dissolution Trigger):** `purge-interface` executes automatically against unmaintained interfaces whose usage frequency has decayed below minimal operational thresholds.
+- **CP-48 Invariant (Use-Dependent Boundary):** `purge-interface` executes automatically against unmaintained interfaces whose usage frequency has decayed below minimal operational thresholds.
 - **PP-114 Invariant (Un-Reduced Purging Accountability):** `purge-interface` enforces full stewardship obligations during interface dismantling; sub-tool interfaces require identical purging rigor to top-level agent gates.
 - **PP-127 Invariant (Interface Retraction Provenance):** `purge-interface` logs the structural dismantling event in the destruction ledger, preserving historical records of the revoked capability.
 
@@ -857,7 +857,7 @@ This document produces the Execution Processes (`entityType: "execution-process"
 - **PP-14 Invariant (Scope Surrender Wake Deposit):** Releasing scope via `release-scope` IS a navigational act that deposits physical release wake in local graph memory.
 - **PP-25 Invariant (Coupled Energy Cascade Activation):** `release-scope` releases stored scope energy, triggering coupled thermodynamic consequence cascades across adjacent nodes.
 - **PP-36 Invariant (Thermodynamic Due Process Surrender):** Scope surrender executed by `release-scope` requires formal due process validation to prevent premature or corrupted scope releases.
-- **PP-48 Invariant (Use-Dependent Release Trigger):** `release-scope` triggers automatically if active execution frequency drops below minimum operational thresholds.
+- **CP-48 Invariant (Use-Dependent Boundary):** `release-scope` triggers automatically if active execution frequency drops below minimum operational thresholds.
 
 **Corollaries:** 
 (1) `release-scope` reduces the releaser's active structural mass, freeing metabolic capacity for subsequent tasks (PP-206).
