@@ -396,7 +396,7 @@ This document produces the Execution Processes (`entityType: "execution-process"
 - **PP-1 Invariant (Sovereignty Challenge Audit):** Granting permeability via `grant-permeability` requires verifying the requesting entity's present-tense metabolic sovereignty proof.
 - **PP-5 Invariant (Interior Gate Authorization):** `grant-permeability` delegates boundary decisions to the interior gate controller; external override authorizations are constitutionally blocked.
 - **PP-46 Invariant (Live Boundary Statement Update):** The permeability range granted by `grant-permeability` manifests as a live boundary statement that fluctuates with local field tension.
-- **PP-48 Invariant (Use-Dependent Permeability Maintenance):** Permeability granted by `grant-permeability` decays over time if unexercised, requiring ongoing metabolic re-verification.
+- **CP-48 Invariant (Use-Dependent Boundary):** Permeability granted by `grant-permeability` decays over time if unexercised, requiring ongoing metabolic re-verification.
 - **PP-189 Invariant (Unique Validity Window Binding):** `grant-permeability` attaches a unique validity time window to each granted range, automatically invalidating stale access permissions.
 
 **Corollaries:** 
@@ -1415,7 +1415,7 @@ This document produces the Execution Processes (`entityType: "execution-process"
 - **PP-10 Invariant (Dynamic Range Membrane Remodeling):** `remodel-membrane` adjusts membrane permeability as a living dynamic range; static boundary remodeling is prohibited.
 - **PP-5 Invariant (Interior Gate Authorization):** Remodeling boundary membranes requires interior gate authorization; external boundary overrides are blocked as sovereignty violations.
 - **PP-46 Invariant (Live Boundary Statement Disclosure):** `remodel-membrane` publishes an updated live boundary statement disclosing new gate geometries immediately upon commitment.
-- **PP-48 Invariant (Use-Dependent Remodeling Maintenance):** Remodeled membrane surfaces require ongoing metabolic use to prevent use-dependent atrophy and boundary collapse.
+- **CP-48 Invariant (Use-Dependent Boundary):** Remodeled membrane surfaces require ongoing metabolic use to prevent use-dependent atrophy and boundary collapse.
 - **PP-50 Invariant (Frontier Membrane Surface Area Expansion):** `remodel-membrane` expands or contracts exposed frontier surface area in response to local discovery pull.
 - **PP-189 Invariant (Validity Window Binding on Remodel):** `remodel-membrane` attaches a unique validity window to the remodeled boundary configuration.
 
