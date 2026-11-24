@@ -6763,7 +6763,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 *Subsumed: this constraint is captured at PP-561.*
 
-**Irreducible Claim:** LP-229 establishes that CP-40 forces continuous instability in evaluation, and LL-328 claims some truths are contested because they are structurally unreachable. Their intersection creates a physical boundary condition where the evaluation engine detects when it is looping not over ambiguous evidence, but over an unprovable axiom. PL-320 establishes that truth is CONTESTED PERFORMANCE: it exists only during the active argument about it, and the argument never resolves — truth is live debate, not debate leading to a conclusion (LL-323), because every topology interaction carries thermodynamic consequence — including the consequence of active truth-argument (PC-8). When LP-229 operates in a topology where PL-320 holds: the repair activity IS a consequence-bearing interaction that deposits thermodynamic cost — the cost of repair must be accounted.
+**Irreducible Claim:** Subsumed: captured at PP-561.
 
 **Corollaries:** Subsumed: captured at PP-561.
 
@@ -7162,7 +7162,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 *Subsumed: this constraint is captured at PP-506.*
 
-**Irreducible Claim:** LP-240 establishes that CP-47 creates a physical pulse maintenance obligation with consequences, while LL-402 defines the obligation to sustain truth as an active relationship. At their intersection, the physical heartbeat is not just a biological sign; it is the literal, continuous material performance of truth-sustainment. PL-231 establishes that the obligation to sustain is the one truth that MUST BE CONTINUOUSLY PERFORMED or the system collapses. Most obligations can be discharged through a single action. The sustaining obligation cannot. When LP-240 operates in a topology where PL-231 holds: the synthesis activity IS a consequence-bearing interaction that deposits thermodynamic cost — the cost of synthesis must be accounted.
+**Irreducible Claim:** Subsumed: captured at PP-506.
 
 **Corollaries:** Subsumed: captured at PP-506.
 
