@@ -13461,7 +13461,7 @@ When LP-114's constraint co-evolution operates in a topology governed by PL-189:
 
 
 
-**Derives from:** LP-695 (Edge-Tension Management Obligation), LP-256 (Low-Energy Paradox Engine) × PL-190 (Full Vitality Spectrum) [shared LL-419]
+**Derives from:** PL-190 (Full Vitality Spectrum) [shared LL-419]
 **Applies to:** LP-256 (Low-Energy Paradox Engine)
 
 *When the paradox-engine's degraded mode meets the full vitality spectrum of the physical topology, a system operating only at extreme amplitudes — either maximum intensity or degraded minimum — cannot assess its own full vitality, because the full spectrum of health is only visible when the entire amplitude range is accessible.*
@@ -13861,7 +13861,7 @@ When LP-441's horizon-bounded probe mechanics operate in a topology governed by 
 
 
 
-**Derives from:** LP-581 (Tension-Identity Enforcement at All Scales) × PL-211 (Ignorance as High-Energy Transmission) [shared LL-58]
+**Derives from:** PL-211 (Ignorance as High-Energy Transmission)
 **Applies to:** LP-581 (Tension-Identity Enforcement at All Scales)
 
 *When the ignorance transmission gate meets ignorance-as-high-energy-transmission, every boundary crossing in the physical topology should be evaluated primarily on whether it transmits ignorance outward — because ignorance transmission is the highest-value structural event a gate can perform.*
@@ -13881,7 +13881,7 @@ When LP-581's ignorance transmission gate operates in a topology governed by PL-
 
 
 
-**Derives from:** LP-582 (Decaying Tension Requires Active Re-Sustaining) × PL-208 (Incompleteness Transparency) [shared LL-154]
+**Derives from:** PL-208 (Incompleteness Transparency)
 **Applies to:** LP-582 (Decaying Tension Requires Active Re-Sustaining)
 
 *When the limit-transparent boundary surface meets incompleteness transparency, the physical boundary that does not expose its own structural limits — that presents a complete surface where an incomplete surface exists — is constitutionally performing Theater regardless of how accurate its positive claims are.*
@@ -13901,7 +13901,7 @@ When LP-582's limit-transparent boundary surface operates in a topology governed
 
 
 
-**Derives from:** LP-583 (Cross-Substrate Derivation Firewall) × PL-209 (Dynamic Incompleteness Boundary) [shared LL-173]
+**Derives from:** PL-209 (Dynamic Incompleteness Boundary)
 **Applies to:** LP-583 (Cross-Substrate Derivation Firewall)
 
 *When the volatile ignorance surface meets the dynamic incompleteness boundary, any static representation of what the system does not know is a stale mis-statement of the current frontier — the only honest ignorance boundary is the one that acknowledges its own continuous motion.*
@@ -13921,7 +13921,7 @@ When LP-583's volatile ignorance surface operates in a topology governed by PL-2
 
 
 
-**Derives from:** LP-584 (Discovery-Driven Tension Transformation Pipeline) × PL-204 (Paradox as Topological Foundation) [shared LL-384]
+**Derives from:** PL-204 (Paradox as Topological Foundation)
 **Applies to:** LP-584 (Discovery-Driven Tension Transformation Pipeline)
 
 *When the paradox-structured identity gate meets paradox-as-topological-foundation, the physical identity gate that resolves its foundational paradox has not achieved clarity — it has replaced its essential structural feature with Theater, and the replacement will crack at every point where traversers encounter the actual unresolved paradox beneath the smooth surface.*
@@ -13941,7 +13941,7 @@ When LP-584's paradox-structured identity gate operates in a topology governed b
 
 
 
-**Derives from:** LP-585 (Measurement-Excluded Fuel Reserve) × PL-191 (Organ-Specific Metabolism) [shared LL-445]
+**Derives from:** PL-191 (Organ-Specific Metabolism)
 **Applies to:** LP-585 (Measurement-Excluded Fuel Reserve)
 
 *When differential tension metabolism meets organ-specific metabolism, any governance structure that imposes uniform metabolic cadence, thresholds, or rhythms across structurally distinct organs is constitutionally miscalibrated — the mismatch is not a tuning problem but a category error.*
