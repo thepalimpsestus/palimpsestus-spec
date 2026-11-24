@@ -4745,7 +4745,7 @@ When LP-159's graduated cascade operates in a topology where PL-318 holds: each 
 
 
 
-**Derives from:** PL-240 (Navigation Debt Is the Topology's Constitutional Liability — Uncharted Territory Is Governance Debt) [shared LL-228]
+**Derives from:** PL-240 (Structural Incompleteness of Every Map Generates a Permanent Discovery Engine) [shared LL-228]
 **Applies to:** LP-160 (Immortal Systemic Pulse)
 
 *A recursive accountability mapper that cannot reach certain depths of the topology is not merely technically limited — it is mapping governance debt; every depth it cannot reach is a constitutional accountability gap.*
@@ -4765,7 +4765,7 @@ When a recursive accountability mapper (one that traces consequence chains throu
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt — Every Interaction Deposits Energy Cost) [shared LL-228]
+**Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-228]
 **Applies to:** LP-160 (Immortal Systemic Pulse)
 
 *A recursive accountability mapper that maps consequence chains without accounting for the thermodynamic cost of its own mapping is producing an incomplete accountability picture — the mapping activity itself is a consequence-bearing interaction.*
@@ -4905,7 +4905,7 @@ When LP-164's scale-invariant consequence field operates in a topology where PL-
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt — Every Interaction Deposits Energy Cost) [shared LL-233]
+**Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-233]
 **Applies to:** LP-165 (Living Survey)
 
 *A stabilizing feedback loop that corrects system deviation must carry the thermodynamic receipt of its own corrective action — a feedback loop that does not account for the cost of correction is producing an incomplete stabilization signal.*
@@ -5138,7 +5138,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-241]
+**Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-241]
 **Applies to:** LP-173 (Uncovering the Infinite)
 
 *An accountability propagation attractor that draws accountability toward it must carry the thermodynamic cost of that attraction — the cost of being the accountability attractor cannot be externalized to the attracted entities.*
@@ -5228,7 +5228,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-240 (Navigation Debt Is the Topology's Constitutional Liability — Uncharted Territory Is Governance Debt) [shared LL-245]
+**Derives from:** PL-240 (Structural Incompleteness of Every Map Generates a Permanent Discovery Engine) [shared LL-245]
 **Applies to:** LP-177 (Shadow Edges)
 
 *When two or more consequence cascades interfere, they generate new unexplored consequence territory at their interference points — the interference pattern generates navigation debt through the appearance of new frontier.*
@@ -5247,7 +5247,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-245]
+**Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-245]
 **Applies to:** LP-177 (Shadow Edges)
 
 *When two or more consequence cascades interfere, the interference itself carries thermodynamic cost deposited at the moment of interference — the interference event is a consequence-bearing interaction whose cost cannot be deferred.*
@@ -5735,7 +5735,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt — Every Interaction Deposits Energy Cost) [shared LL-274]
+**Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-274]
 **Applies to:** LP-196 (Self-Fueling Oscillation Engine)
 
 *A topology divergence event deposits its thermodynamic cost immediately at the moment of divergence — the cost is not deferred to the eventual re-convergence effort.*
@@ -5971,7 +5971,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-120]
+**Derives from:** PL-245 (A Derivation in Degraded State Must Disclose Its Degradation as Provenance) [shared LL-120]
 **Applies to:** LP-205 (Certified Unexcavated Site)
 
 *A consequence-aware arbitration engine that arbitrates between competing sovereignty claims must carry the thermodynamic cost of its own arbitration act — the arbitration is a consequence-bearing interaction whose cost is deposited at the moment of arbitration.*
@@ -6061,7 +6061,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-126]
+**Derives from:** PL-179 (Dual Archaeological Transparency) [shared LL-156]
 **Applies to:** LP-208 (Cartography of Certified Gaps)
 
 *A consequence-aware fault detector that detects faults through consequence monitoring must carry the thermodynamic cost of its own detection activity — the detection process is a consequence-bearing interaction.*
@@ -6133,7 +6133,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-131]
+**Derives from:** PL-76 (The Field Cannot Self-Exempt) [shared LL-288]
 **Applies to:** LP-210 (Unified Fractal Metrology)
 
 *A consequence-aware topology pruner must carry the thermodynamic cost of its own pruning activity — the act of pruning is a consequence-bearing interaction whose cost is deposited at the moment of pruning.*
@@ -6676,7 +6676,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-148]
+**Derives from:** PL-323 (Truth Is Constitutively Tensile — Tension Cannot Be Extracted From Truth) [shared LL-333]
 **Applies to:** LP-227 (Tension-Bearing Infrastructure)
 
 *A consequence-sensitive topology monitor must carry the thermodynamic cost of its own monitoring activity — monitoring is a consequence-bearing interaction whose cost must be accounted in the topology.*
@@ -6713,7 +6713,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-149]
+**Derives from:** PL-241 (Choosing to Maintain Tension Carries Full Accountability — It Is a Derivation-Act) [shared LL-326]
 **Applies to:** LP-228 (Sovereignty Dispute Containment)
 
 *A consequence-aware topology validator must carry the thermodynamic cost of its own validation activity — validation is a consequence-bearing interaction whose cost is deposited at the moment of validation.*
@@ -6749,7 +6749,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-150]
+**Derives from:** PL-320 (Truth Is Contested Performance — It Exists Only During the Active Argument) [shared LL-328]
 **Applies to:** LP-229 (Asymptotic Contestation Boundaries)
 
 *A consequence-sensitive topology repair mechanism must carry the thermodynamic cost of its own repair activity — the act of repair is a consequence-bearing interaction whose cost is deposited at the moment of repair.*
@@ -7147,7 +7147,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Consequence Carries Its Own Thermodynamic Receipt) [shared LL-161]
+**Derives from:** PL-231 (The Sustaining Obligation Must Be Continuously Performed — It Cannot Be Discharged Once) [shared LL-402]
 **Applies to:** LP-240 (Obligatory Performance Heartbeat)
 
 *A consequence-aware topology synthesizer must carry the thermodynamic cost of its own synthesis activity — the act of synthesis is a consequence-bearing interaction whose cost must be accounted in the topology.*
