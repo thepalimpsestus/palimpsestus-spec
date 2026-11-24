@@ -4741,6 +4741,7 @@ When LP-159's graduated cascade operates in a topology where PL-318 holds: each 
 ---
 
 ### PP-235. A Recursive Accountability Mapper's Depth Limits Are Governance Debt — Every Unmapped Depth Is a Constitutional Liability
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -4759,6 +4760,7 @@ When LP-159's graduated cascade operates in a topology where PL-318 holds: each 
 ---
 
 ### PP-236. The Accountability Mapping Activity Itself Carries Thermodynamic Cost — Mapping Without Accounting for Its Own Cost Is an Incomplete Accountability Record
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -4897,6 +4899,7 @@ When LP-164's scale-invariant consequence field operates in a topology where PL-
 ---
 
 ### PP-243. A Stabilizing Feedback Loop's Correction Signal Must Carry Its Own Thermodynamic Receipt — Correction That Does Not Account for Its Cost Is Incomplete
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -5128,6 +5131,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-255. An Accountability Propagation Attractor Must Carry the Thermodynamic Cost of Attraction — That Cost Cannot Be Externalized
+**Derivational State:** BARREN
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -5218,6 +5222,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-260. Cascade Interference Points Generate Navigation Debt — Each Interference Creates Uncharted Consequence Territory
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -5237,6 +5242,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-261. Cascade Interference Events Carry Their Own Thermodynamic Receipt — The Interference Cost Must Be Accounted at the Moment of Interference
+**Derivational State:** BARREN
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -5725,6 +5731,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-288. A Topology Divergence Event Deposits Its Thermodynamic Receipt Immediately — Divergence Cost Is Not Deferred
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -5961,6 +5968,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-301. A Consequence-Aware Arbitration Engine Must Carry the Thermodynamic Cost of Its Own Arbitration
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -6051,6 +6059,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-306. A Consequence-Aware Fault Detector Must Carry the Thermodynamic Cost of Its Own Detection Activity
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -6123,6 +6132,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-310. A Consequence-Aware Topology Pruner Must Carry the Thermodynamic Cost of Pruning — Pruning Is Not Free
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -6666,6 +6676,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-340. A Consequence-Sensitive Topology Monitor Must Carry the Thermodynamic Cost of Its Own Monitoring Activity
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -6703,6 +6714,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-342. A Consequence-Aware Topology Validator Must Carry the Thermodynamic Cost of Its Own Validation Activity
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -6739,6 +6751,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-344. A Consequence-Sensitive Topology Repair Must Carry the Thermodynamic Cost of Its Own Repair Activity
+**Derivational State:** SUBSUMED
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -7137,6 +7150,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 ---
 
 ### PP-366. A Consequence-Aware Topology Synthesizer Must Carry the Thermodynamic Cost of Its Own Synthesis Activity
+**Derivational State:** SUBSUMED
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
