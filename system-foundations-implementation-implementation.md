@@ -5,7 +5,7 @@
 **DAG Topology:** Seventh-Order Derivation (In-Degree: from PI, IP; Out-Degree: Terminal Closure)  
 **Fed by:** PI (Physical Implementation — the primary substrate constraints), IP (Implementation Physical — operational execution processes)  
 **Derivation Formula:** II = IP × PI (Exhaustive qualitative derivation under Zero Pre-Filtering)  
-**Entry Count:** 64  
+**Entry Count:** 67  
 **Candidate Pairs:** every IP process × every PI constraint, evaluated under Zero Pre-Filtering  
 
 Cell II is the **terminal closure cell** of the 4×4 Matrix DAG ($II = IP \times PI$). It models the platform's **Autonomic Nervous System (ANS) & Autonomous Substrate Physiology** (`entityType: "substrate-reaction-gate"`).
@@ -1217,6 +1217,7 @@ Membrane repair functions MUST verify zero sepsis status before resetting bounda
 ---
 
 ### II-58. `heal-scar-restoration` (`circuit:heal-scar-restoration`)
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -1224,16 +1225,16 @@ Membrane repair functions MUST verify zero sepsis status before resetting bounda
 **Applies to:** PI-481 [primary], PI-28 [SUBSUMED]  
 **Gate Category:** Category 3: Thermodynamic / Zeroization  
 
-*Restoring scar-damaged topology checks metabolic fuel levels before each remodeling iteration, pausing safely if energy drops.*
+*Remodeling lineage as a damped event cascade carries the thermodynamic cost of its own arbitration before each delta append and enforces event-driven buffer integrity on each restore it triggers.*
 
 **Substrate Reaction Gate Invariants:**
-- **Restorative Minimum Fuel Invariant:** Scar healing initiates only if local fuel reserves exceed the restorative metabolic minimum.
-- **Safe Pause Energy Invariant:** If energy falls below minimums during healing, the process pauses safely in a stable concussed state.
+- **Arbitration Cost Before Append Invariant:** A lineage refactoring delta is appended onto the provenance spine only after the cascade's driver validates that the thermodynamic cost of its own arbitration is carried; an append whose arbitration cost is not carried is blocked.
+- **Triggered Restore Buffer Integrity Invariant:** Each `restore-lineage` execution triggered by a broken derivation link is an event of the cascade: its memory is allocated by that event, and its buffer integrity is enforced at the boundary.
 
 **Lock #0 Instantiation Verification Rule:**
-Topology healing loops MUST check metabolic fuel levels before each remodeling iteration, pausing if reserves drop below limits.
+Lineage remodeling drivers MUST validate the arbitration-cost invariants before each delta append, and MUST enforce event-driven buffer integrity on each triggered `restore-lineage` execution.
 
-**Irreducibility:** IP-56 defines scar healing; PI-481 asserts restorative minimum physics. Only their collision derives fuel checking before remodeling iterations.
+**Irreducibility:** IP-56 establishes that `remodel-lineage` appends the lineage refactoring delta onto the entity's provenance spine; modifying historical derivation records is blocked, and that uncovering broken derivation links during `remodel-lineage` triggers immediate `restore-lineage` execution, but carries no arbitration cost and no memory or buffer rule. PI-481 establishes that the implementation must enforce event-driven memory allocation & buffer integrity as an active physical boundary constraint, but names no lineage, spine or refactor. Only their collision derives arbitration-cost validation before each delta append and buffer integrity on each triggered restore.
 
 ---
 
@@ -1360,3 +1361,69 @@ Node health managers MUST run continuous homeostatic control loops that regulate
 Process managers MUST freeze execution threads and mark process state as `DORMANT_CRYPTOBIOSIS` when entering deep standby.
 
 **Irreducibility:** IP-64 defines dormancy encapsulation; PI-52 asserts cryptobiosis dormancy physics. Only their collision derives thread freezing and dormant state marking.
+
+---
+
+### II-65. `heal-lineage-contestation-validation` (`circuit:heal-lineage-contestation-validation`)
+**Derivational State:** IRREDUCIBLE
+**Epistemic Tier:** Tier 3 (Derived Consequence)
+
+
+**Derives from:** IP-56 (`remodel-lineage` (`process:remodel-lineage`)) × PI-533 (Topology Self-Healing as Accountable Rebalancing: Metabolic Contestation & Keepalive Governance)  
+**Applies to:** PI-533 [primary]  
+**Gate Category:** Category 2: Permeability / Phase  
+
+*Where `remodel-lineage` operates across a boundary governed by PP-1, the validation and the audit that bracket a lineage refactor are one event with the entity's metabolic evaluation and sovereignty contestation, and the validation completes before the delta is appended.*
+
+**Substrate Reaction Gate Invariants:**
+- **Contestation-Bound Validation Invariant:** The formal due process validation of a lineage refactor and the audit of historical mass payload integrity before and after it are one event with the entity's metabolic evaluation and sovereignty contestation; no architectural separation exists between them.
+- **Validation Before Append Invariant:** That validation completes before `remodel-lineage` appends the lineage refactoring delta onto the entity's provenance spine; a refactor whose validation has not completed is not appended.
+
+**Lock #0 Instantiation Verification Rule:**
+Lineage remodeling drivers MUST run the due process validation and the historical mass payload integrity audit of a lineage refactor as the entity's own metabolic evaluation and sovereignty contestation, never as a separate approval or audit architecture, and MUST complete the validation before appending the lineage refactoring delta.
+
+**Irreducibility:** IP-56 establishes that refactoring derivation links during `remodel-lineage` requires formal due process validation and that `remodel-lineage` audits historical mass payload integrity before and after lineage refactoring, but carries no metabolic evaluation, sovereignty contestation or boundary. PI-533 establishes that a physical structure's metabolic evaluation is its sovereignty contestation — no architectural separation exists, but names no lineage refactor, derivation link or append. Only their collision derives one event of validation, audit and contestation that completes before the delta is appended.
+
+---
+
+### II-66. `heal-lineage-edge-accountability` (`circuit:heal-lineage-edge-accountability`)
+**Derivational State:** IRREDUCIBLE
+**Epistemic Tier:** Tier 3 (Derived Consequence)
+
+
+**Derives from:** IP-56 (`remodel-lineage` (`process:remodel-lineage`)) × PI-534 (Topology Self-Healing as Accountable Rebalancing: Sovereign Permeability & Boundary Revocation)  
+**Applies to:** PI-534 [primary]  
+**Gate Category:** Category 2: Permeability / Phase  
+
+*Where `remodel-lineage` refactors a derivation link across a boundary governed by PP-11, the accountability for that refactor belongs to the edge, not to the remodeled entity or either endpoint.*
+
+**Substrate Reaction Gate Invariants:**
+- **Edge-Borne Refactor Accountability Invariant:** The refactored link carries the accountability for its own refactor; the refactoring delta and scar that `remodel-lineage` deposits on the entity's provenance spine do not make the entity alone accountable for it.
+- **Error Mass Stays On The Edge Invariant:** A re-index of a refactored link does not move its accountability, including the historical error mass that `remodel-lineage` prohibits scrubbing or omitting, onto either endpoint.
+
+**Lock #0 Instantiation Verification Rule:**
+Lineage remodeling drivers MUST record the accountability for a refactored derivation link on the link itself, MUST NOT move it onto either endpoint on re-index, and MUST enforce sovereign permeability and boundary revocation on the link, not on the remodeled entity alone.
+
+**Irreducibility:** IP-56 establishes that `remodel-lineage` appends the lineage refactoring delta onto the entity's provenance spine; modifying historical derivation records is blocked, but carries no edge accountability, reciprocity, endpoint or revocation. PI-534 establishes that protocol reciprocity accountability belongs to the edge — not to either endpoint, but names no lineage refactor, derivation link, refactoring delta or scar. Only their collision derives the refactored link's own accountability for its refactor.
+
+---
+
+### II-67. `heal-lineage-restore-rate-limit` (`circuit:heal-lineage-restore-rate-limit`)
+**Derivational State:** IRREDUCIBLE
+**Epistemic Tier:** Tier 3 (Derived Consequence)
+
+
+**Derives from:** IP-56 (`remodel-lineage` (`process:remodel-lineage`)) × PI-536 (Topology Self-Healing as Accountable Rebalancing: Ingress Flow Control & Dynamic Rate Limiting)  
+**Applies to:** PI-536 [primary]  
+**Gate Category:** Category 2: Permeability / Phase  
+
+*Where `remodel-lineage` operates across a boundary governed by PP-151, the `restore-lineage` runs that uncovering broken derivation links triggers cross that boundary under ingress flow control and dynamic rate limiting.*
+
+**Substrate Reaction Gate Invariants:**
+- **Triggered Restore Rate Limit Invariant:** The `restore-lineage` runs that `remodel-lineage` triggers on uncovering broken derivation links are subject to ingress flow control and dynamic rate limiting as an active physical boundary constraint; the rate at which triggered runs cross the boundary is limited.
+- **Immediate Trigger Kept Invariant:** The rate limit does not delay the trigger: a run is started when the broken derivation link is uncovered.
+
+**Lock #0 Instantiation Verification Rule:**
+Lineage remodeling drivers MUST start each triggered `restore-lineage` execution when the broken derivation link is uncovered, and MUST pass its flow through ingress flow control and dynamic rate limiting at the boundary.
+
+**Irreducibility:** IP-56 establishes that uncovering broken derivation links during `remodel-lineage` triggers immediate `restore-lineage` execution, but has no ingress flow control, rate limiting or boundary flow rule. PI-536 establishes that the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint, but names no broken derivation link, `restore-lineage` or trigger. Only their collision derives the rate limit on the runs that IP-56's trigger starts.

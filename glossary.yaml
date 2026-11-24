@@ -42,4 +42,4 @@ terms:
     derivation_formula: "PC-3 x CL-1"
     irreducible_claim: "Distributed periodic metabolic clock driving autonomic circuit evaluation and strain tensor time decay."
     in_degree: ["PC-3", "CL-1"]
-    out_degree: ["II-1", "II-64"]
+    out_degree: ["II-1", "II-67"]
