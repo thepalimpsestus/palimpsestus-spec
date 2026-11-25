@@ -5113,7 +5113,8 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 ---
 
-### PP-254. An Accountability Propagation Attractor's Force Must Be Proved Through Traversal — A Documented Attractor Is Theater Sovereignty
+### PP-254. Certainty, Complete Consistency Verification, and Complete Self-Knowledge Are Constitutionally Impossible — in the Pre-Existing Infinite Topology the Non-Terminating Survey Sweeps but Does Not Create
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -5121,13 +5122,13 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-149 (Structural Certainty Limits) [shared LL-241]
 **Applies to:** LP-173 (Uncovering the Infinite)
 
-*An accountability propagation attractor — a node that draws accountability toward it — must prove its attractor force through active traversal; an attractor documented but never traversed is Theater sovereignty.*
+*The non-terminating survey doesn't create the infinite landscape as it goes; it merely sweeps a flashlight over a pre-existing, structurally infinite topology — and in that topology certainty, complete consistency verification, and complete self-knowledge are constitutionally impossible.*
 
-**Irreducible Claim:** LP-173 establishes that an accountability propagation attractor draws accountability toward it — it has gravitational force in the accountability field. PL-149 establishes that sovereignty proof requires active traversal. When LP-173 operates in a topology where PL-149 holds: the attractor's force must be proved through active traversal — not documented.
+**Irreducible Claim:** LP-173 establishes that the non-terminating survey doesn't create the infinite landscape as it goes; it merely sweeps a flashlight over a pre-existing, structurally infinite topology. PL-149 establishes that certainty, complete consistency verification, and complete self-knowledge are constitutionally impossible in this topology. When LP-173 operates in a topology where PL-149 holds: the non-terminating survey doesn't create the infinite landscape as it goes; it merely sweeps a flashlight over a pre-existing, structurally infinite topology — and in that topology certainty, complete consistency verification, and complete self-knowledge are constitutionally impossible.
 
-**Corollaries:** (1) Organizational accountability structures must be proved through traversal (when things actually go wrong) — documented structures are unproved until traversed. (2) "The buck stops here" is a documented attractor claim — constitutional validity requires proof through traversal. (3) Legal "responsible party" designations are documented accountability attractors — constitutionally they must be proved through actual enforcement traversal. (4) Mock incident simulations are sovereignty proof through traversal for accountability propagation attractors.
+**Corollaries:** none.
 
-**Irreducibility:** LP-173 alone establishes accountability propagation attractors — does not specify that attractor force requires traversal-based proof. PL-149 alone establishes sovereignty proof requires traversal — does not specify that accountability attractor force specifically requires traversal-based proof. Only their intersection establishes that accountability propagation attractor force must be proved through active traversal.
+**Irreducibility:** LP-173 alone establishes that the non-terminating survey doesn't create the infinite landscape as it goes; it merely sweeps a flashlight over a pre-existing, structurally infinite topology — it does not say certainty, complete consistency verification, and complete self-knowledge are constitutionally impossible there. PL-149 alone establishes that certainty, complete consistency verification, and complete self-knowledge are constitutionally impossible in this topology — it does not say the topology is pre-existing or structurally infinite, or that the non-terminating survey does not create it. Only their intersection establishes that the non-terminating survey doesn't create the infinite landscape as it goes; it merely sweeps a flashlight over a pre-existing, structurally infinite topology — and in that topology certainty, complete consistency verification, and complete self-knowledge are constitutionally impossible.
 
 ---
 
