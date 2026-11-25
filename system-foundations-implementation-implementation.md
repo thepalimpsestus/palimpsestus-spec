@@ -1407,7 +1407,7 @@ Where `remodel-lineage` operates as topology self-healing as accountable rebalan
 
 ---
 
-### II-67. `heal-lineage-restore-rate-limit` (`circuit:heal-lineage-restore-rate-limit`)
+### II-67. `remodel-lineage-rate-limit` (`circuit:remodel-lineage-rate-limit`)
 **Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
@@ -1416,13 +1416,13 @@ Where `remodel-lineage` operates as topology self-healing as accountable rebalan
 **Applies to:** PI-536 [primary]  
 **Gate Category:** Category 2: Permeability / Phase  
 
-*Where `remodel-lineage` operates across a boundary governed by PP-151, the `restore-lineage` runs that uncovering broken derivation links triggers cross that boundary under ingress flow control and dynamic rate limiting.*
+*Where `remodel-lineage` operates as topology self-healing as accountable rebalancing across boundaries governed by PP-151, ingress flow control and dynamic rate limiting are enforced on it as an active physical boundary constraint, and its refactoring, re-indexing or re-structuring of provenance derivation links strictly preserves historical integrity and self-incriminating error mass.*
 
 **Substrate Reaction Gate Invariants:**
-- **Triggered Restore Rate Limit Invariant:** The `restore-lineage` runs that `remodel-lineage` triggers on uncovering broken derivation links are subject to ingress flow control and dynamic rate limiting as an active physical boundary constraint; the rate at which triggered runs cross the boundary is limited.
-- **Immediate Trigger Kept Invariant:** The rate limit does not delay the trigger: a run is started when the broken derivation link is uncovered.
+- **Self-Healing Remodel Rate Limit Invariant:** Where `remodel-lineage` operates as topology self-healing as accountable rebalancing across boundaries governed by PP-151, ingress flow control and dynamic rate limiting are enforced on it as an active physical boundary constraint.
+- **Preservation Under Limit Invariant:** A refactoring, re-indexing or re-structuring of provenance derivation links under that constraint strictly preserves historical integrity and self-incriminating error mass.
 
 **Lock #0 Instantiation Verification Rule:**
-Lineage remodeling drivers MUST start each triggered `restore-lineage` execution when the broken derivation link is uncovered, and MUST pass its flow through ingress flow control and dynamic rate limiting at the boundary.
+Lineage remodeling drivers MUST, where `remodel-lineage` operates as topology self-healing as accountable rebalancing across boundaries governed by PP-151, enforce ingress flow control and dynamic rate limiting on it as an active physical boundary constraint, and MUST strictly preserve historical integrity and self-incriminating error mass in the refactoring, re-indexing or re-structuring of provenance derivation links under that constraint.
 
-**Irreducibility:** IP-56 establishes that uncovering broken derivation links during `remodel-lineage` triggers immediate `restore-lineage` execution, but has no ingress flow control, rate limiting or boundary flow rule. PI-536 establishes that the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint, but names no broken derivation link, `restore-lineage` or trigger. Only their collision derives the rate limit on the runs that IP-56's trigger starts.
+**Irreducibility:** IP-56 establishes that the Remodeler executes `remodel-lineage` to refactor, re-index, or re-structure provenance derivation links while strictly preserving historical integrity and self-incriminating error mass, but states no ingress flow control, rate limiting or topology self-healing. PI-536 establishes that when topology self-healing as accountable rebalancing operates across boundaries governed by PP-151, the implementation must enforce ingress flow control & dynamic rate limiting as an active physical boundary constraint, but names no `remodel-lineage`, derivation link, historical integrity or error mass. Only their collision derives that limit on a `remodel-lineage` so operating, with historical integrity and self-incriminating error mass strictly preserved under it.
