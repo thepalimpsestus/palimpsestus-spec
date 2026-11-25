@@ -1363,7 +1363,7 @@ Process managers MUST freeze execution threads and mark process state as `DORMAN
 
 ---
 
-### II-65. `heal-lineage-contestation-validation` (`circuit:heal-lineage-contestation-validation`)
+### II-65. `remodel-lineage-keepalive-governance` (`circuit:remodel-lineage-keepalive-governance`)
 **Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
@@ -1372,16 +1372,15 @@ Process managers MUST freeze execution threads and mark process state as `DORMAN
 **Applies to:** PI-533 [primary]  
 **Gate Category:** Category 2: Permeability / Phase  
 
-*Where `remodel-lineage` operates across a boundary governed by PP-1, the validation and the audit that bracket a lineage refactor are one event with the entity's metabolic evaluation and sovereignty contestation, and the validation completes before the delta is appended.*
+*Where `remodel-lineage` refactors derivation links within topology self-healing as accountable rebalancing that operates across boundaries governed by PP-1, the refactoring requires formal due process validation, `remodel-lineage` audits historical mass payload integrity before and after it, and the implementation must enforce metabolic contestation & keepalive governance as an active physical boundary constraint.*
 
 **Substrate Reaction Gate Invariants:**
-- **Contestation-Bound Validation Invariant:** The formal due process validation of a lineage refactor and the audit of historical mass payload integrity before and after it are one event with the entity's metabolic evaluation and sovereignty contestation; no architectural separation exists between them.
-- **Validation Before Append Invariant:** That validation completes before `remodel-lineage` appends the lineage refactoring delta onto the entity's provenance spine; a refactor whose validation has not completed is not appended.
+- **Validated Boundary Refactor Invariant:** Where `remodel-lineage` refactors derivation links within topology self-healing as accountable rebalancing across boundaries governed by PP-1, refactoring derivation links requires formal due process validation, `remodel-lineage` audits historical mass payload integrity before and after lineage refactoring, and the implementation must enforce metabolic contestation & keepalive governance as an active physical boundary constraint; all three are required.
 
 **Lock #0 Instantiation Verification Rule:**
-Lineage remodeling drivers MUST run the due process validation and the historical mass payload integrity audit of a lineage refactor as the entity's own metabolic evaluation and sovereignty contestation, never as a separate approval or audit architecture, and MUST complete the validation before appending the lineage refactoring delta.
+Lineage remodeling drivers refactoring derivation links within topology self-healing as accountable rebalancing across boundaries governed by PP-1 MUST NOT do so without formal due process validation, MUST audit historical mass payload integrity before and after lineage refactoring, and MUST enforce metabolic contestation & keepalive governance as an active physical boundary constraint.
 
-**Irreducibility:** IP-56 establishes that refactoring derivation links during `remodel-lineage` requires formal due process validation and that `remodel-lineage` audits historical mass payload integrity before and after lineage refactoring, but carries no metabolic evaluation, sovereignty contestation or boundary. PI-533 establishes that a physical structure's metabolic evaluation is its sovereignty contestation — no architectural separation exists, but names no lineage refactor, derivation link or append. Only their collision derives one event of validation, audit and contestation that completes before the delta is appended.
+**Irreducibility:** IP-56 establishes that refactoring derivation links during `remodel-lineage` requires formal due process validation and that `remodel-lineage` audits historical mass payload integrity before and after lineage refactoring, but carries no metabolic contestation, keepalive governance or boundary constraint. PI-533 establishes that when topology self-healing as accountable rebalancing operates across boundaries governed by PP-1, the implementation must enforce metabolic contestation & keepalive governance as an active physical boundary constraint, but names no lineage refactor, derivation link, due process validation or historical mass payload. Only their collision requires, of a lineage refactor in such healing, the validation and the before-and-after audit together with that boundary constraint.
 
 ---
 
