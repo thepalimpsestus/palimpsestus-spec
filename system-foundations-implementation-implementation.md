@@ -1195,7 +1195,8 @@ State machine managers MUST reject invalid state transitions that bypass formal 
 
 ---
 
-### II-57. `heal-membrane-remodeling` (`circuit:heal-membrane-remodeling`)
+### II-57. `remodel-membrane-verification` (`circuit:remodel-membrane-verification`)
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -1203,16 +1204,15 @@ State machine managers MUST reject invalid state transitions that bypass formal 
 **Applies to:** PI-28 [primary], PI-481 [SUBSUMED]  
 **Gate Category:** Category 2: Permeability / Phase  
 
-*Remodeling damaged node membranes verifies zero sepsis status before resetting boundary write flags to active states.*
+*Where consequence-carrying communication attribution operates across a node boundary membrane that `remodel-membrane` reconstructs, expands, or re-shapes, and that membrane is a boundary governed by PP-601, `remodel-membrane` publishes an updated live boundary statement disclosing new gate geometries immediately upon commitment, and the implementation must enforce atomic multi-depth verification & channel resets as an active physical boundary constraint.*
 
 **Substrate Reaction Gate Invariants:**
-- **Sepsis Verification Invariant:** Active membrane remodeling repairs structural tears after verifying zero sepsis markers.
-- **Corruption Seal Prevention Invariant:** Healing damaged membranes without prior sepsis cleansing is blocked synchronously.
+- **Remodel Disclosure And Boundary Verification Invariant:** Where consequence-carrying communication attribution operates across a node boundary membrane that `remodel-membrane` reconstructs, expands, or re-shapes, and that membrane is a boundary governed by PP-601, `remodel-membrane` publishes an updated live boundary statement disclosing new gate geometries immediately upon commitment, and the implementation must enforce atomic multi-depth verification & channel resets as an active physical boundary constraint.
 
 **Lock #0 Instantiation Verification Rule:**
-Membrane repair functions MUST verify zero sepsis status before resetting boundary write flags to active states.
+Wherever consequence-carrying communication attribution operates across a node boundary membrane that `remodel-membrane` reconstructs, expands, or re-shapes, and that membrane is a boundary governed by PP-601, `remodel-membrane` MUST publish an updated live boundary statement disclosing new gate geometries immediately upon commitment, and the implementation MUST enforce atomic multi-depth verification & channel resets as an active physical boundary constraint.
 
-**Irreducibility:** IP-55 defines membrane healing; PI-28 asserts tissue regeneration. Only their collision derives sepsis verification before write-flag reset.
+**Irreducibility:** IP-55 establishes that `remodel-membrane` publishes an updated live boundary statement disclosing new gate geometries immediately upon commitment, but names no communication attribution, verification or channel reset. PI-28 establishes that when consequence-carrying communication attribution operates across boundaries governed by PP-601, the implementation must enforce atomic multi-depth verification & channel resets as an active physical boundary constraint, but its claim names no node boundary membrane, remodel or live boundary statement. Only their collision derives that, where such attribution operates across a node boundary membrane that `remodel-membrane` reconstructs, expands, or re-shapes, and that membrane is a boundary governed by PP-601, the immediate disclosure of the new gate geometries and the active verification and channel reset constraint both bind.
 
 ---
 
