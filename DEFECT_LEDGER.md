@@ -2,7 +2,7 @@
 
 This ledger tracks structural defects, citation mismatches, verifier category errors, verifier code enforcement gaps, and verification claim calibrations identified during clean-room reviews of `v1.1.0`, `v1.1.1`, `v1.1.2`, and `v1.1.3`. All 18 defects are explicitly closed and verified under the `v1.1.3` release gate.
 
-Note (added with D19; the paragraph above is unchanged and stands for D01 – D18): D19 is recorded in the register below with status OPEN. It is not under the `v1.1.3` release gate statement above.
+Note (added with D19; the paragraph above is unchanged and stands for D01 – D18): D19 is recorded in the register below with status CLOSED. It is not under the `v1.1.3` release gate statement above.
 
 ---
 
