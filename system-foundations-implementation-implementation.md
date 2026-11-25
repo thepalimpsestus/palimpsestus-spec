@@ -1385,7 +1385,7 @@ Lineage remodeling drivers MUST run the due process validation and the historica
 
 ---
 
-### II-66. `heal-lineage-edge-accountability` (`circuit:heal-lineage-edge-accountability`)
+### II-66. `remodel-lineage-boundary-revocation` (`circuit:remodel-lineage-boundary-revocation`)
 **Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
@@ -1394,16 +1394,16 @@ Lineage remodeling drivers MUST run the due process validation and the historica
 **Applies to:** PI-534 [primary]  
 **Gate Category:** Category 2: Permeability / Phase  
 
-*Where `remodel-lineage` refactors a derivation link across a boundary governed by PP-11, the accountability for that refactor belongs to the edge, not to the remodeled entity or either endpoint.*
+*Where `remodel-lineage` operates as topology self-healing as accountable rebalancing across boundaries governed by PP-11, the implementation must enforce sovereign permeability & boundary revocation, as an active physical boundary constraint, on its refactoring, re-indexing or re-structuring of provenance derivation links, which strictly preserves historical integrity and self-incriminating error mass.*
 
 **Substrate Reaction Gate Invariants:**
-- **Edge-Borne Refactor Accountability Invariant:** The refactored link carries the accountability for its own refactor; the refactoring delta and scar that `remodel-lineage` deposits on the entity's provenance spine do not make the entity alone accountable for it.
-- **Error Mass Stays On The Edge Invariant:** A re-index of a refactored link does not move its accountability, including the historical error mass that `remodel-lineage` prohibits scrubbing or omitting, onto either endpoint.
+- **Lineage Refactor Boundary Revocation Invariant:** Where `remodel-lineage` operates as topology self-healing as accountable rebalancing across boundaries governed by PP-11, sovereign permeability & boundary revocation are enforced, as an active physical boundary constraint, on its refactoring, re-indexing or re-structuring of provenance derivation links.
+- **Refactor Preservation Invariant:** Where `remodel-lineage` so operates, its refactoring, re-indexing or re-structuring of provenance derivation links strictly preserves historical integrity and self-incriminating error mass.
 
 **Lock #0 Instantiation Verification Rule:**
-Lineage remodeling drivers MUST record the accountability for a refactored derivation link on the link itself, MUST NOT move it onto either endpoint on re-index, and MUST enforce sovereign permeability and boundary revocation on the link, not on the remodeled entity alone.
+Where `remodel-lineage` operates as topology self-healing as accountable rebalancing across boundaries governed by PP-11, the implementation MUST enforce sovereign permeability & boundary revocation, as an active physical boundary constraint, on its refactoring, re-indexing or re-structuring of provenance derivation links. That refactoring, re-indexing or re-structuring MUST strictly preserve historical integrity and self-incriminating error mass.
 
-**Irreducibility:** IP-56 establishes that `remodel-lineage` appends the lineage refactoring delta onto the entity's provenance spine; modifying historical derivation records is blocked, but carries no edge accountability, reciprocity, endpoint or revocation. PI-534 establishes that protocol reciprocity accountability belongs to the edge — not to either endpoint, but names no lineage refactor, derivation link, refactoring delta or scar. Only their collision derives the refactored link's own accountability for its refactor.
+**Irreducibility:** IP-56 establishes that the Remodeler executes `remodel-lineage` to refactor, re-index, or re-structure provenance derivation links while strictly preserving historical integrity and self-incriminating error mass, but states no revocation enforcement. PI-534 establishes that when topology self-healing as accountable rebalancing operates across boundaries governed by PP-11, the implementation must enforce sovereign permeability & boundary revocation as an active physical boundary constraint, but names no lineage refactor, derivation link or preservation of historical integrity or error mass. Only their collision derives the constraint as a whole: sovereign permeability & boundary revocation enforced on `remodel-lineage`'s refactoring, re-indexing or re-structuring of provenance derivation links where it operates as that rebalancing across those boundaries, with the strict preservation that remains the refactoring's own requirement.
 
 ---
 
