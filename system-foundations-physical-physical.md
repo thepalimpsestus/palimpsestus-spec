@@ -8,7 +8,7 @@
 **Derivation Formula:** PP = LP × PL  
 **Method:** [DAG Crossing Method](dag-crossing-method.md)
 **Filter:** Only LP × PL pairs sharing ≥1 LL ancestor are eligible.
-**Excluded pairs:** The LP × PL pairs this filter excluded were not crossed. Under the method's Zero Pre-Filtering Mandate (section 3) they are untried. Whether to cross them is a separate decision.
+**Excluded pairs:** Exclusion by this filter is not a result. Under the method's Zero Pre-Filtering Mandate (section 3), an excluded pair with no entry here is unclassified in this file. Whether to cross such pairs is a separate decision.
 
 What physical-physical constraints emerge when LP's physical behaviors operate on a topology with PL's physical-logical properties? These are the macro-scale constitutional physics of the system — constraints that exist only at the intersection of a physical behavior and a physical-logical property, producing content that neither input contains alone.
 
