@@ -1216,7 +1216,7 @@ Wherever consequence-carrying communication attribution operates across a node b
 
 ---
 
-### II-58. `heal-scar-restoration` (`circuit:heal-scar-restoration`)
+### II-58. `remodel-lineage-buffer-integrity` (`circuit:remodel-lineage-buffer-integrity`)
 **Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
@@ -1225,16 +1225,15 @@ Wherever consequence-carrying communication attribution operates across a node b
 **Applies to:** PI-481 [primary], PI-28 [SUBSUMED]  
 **Gate Category:** Category 3: Thermodynamic / Zeroization  
 
-*Remodeling lineage as a damped event cascade carries the thermodynamic cost of its own arbitration before each delta append and enforces event-driven buffer integrity on each restore it triggers.*
+*Where `remodel-lineage` runs as a damped event cascade with accountability chain across boundaries governed by PP-301, the implementation must enforce event-driven memory allocation & buffer integrity, as an active physical boundary constraint, on its refactoring, re-indexing or re-structuring of provenance derivation links, which strictly preserves historical integrity and self-incriminating error mass.*
 
 **Substrate Reaction Gate Invariants:**
-- **Arbitration Cost Before Append Invariant:** A lineage refactoring delta is appended onto the provenance spine only after the cascade's driver validates that the thermodynamic cost of its own arbitration is carried; an append whose arbitration cost is not carried is blocked.
-- **Triggered Restore Buffer Integrity Invariant:** Each `restore-lineage` execution triggered by a broken derivation link is an event of the cascade: its memory is allocated by that event, and its buffer integrity is enforced at the boundary.
+- **Cascade Refactor Memory and Buffer Integrity Invariant:** Where `remodel-lineage` runs as a damped event cascade with accountability chain across boundaries governed by PP-301, event-driven memory allocation & buffer integrity are enforced, as an active physical boundary constraint, on its refactoring, re-indexing or re-structuring of provenance derivation links. That refactoring, re-indexing or re-structuring strictly preserves historical integrity and self-incriminating error mass.
 
 **Lock #0 Instantiation Verification Rule:**
-Lineage remodeling drivers MUST validate the arbitration-cost invariants before each delta append, and MUST enforce event-driven buffer integrity on each triggered `restore-lineage` execution.
+Where `remodel-lineage` runs as a damped event cascade with accountability chain across boundaries governed by PP-301, lineage remodeling drivers MUST enforce event-driven memory allocation & buffer integrity, as an active physical boundary constraint, on its refactoring, re-indexing or re-structuring of provenance derivation links.
 
-**Irreducibility:** IP-56 establishes that `remodel-lineage` appends the lineage refactoring delta onto the entity's provenance spine; modifying historical derivation records is blocked, and that uncovering broken derivation links during `remodel-lineage` triggers immediate `restore-lineage` execution, but carries no arbitration cost and no memory or buffer rule. PI-481 establishes that the implementation must enforce event-driven memory allocation & buffer integrity as an active physical boundary constraint, but names no lineage, spine or refactor. Only their collision derives arbitration-cost validation before each delta append and buffer integrity on each triggered restore.
+**Irreducibility:** IP-56 establishes that the Remodeler executes `remodel-lineage` to refactor, re-index, or re-structure provenance derivation links while strictly preserving historical integrity and self-incriminating error mass, but states nothing about memory, buffers, events or a cascade. PI-481 establishes that when damped event cascade with accountability chain operates across boundaries governed by PP-301, the implementation must enforce event-driven memory allocation & buffer integrity as an active physical boundary constraint, but names no lineage, derivation link, refactoring or historical error mass. Only their collision derives enforcement of event-driven memory allocation & buffer integrity on the refactoring, re-indexing or re-structuring of provenance derivation links where `remodel-lineage` runs as that cascade across those boundaries.
 
 ---
 
