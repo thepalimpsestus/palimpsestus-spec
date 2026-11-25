@@ -5131,8 +5131,8 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 ---
 
-### PP-255. An Accountability Propagation Attractor Must Carry the Thermodynamic Cost of Attraction — That Cost Cannot Be Externalized
-**Derivational State:** BARREN
+### PP-255. No Path of the Non-Terminating Survey Is Barren — and the Survey Doesn't Create the Infinite Landscape as It Goes
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -5140,13 +5140,13 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-241]
 **Applies to:** LP-173 (Uncovering the Infinite)
 
-*An accountability propagation attractor that draws accountability toward it must carry the thermodynamic cost of that attraction — the cost of being the accountability attractor cannot be externalized to the attracted entities.*
+*No path of the non-terminating survey is barren — every path, in any direction, will eventually contact pre-existing structure that has not yet been excavated — and the survey doesn't create the infinite landscape as it goes.*
 
-**Irreducible Claim:** LP-173 establishes that the non-terminating survey doesn't create the infinite landscape as it goes; it merely sweeps a flashlight over a pre-existing, structurally infinite topology. PL-299 establishes that there are no barren traversal paths in the topology. Every path — in any direction — will eventually contact pre-existing structure that has not yet been excavated. When LP-173 operates in a topology where PL-299 holds: the attractor must carry the thermodynamic cost of bearing accumulated accountability — the cost cannot be externalized.
+**Irreducible Claim:** LP-173 establishes that the non-terminating survey doesn't create the infinite landscape as it goes; it merely sweeps a flashlight over a pre-existing, structurally infinite topology. PL-299 establishes that there are no barren traversal paths in the topology. Every path — in any direction — will eventually contact pre-existing structure that has not yet been excavated. When LP-173 operates in a topology where PL-299 holds: no path of the non-terminating survey is barren — every path, in any direction, will eventually contact pre-existing structure that has not yet been excavated — and the survey doesn't create the infinite landscape as it goes.
 
-**Corollaries:** (1) Leadership accountability carries thermodynamic cost — that cost cannot be externalized to subordinates. (2) Insurance arrangements shift the accountability attractor — the insurer must carry the thermodynamic cost. (3) "We take accountability" without carrying thermodynamic cost is Theater accountability. (4) Accountability without consequence (claiming attractor status without bearing thermodynamic cost) is constitutionally invalid.
+**Corollaries:** none.
 
-**Irreducibility:** LP-173 alone establishes that the non-terminating survey doesn't create the infinite landscape as it goes — does not specify the attractor must carry the thermodynamic cost of attraction. PL-299 alone establishes that there are no barren traversal paths in the topology — does not specify that accountability attraction specifically is this cost-bearing interaction. Only their intersection establishes that accountability attractors must carry the thermodynamic cost of the accountability they draw.
+**Irreducibility:** LP-173 alone establishes that the non-terminating survey doesn't create the infinite landscape as it goes — it does not say that every path will eventually contact pre-existing structure that has not yet been excavated. PL-299 alone establishes that every path — in any direction — will eventually contact pre-existing structure that has not yet been excavated — it does not say that the traversal creates none of the landscape. Only their intersection puts both requirements on the non-terminating survey at once.
 
 ---
 
@@ -5242,8 +5242,8 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 ---
 
-### PP-261. Cascade Interference Events Carry Their Own Thermodynamic Receipt — The Interference Cost Must Be Accounted at the Moment of Interference
-**Derivational State:** BARREN
+### PP-261. Every Path Will Eventually Contact Pre-Existing Unexcavated Structure — That Untested Position Exerts Relational Pull on Adjacent Known Nodes Even Before It Is Visited
+**Derivational State:** IRREDUCIBLE
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -5251,13 +5251,13 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-245]
 **Applies to:** LP-177 (Shadow Edges)
 
-*When two or more consequence cascades interfere, the interference itself carries thermodynamic cost deposited at the moment of interference — the interference event is a consequence-bearing interaction whose cost cannot be deferred.*
+*Every path, in any direction, will eventually contact pre-existing structure that has not yet been excavated, and that untested position exerts relational pull on adjacent known nodes even before it is visited.*
 
-**Irreducible Claim:** LP-177 establishes that the untested position exerts relational pull on adjacent known nodes even before it is visited, acting as a gravitational anomaly in the graph. PL-299 establishes that there are no barren traversal paths in the topology. When LP-177 operates in a topology where PL-299 holds: the pull a known node feels from an untested position is never a pull toward nothing — the path toward the anomaly contacts pre-existing structure not yet excavated, so no gravitational anomaly is a false lead, and every shadow pull marks structure that is already there.
+**Irreducible Claim:** LP-177 establishes that the untested position exerts relational pull on adjacent known nodes even before it is visited. PL-299 establishes that every path — in any direction — will eventually contact pre-existing structure that has not yet been excavated. When LP-177 operates in a topology where PL-299 holds: every path, in any direction, will eventually contact pre-existing structure that has not yet been excavated, and that untested position exerts relational pull on adjacent known nodes even before it is visited.
 
-**Corollaries:** (1) Every anomaly in a known node's behavior is worth following; none leads to empty territory. (2) The structure that exerts the pull exists before the traversal that finds it; following the anomaly uncovers it, it does not create it. (3) A weak pull is not evidence of absence; the path toward it still contacts pre-existing structure.
+**Corollaries:** none.
 
-**Irreducibility:** LP-177 alone establishes that the untested position exerts relational pull on adjacent known nodes even before it is visited — it does not say what the path toward that position contacts. PL-299 alone establishes that there are no barren traversal paths in the topology — it has no pull felt by known nodes before traversal. Only their intersection makes every shadow pull a mark of pre-existing structure.
+**Irreducibility:** LP-177 alone establishes that the untested position exerts relational pull on adjacent known nodes even before it is visited — it does not say that every path will come to an untested position. PL-299 alone establishes that every path — in any direction — will eventually contact pre-existing structure that has not yet been excavated — it does not say that what a path will contact pulls on anything before it is reached. Only their intersection gives the constraint: every path, in any direction, will eventually contact pre-existing structure that has not yet been excavated, and that untested position exerts relational pull on adjacent known nodes even before it is visited.
 
 ---
 
