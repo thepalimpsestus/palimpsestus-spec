@@ -5119,7 +5119,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-149 (Structural Certainty Limits) [shared LL-241]
+**Derives from:** PL-149 (Structural Certainty Limits) [shared LL-241]; LP-173 (Uncovering the Infinite) × PL-299 [shared LL-241 — SUBSUMED by LP-177 × PL-299 and LP-173 × PL-149 crossings]
 **Applies to:** LP-173 (Uncovering the Infinite)
 
 *The non-terminating survey doesn't create the infinite landscape as it goes; it merely sweeps a flashlight over a pre-existing, structurally infinite topology — and in that topology certainty, complete consistency verification, and complete self-knowledge are constitutionally impossible.*
@@ -5132,8 +5132,8 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 ---
 
-### PP-255. No Path of the Non-Terminating Survey Is Barren — and the Survey Doesn't Create the Infinite Landscape as It Goes
-**Derivational State:** IRREDUCIBLE
+### PP-255. No Path of the Non-Terminating Survey Is Barren — and the Survey Doesn't Create the Infinite Landscape as It Goes — Captured by PP-261 and PP-254
+**Derivational State:** SUBSUMED
 **Epistemic Tier:** Tier 3 (Derived Consequence)
 
 
@@ -5141,13 +5141,13 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 **Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-241]
 **Applies to:** LP-173 (Uncovering the Infinite)
 
-*No path of the non-terminating survey is barren — every path, in any direction, will eventually contact pre-existing structure that has not yet been excavated — and the survey doesn't create the infinite landscape as it goes.*
+*Subsumed: this constraint is captured at PP-261 (the part on every path) and PP-254 (the part on non-creation), together.*
 
-**Irreducible Claim:** LP-173 establishes that the non-terminating survey doesn't create the infinite landscape as it goes; it merely sweeps a flashlight over a pre-existing, structurally infinite topology. PL-299 establishes that there are no barren traversal paths in the topology. Every path — in any direction — will eventually contact pre-existing structure that has not yet been excavated. When LP-173 operates in a topology where PL-299 holds: no path of the non-terminating survey is barren — every path, in any direction, will eventually contact pre-existing structure that has not yet been excavated — and the survey doesn't create the infinite landscape as it goes.
+**Irreducible Claim:** Subsumed: captured at PP-261 and PP-254.
 
-**Corollaries:** none.
+**Corollaries:** Subsumed: captured at PP-261 and PP-254.
 
-**Irreducibility:** LP-173 alone establishes that the non-terminating survey doesn't create the infinite landscape as it goes — it does not say that every path will eventually contact pre-existing structure that has not yet been excavated. PL-299 alone establishes that every path — in any direction — will eventually contact pre-existing structure that has not yet been excavated — it does not say that the traversal creates none of the landscape. Only their intersection puts both requirements on the non-terminating survey at once.
+**Irreducibility:** Subsumed: captured at PP-261 and PP-254.
 
 ---
 
@@ -5249,7 +5249,7 @@ When LP-170's topology-aware router operates in a topology where PL-48 holds: th
 
 
 
-**Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-245]
+**Derives from:** PL-299 (Constitutional Incompleteness Guarantees No Traversal Is Barren — Every Path Discovers) [shared LL-245]; LP-173 (Uncovering the Infinite) × PL-299 [shared LL-241 — SUBSUMED by LP-177 × PL-299 and LP-173 × PL-149 crossings]
 **Applies to:** LP-177 (Shadow Edges)
 
 *Every path, in any direction, will eventually contact pre-existing structure that has not yet been excavated, and that untested position exerts relational pull on adjacent known nodes even before it is visited.*
