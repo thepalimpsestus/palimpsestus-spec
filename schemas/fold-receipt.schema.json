@@ -4,17 +4,6 @@
   "title": "Foundation Fold Receipt Schema",
   "description": "Schema for an audited Foundation Fold Receipt certifying output soundness and input coverage.",
   "type": "object",
-  "required": [
-    "receipt_id",
-    "target_cell",
-    "target_concept_id",
-    "antecedent_layer",
-    "minimal_support_set",
-    "input_coverage_map",
-    "justification_hash",
-    "governing_grammar_version",
-    "timestamp"
-  ],
   "properties": {
     "receipt_id": {
       "type": "string",

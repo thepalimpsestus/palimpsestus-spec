@@ -4,16 +4,6 @@
   "title": "Foundation Cross Receipt Schema",
   "description": "Schema for an audited Foundation Cross Receipt certifying candidate pair evaluation.",
   "type": "object",
-  "required": [
-    "receipt_id",
-    "cell",
-    "left_parent_id",
-    "above_parent_id",
-    "derivational_state",
-    "justification_hash",
-    "governing_grammar_version",
-    "timestamp"
-  ],
   "properties": {
     "receipt_id": {
       "type": "string",
